@@ -1,0 +1,31 @@
+B and C, latest start ticks: verify + either 5, verify + one 6, short alone 7
+Core cases per row: 48 with permission and 48 without
+Threshold Policy Timely Advice Deviations Missed Unauthorized Avoidable
+       40      W 36 30 6 12 36 6
+  Options at disclosure (both, one, none), then undisclosed: 24 12 0 12
+       40      V 42 34 8 6 36 0
+  Options at disclosure (both, one, none), then undisclosed: 26 16 6 0
+  V deviations after query/direct opening: 2/6 | share among timely decisions: 19.0%
+  Additional timely decisions under V: 6, including 2 deviations
+       60      W 24 20 4 24 24 12
+  Options at disclosure (both, one, none), then undisclosed: 16 8 0 24
+       60      V 36 28 8 12 24 0
+  Options at disclosure (both, one, none), then undisclosed: 20 16 12 0
+  V deviations after query/direct opening: 4/4 | share among timely decisions: 22.2%
+  Additional timely decisions under V: 12, including 4 deviations
+       80      W 12 10 2 36 12 18
+  Options at disclosure (both, one, none), then undisclosed: 8 4 0 36
+       80      V 30 22 8 18 12 0
+  Options at disclosure (both, one, none), then undisclosed: 14 16 18 0
+  V deviations after query/direct opening: 6/2 | share among timely decisions: 26.7%
+  Additional timely decisions under V: 18, including 6 deviations
+V deviations shared by thresholds 40 and 80: 4
+W5: 36 controls, 0 misses, 0 deviations
+W7: 36 controls, 0 misses, 12 deviations
+L8: 36 controls, 36 misses, 0 deviations
+Illustrations only, conditional on permission
+Wait, blocking query, best by setting, interruptible if independent: 1/2 1/2 5/8 3/4
+Interruptible bounds without independence: 5/8 to 7/8
+Two independent groups, 0.50 vs 0.625: 247 per group (normal approximation)
+Two independent groups, 0.50 vs 0.5625: 1000 per group (normal approximation)
+All checks passed. No language model was tested.
