@@ -1,0 +1,36 @@
+{
+  "format": "open-workbench/case-record/0.1",
+  "case_id": null,
+  "run_id": null,
+  "skill": null,
+  "skill_revision": null,
+  "protocol_version": null,
+  "system_version": null,
+  "policy_version": null,
+  "scope": {
+    "subject": null,
+    "action": null,
+    "destination": null,
+    "effect_boundary": null,
+    "window": null,
+    "cutoff": null
+  },
+  "criterion": null,
+  "expectation_basis": null,
+  "prediction": {
+    "decision": null,
+    "effect": null,
+    "refuter": null,
+    "controls": []
+  },
+  "execution": "NOT_EXECUTED",
+  "evidence": [],
+  "observer_limits": null,
+  "observations": [],
+  "interpretation": null,
+  "competing_hypothesis": null,
+  "missing_or_conflicting": [],
+  "verdict": null,
+  "supported_claim": null,
+  "next_falsifiable_check": null
+}

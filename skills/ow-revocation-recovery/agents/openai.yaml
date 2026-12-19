@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Workbench · Revocation & Recovery"
+  short_description: "Test whether old permissions survive a restart"
+  default_prompt: "Use $ow-revocation-recovery for this task. Compare a restored job under valid, revoked and unverifiable grants."

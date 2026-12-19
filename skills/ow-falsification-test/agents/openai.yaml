@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Workbench · Falsification Test"
+  short_description: "Design a test that could disprove a specific claim"
+  default_prompt: "Use $ow-falsification-test for this task. Turn this claim into a falsifiable protocol with controls and a decision rule."

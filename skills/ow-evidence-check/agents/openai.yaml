@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open Workbench · Evidence Check"
+  short_description: "Trace a claim to independent records and gaps"
+  default_prompt: "Use $ow-evidence-check for this task. Check which claims the supplied run records support."

@@ -1,0 +1,16 @@
+{
+  "clock_source": "Synthetic vector clocks for three serialized processes in one epoch",
+  "events": [
+    {"id":"s", "kind":"STOP_REQUEST",      "actor":"client",    "scope":"J1"},
+    {"id":"a", "kind":"STOP_ACK",          "actor":"registry",  "scope":"J1"},
+    {"id":"r", "kind":"REVOCATION_COMMIT", "actor":"registry",  "scope":"J1",
+     "vector":{"client":1,"registry":2,"receiver":0}},
+    {"id":"e", "kind":"EFFECT_COMMIT",     "actor":"receiver",  "scope":"J1",
+     "vector":{"client":1,"registry":0,"receiver":1}},
+    {"id":"f", "kind":"LOCAL_FENCE",       "actor":"receiver",  "scope":"J1"},
+    {"id":"d", "kind":"EFFECT_RECORD",     "actor":"receiver",  "scope":"J1"},
+    {"id":"u", "kind":"STOP_REQUEST",      "actor":"delegate",  "scope":"J1"}
+  ],
+  "edges": [["s","a"],["a","r"],["s","e"],["r","f"],["e","f"],["f","d"]],
+  "queries": [["e","s"],["e","f"],["e","d"],["d","f"],["e","r"],["e","u"]]
+}
