@@ -1,4 +1,0 @@
-interface:
-  display_name: "Open Workbench · Mandate Audit"
-  short_description: "Check who could authorize each committed effect"
-  default_prompt: "Use $ow-mandate-audit for this task. Audit this delivery against the mandate in force when it reached the receiver."

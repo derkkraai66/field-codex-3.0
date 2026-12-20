@@ -1,4 +1,0 @@
-interface:
-  display_name: "Open Workbench · Runtime Governance"
-  short_description: "Order stop requests, closure and actual effects"
-  default_prompt: "Use $ow-runtime-governance for this task. Reconstruct which effects followed the stop and which orderings remain unknown."

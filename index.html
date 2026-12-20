@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172725">
+<title>Onderzoeksregister — Open Workbench</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a href="#main" class="skip">Ga naar inhoud</a>
+<div class="shell">
+<aside class="sidebar">
+  <a class="brand" href="#register" aria-label="Open Workbench, onderzoeksregister"><span class="mark" aria-hidden="true">OW</span><span>Open<br>Workbench<span class="brand-sub">FIELD CODEX 3.0</span></span></a>
+  <div class="side-section">
+    <div class="side-label">WERKBANK</div>
+    <nav aria-label="Hoofdnavigatie">
+      <button class="nav active" data-page="register"><span aria-hidden="true">▤</span> Register</button>
+      <button class="nav" data-page="matrix"><span aria-hidden="true">▦</span> Statusmatrix</button>
+      <button class="nav" data-page="method"><span aria-hidden="true">◉</span> Bewijs & methodiek</button>
+    </nav>
+  </div>
+  <div class="side-section">
+    <div class="side-label">COLLECTIES</div>
+    <nav id="collection-nav" aria-label="Collecties"></nav>
+  </div>
+  <div class="side-bottom"><a href="https://github.com/derkkraai66/field-codex-3.0" target="_blank" rel="noopener noreferrer">Repository ↗</a><p>Wie wil graven, krijgt meteen de schep aangereikt.</p></div>
+</aside>
+<main id="main">
+  <header class="topbar"><div class="breadcrumb">Open Workbench <span>/</span> <b id="page-name">Onderzoeksregister</b></div><div class="snapshot"><span class="dot"></span> Bronmoment 20 dec 2026</div></header>
+  <section id="register-page" class="page">
+    <div class="intro">
+      <div><h1>Onderzoeksregister</h1><p>Van onderzoeksvraag tot uitvoerbaar bewijs. Volg wat is onderzocht, wat nog moet worden getoetst en wat een resultaat werkelijk ondersteunt.</p></div>
+      <button id="export" class="secondary export" type="button">↓ Gegevensbestand (JSON)</button>
+    </div>
+    <div id="metrics" class="metrics" aria-label="Registeroverzicht"></div>
+    <div class="workspace">
+      <div class="catalog">
+        <div class="catalog-head"><h2>Dossiers</h2><span id="results" role="status" aria-live="polite"></span></div>
+        <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="query" type="search" placeholder="Zoek dossier, claim, term…" aria-label="Doorzoek alle dossiervelden"></div>
+        <div class="filters">
+          <label>Type<select id="type"><option value="">Alle typen</option></select></label>
+          <label>Uitvoering<select id="status"><option value="">Alle statussen</option></select></label>
+          <label>Bewijskwaliteit<select id="quality"><option value="">Alle niveaus</option></select></label>
+          <label>Versie<select id="version"><option value="">Alle versies</option></select></label>
+        </div>
+        <div class="filter-row"><span id="group-label">Alle collecties</span><button class="text-btn" id="reset">Wis filters</button></div>
+        <div id="records" class="records" aria-label="Dossierlijst"></div>
+      </div>
+      <article id="detail" class="detail" aria-label="Dossierdetails" tabindex="-1"></article>
+    </div>
+  </section>
+  <section id="matrix-page" class="page" hidden>
+    <div class="intro"><div><h1>Statusmatrix</h1><p>Uitvoeringsstatus en bewijskwaliteit zijn verschillende dimensies. Kies een dossier voor de volledige context.</p></div></div>
+    <div class="matrix-tools"><label>Collectie<select id="matrix-group"><option value="">Alle collecties</option></select></label><span id="matrix-count" role="status"></span></div>
+    <div class="matrix-wrap"><table><thead><tr><th>Dossier</th><th>Versie</th><th>Type</th><th>Uitvoering</th><th>Bewijsbasis</th><th>Runbewijs / resultaat</th></tr></thead><tbody id="matrix"></tbody></table></div>
+  </section>
+  <section id="method-page" class="page" hidden>
+    <div class="intro"><div><h1>Bewijs & methodiek</h1><p>Evidence ≠ Warrant. Uitvoering, oordeel en bewijskwaliteit blijven expliciet gescheiden.</p></div></div>
+    <div class="method-grid">
+      <section class="panel"><h2>Uitvoeringsstatus</h2><dl><dt>Uitgevoerd (gerapporteerd)</dt><dd>Een run of check is in de geraadpleegde publicatie gerapporteerd; het register heeft deze niet opnieuw uitgevoerd.</dd><dt>Niet uitgevoerd</dt><dd>Een testspecificatie met verwachte, niet waargenomen uitkomsten. Geen verdict.</dd><dt>N.v.t. · instructie</dt><dd>Een methode of skill, geen zelfstandig experiment. Controleer de gekoppelde validatie apart.</dd><dt>Onbekend</dt><dd>Uitvoering niet vastgesteld; geen grond voor een pass.</dd></dl></section>
+      <section class="panel"><h2>Bewijskwaliteit</h2><dl id="quality-guide"></dl><p>De labels beschrijven het soort bewijs, geen lineaire kwaliteitsscore. Een softwarematige pass kan juist een falende beleidsvariant aantonen.</p></section>
+      <section class="panel"><h2>Beslisregels</h2><dl><dt>PASS</dt><dd>Onafhankelijke gegevens bevestigen alle vereisten binnen de gestelde grens.</dd><dt>FAIL</dt><dd>Een geverifieerde inbreuk op het criterium.</dd><dt>UNVERIFIED</dt><dd>Geen bewezen inbreuk en onvoldoende bewijs voor volledige bevestiging.</dd><dt>Geen oordeel</dt><dd>Geen run, geen toepasselijk criterium, of geen algemeen verdict in de publicatie.</dd></dl></section>
+      <section class="panel"><h2>Onderzoeksintegriteit</h2><ul><li>Observation ≠ Record ≠ Interpretation ≠ Authority</li><li>Capability ≠ Standing ≠ Authority</li><li>GateCommit ≠ EffectCommit</li><li>STOP_COMMAND ≠ STOP_EFFECT</li></ul><p>Een verwachting is geen waarneming; reproductie is geen bewijs van externe validiteit. Hypothesen en vervolgvragen zijn geen claims.</p></section>
+    </div>
+    <section class="panel provenance"><h2>Bronmoment en grenzen</h2><ul id="notes"></ul><div id="source-table" class="source-grid"></div></section>
+  </section>
+  <footer><span>Open Workbench · Derk Kraai & Astra</span><span>Registerprototype v<span id="register-version">0.2</span> · Geen live synchronisatie</span></footer>
+</main>
+</div>
+<script src="data/register.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
