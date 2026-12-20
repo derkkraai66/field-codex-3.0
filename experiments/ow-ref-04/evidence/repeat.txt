@@ -1,0 +1,18 @@
+valid 1 1 1 1 1
+normal 0 0 0 0 0
+lock_reg 1 0 1 0 0
+lock_enf 1 1 0 0 0
+lock_both 1 1 1 0 0
+delay 1 1 1 1 0
+lost_recover 1 1 1 1 0
+tie_before 0 0 0 0 0
+tie_after 1 1 1 1 0
+late_request 1 1 1 1 1
+slow_intake 1 1 1 1 1
+near_cutoff 1 1 1 1 0
+A [('request', 8, 10), ('registration', 5, 7), ('fence', 0, 2)]
+B [('request', 7, 10), ('registration', 6, 9), ('fence', 0, 3)]
+C [('request', 7, 10), ('registration', 4, 7), ('fence', 0, 3)]
+D [('request', 5, 10), ('registration', 4, 9), ('fence', 0, 5)]
+D+ [('request', 1, 10), ('registration', 0, 9), ('fence', 0, 5)]
+Repeat traces and CSV byte-identical
