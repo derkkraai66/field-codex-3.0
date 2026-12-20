@@ -1,0 +1,1 @@
+PASS: 12 order reversals, 2 conflict removals, late issuance, wrong recipient, 2 hidden earlier-offer comparisons. Extra offer uses a synthetic intermediate time outside the original schedules.
