@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Open Workbench onderzoeksregister 1.0",
+  "type": "object",
+  "required": ["schema_version","register_version","snapshot_date","scope","collections","kinds","statuses","qualities","source_manifest","entries"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "register_version": {"type":"string"},
+    "snapshot_date": {"type":"string","format":"date"},
+    "scope": {"type":"string"},
+    "collections": {"type":"array","items":{"type":"object","required":["id","name","description","sources"]}},
+    "entries": {"type":"array","items":{"$ref":"#/$defs/entry"}}
+  },
+  "$defs": {
+    "strings":{"type":"array","items":{"type":"string"}},
+    "link":{"type":"object","required":["label","url"],"properties":{"label":{"type":"string"},"url":{"type":"string","pattern":"^https://"},"path":{"type":"string"},"blob_sha":{"type":"string","pattern":"^[a-f0-9]{40}$"}}},
+    "links":{"type":"array","items":{"$ref":"#/$defs/link"}},
+    "entry":{
+      "type":"object",
+      "required":["id","title","subtitle","collection","kind","version","date","execution","quality","quality_note","assessment","verdict","expectations","observations","interpretations","hypotheses","claims","limitations","code","evidence","followup","versions","sources","related","tags"],
+      "properties":{
+        "id":{"type":"string","pattern":"^[a-z0-9-]+$"},
+        "title":{"type":"string"},"subtitle":{"type":"string"},"collection":{"type":"string"},"version":{"type":"string"},"date":{"type":"string","format":"date"},
+        "kind":{"enum":["deterministic","specification","instrument","software","walkthrough"]},
+        "execution":{"enum":["EXECUTED","NOT_EXECUTED","UNKNOWN"]},
+        "quality":{"enum":["inspectable","reported","protocol","instrument","qualitative"]},
+        "quality_note":{"type":"string"},"assessment":{"type":"string"},
+        "verdict":{"enum":[null,"PASS","FAIL","UNVERIFIED"]},
+        "expectations":{"$ref":"#/$defs/strings"},
+        "observations":{"$ref":"#/$defs/strings"},
+        "interpretations":{"$ref":"#/$defs/strings"},
+        "hypotheses":{"$ref":"#/$defs/strings"},
+        "claims":{"$ref":"#/$defs/strings"},
+        "limitations":{"$ref":"#/$defs/strings"},
+        "code":{"$ref":"#/$defs/links"},
+        "evidence":{"$ref":"#/$defs/links"},
+        "followup":{"$ref":"#/$defs/strings"},
+        "versions":{"type":"array","items":{"type":"object","required":["version","note"]}},
+        "sources":{"$ref":"#/$defs/links","minItems":1},
+        "related":{"$ref":"#/$defs/strings"},
+        "tags":{"$ref":"#/$defs/strings"}
+      },
+      "allOf":[
+        {"if":{"properties":{"execution":{"enum":["NOT_EXECUTED","UNKNOWN"]}}},"then":{"properties":{"verdict":{"const":null}}}},
+        {"if":{"properties":{"execution":{"const":"NOT_EXECUTED"}}},"then":{"properties":{"observations":{"maxItems":0},"interpretations":{"maxItems":0},"claims":{"maxItems":0},"evidence":{"maxItems":0}}}}
+      ]
+    }
+  }
+}
