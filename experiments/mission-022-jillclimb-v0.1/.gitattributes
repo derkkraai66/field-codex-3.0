@@ -1,0 +1,3 @@
+# Keep published bytes stable for the file checksums on every platform.
+study/** -text
+*.zip -text

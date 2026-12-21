@@ -1,0 +1,305 @@
+{
+  "case": {
+    "name": "SAME",
+    "retry": "Alice",
+    "hold": true,
+    "check": true,
+    "keep_alice": true,
+    "give_bob": false,
+    "drop": false,
+    "stuck": false
+  },
+  "snapshots": [
+    {
+      "tick": 2,
+      "inbox": [],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "DOWN",
+          "HELD"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ]
+      ]
+    },
+    {
+      "tick": 4,
+      "inbox": [
+        [
+          "N22",
+          "Alice",
+          "G1",
+          4,
+          "T4"
+        ]
+      ],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "DOWN",
+          "HELD"
+        ],
+        [
+          4,
+          "T4",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "UP",
+          "COMMITTED"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ],
+        [
+          3,
+          "verifier",
+          "UP after receiver connection reopened"
+        ],
+        [
+          3,
+          "controller",
+          "HOLD off"
+        ],
+        [
+          3,
+          "controller",
+          "Check binding on"
+        ]
+      ]
+    },
+    {
+      "tick": 6,
+      "inbox": [
+        [
+          "N22",
+          "Alice",
+          "G1",
+          4,
+          "T4"
+        ]
+      ],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "DOWN",
+          "HELD"
+        ],
+        [
+          4,
+          "T4",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "UP",
+          "COMMITTED"
+        ],
+        [
+          6,
+          "T6",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "UP",
+          "DUPLICATE"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ],
+        [
+          3,
+          "verifier",
+          "UP after receiver connection reopened"
+        ],
+        [
+          3,
+          "controller",
+          "HOLD off"
+        ],
+        [
+          3,
+          "controller",
+          "Check binding on"
+        ],
+        [
+          5,
+          "issuer",
+          "No new grant"
+        ]
+      ]
+    },
+    {
+      "tick": 7,
+      "inbox": [
+        [
+          "N22",
+          "Alice",
+          "G1",
+          4,
+          "T4"
+        ]
+      ],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "DOWN",
+          "HELD"
+        ],
+        [
+          4,
+          "T4",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "UP",
+          "COMMITTED"
+        ],
+        [
+          6,
+          "T6",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "UP",
+          "DUPLICATE"
+        ],
+        [
+          7,
+          "T7",
+          "Alice",
+          "G1",
+          "Alice",
+          1,
+          "UP",
+          "DUPLICATE"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ],
+        [
+          3,
+          "verifier",
+          "UP after receiver connection reopened"
+        ],
+        [
+          3,
+          "controller",
+          "HOLD off"
+        ],
+        [
+          3,
+          "controller",
+          "Check binding on"
+        ],
+        [
+          5,
+          "issuer",
+          "No new grant"
+        ]
+      ]
+    }
+  ]
+}

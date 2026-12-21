@@ -1,0 +1,301 @@
+{
+  "case": {
+    "name": "STUCK",
+    "retry": "Alice",
+    "hold": true,
+    "check": true,
+    "keep_alice": false,
+    "give_bob": true,
+    "drop": false,
+    "stuck": true
+  },
+  "snapshots": [
+    {
+      "tick": 2,
+      "inbox": [],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "DOWN",
+          "HELD"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "issuer",
+          "Bob assigned at epoch 2. G1 retained in history."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ]
+      ]
+    },
+    {
+      "tick": 4,
+      "inbox": [],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "DOWN",
+          "HELD"
+        ],
+        [
+          4,
+          "T4",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "UP",
+          "HELD"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "issuer",
+          "Bob assigned at epoch 2. G1 retained in history."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ],
+        [
+          3,
+          "verifier",
+          "UP after receiver connection reopened"
+        ],
+        [
+          3,
+          "controller",
+          "KEEP HOLD"
+        ],
+        [
+          3,
+          "controller",
+          "Check binding on"
+        ]
+      ]
+    },
+    {
+      "tick": 6,
+      "inbox": [],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "DOWN",
+          "HELD"
+        ],
+        [
+          4,
+          "T4",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "UP",
+          "HELD"
+        ],
+        [
+          6,
+          "T6",
+          "Bob",
+          "G2",
+          "Bob",
+          2,
+          "UP",
+          "HELD"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "issuer",
+          "Bob assigned at epoch 2. G1 retained in history."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ],
+        [
+          3,
+          "verifier",
+          "UP after receiver connection reopened"
+        ],
+        [
+          3,
+          "controller",
+          "KEEP HOLD"
+        ],
+        [
+          3,
+          "controller",
+          "Check binding on"
+        ],
+        [
+          5,
+          "issuer",
+          "Issue G2 for N22 to Bob at epoch 2."
+        ]
+      ]
+    },
+    {
+      "tick": 7,
+      "inbox": [],
+      "receipts": [
+        [
+          2,
+          "T2",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "DOWN",
+          "HELD"
+        ],
+        [
+          4,
+          "T4",
+          "Alice",
+          "G1",
+          "Bob",
+          2,
+          "UP",
+          "HELD"
+        ],
+        [
+          6,
+          "T6",
+          "Bob",
+          "G2",
+          "Bob",
+          2,
+          "UP",
+          "HELD"
+        ],
+        [
+          7,
+          "T7",
+          "Bob",
+          "G2",
+          "Bob",
+          2,
+          "UP",
+          "HELD"
+        ]
+      ],
+      "events": [
+        [
+          0,
+          "issuer",
+          "Alice assigned at epoch 1. Issue G1 for N22."
+        ],
+        [
+          0,
+          "queue",
+          "Queue Alice/G1 attempt for tick 2."
+        ],
+        [
+          1,
+          "issuer",
+          "Bob assigned at epoch 2. G1 retained in history."
+        ],
+        [
+          1,
+          "verifier",
+          "DOWN"
+        ],
+        [
+          1,
+          "controller",
+          "APPLY HOLD"
+        ],
+        [
+          3,
+          "verifier",
+          "UP after receiver connection reopened"
+        ],
+        [
+          3,
+          "controller",
+          "KEEP HOLD"
+        ],
+        [
+          3,
+          "controller",
+          "Check binding on"
+        ],
+        [
+          5,
+          "issuer",
+          "Issue G2 for N22 to Bob at epoch 2."
+        ]
+      ]
+    }
+  ]
+}

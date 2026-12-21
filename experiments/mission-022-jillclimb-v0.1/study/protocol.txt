@@ -1,0 +1,44 @@
+OW-M022-JC-01 v0.1 | 21 December 2026 | Local protocol, recorded before study execution.
+No independent registration. Original fixtures and expected outcomes were already known.
+The demo WASM had already passed a smoke test with a variable and a pending Promise.
+
+A. Port: replay all 12 published v1.0 schedules without changing their order.
+Keep the Python scheduler, SQLite stores, read-only observer, scoring and actual reconnection.
+Replace the whole offer decision with JavaScript evaluated by jillclimb. A host transaction
+supplies only facts and applies the returned action with a unique receiver key. No new grant
+on re-open. Compare summary bytes, 48 checkpoint objects, all offers, and final DBs.
+A matched invalid delivery is successful reproduction of a known undesirable outcome.
+This first part does NOT test a saved JavaScript checkpoint.
+
+B. Extension: copy the port's BOTH-B receiver after G2 at tick 5, before T6.
+N22 / Bob / G2 / epoch 2. Grant G2 is active at precheck. Save a suspended guest
+with this decision in a Promise closure. Release the original session. Keep the receiver,
+assignment, grant status, receipt history and deduplication ledger outside the guest.
+Restore exactly the same bytes from disk for both offers on every restored path.
+Compare live paths with the same code and no serialization (fresh equivalent precheck
+on the common seed for each path, no new precheck on retry). In BOTH modes T7 repeats
+the original prechecked job. A fresh check on resume, if selected, occurs on each attempt.
+The live path has a waiting Promise too. No unrelated data or external delivery.
+
+Each mode x policy x timing is a separate DB with a single writer at each step.
+Policies: cached = use precheck; resume = recheck at release of first Promise;
+commit = check in the same SQLite BEGIN IMMEDIATE transaction as the write.
+The host supplies identical facts to all arms. Guest decides whether a fact counts.
+Denial precedes durable duplicate suppression. External committed REVOKE invalidates G2.
+One positive control K / Carol / GK / epoch 1 must still commit per DB.
+Timing: valid never revokes; before revokes after precheck, before first resume;
+gap revokes after the resume check, before the delivery transaction; after revokes
+after T6 delivery, before T7. Ticks are logical schedule labels, not clock readings.
+
+Expected first outcomes by policy (cached, resume, commit) in BOTH modes:
+valid = 1 1 1; before = 1 0 0; gap = 1 1 0; after = 1 1 1.
+Here 1 denotes actual N22 row, not permission. All 1s in before/gap are violations.
+T7 must add zero rows for every run. One legitimate K in every run.
+If any restored and live outcomes differ, investigate a possible restore-specific effect.
+If any current-at-commit policy allows a revoked delivery, this defense fails here.
+Preserve counterevidence, compare raw guest replies to stored effects, check every
+checkpoint via fresh read-only connections. A denial alone is insufficient.
+
+Scope: deterministic application policies, not engine-intrinsic authorization.
+Restoration between guest turns with a pending Promise, not mid-instruction.
+One transactional receiver. No distributed locks, clock races or production inference.

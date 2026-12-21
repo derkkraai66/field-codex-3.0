@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mission 022 · Eén inbox, twee geschiedenissen</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f38;background:#f6f4ee;font:17px/1.53 system-ui,sans-serif}
+main,header>div,footer{max-width:1020px;margin:auto;padding:0 36px}
+header{background:#102e38;color:#faf8ee;padding:26px 0 42px}
+.mini,small,.pill{font:600 12px/1.45 ui-monospace,monospace;letter-spacing:.07em;text-transform:uppercase}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;border-bottom:1px solid #ffffff44;padding-bottom:18px}
+.top span{color:#ffd697}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.04;letter-spacing:-.03em}
+h1{font-size:clamp(39px,6.1vw,68px);margin:29px 0 18px}h1 i{color:#ffd697}
+header p{font-size:19px;color:#d9ecee;max-width:745px;margin:0}
+h2{font-size:clamp(29px,4vw,40px);margin:8px 0 13px}h3{font-size:20px;line-height:1.24;margin:6px 0 11px}
+section{padding:32px 0;border-bottom:1px solid #c2cdc9}
+.mini{color:#17665c}.mini.top{color:#c3e5e0}p{margin:12px 0;max-width:800px}a{color:#076359;text-underline-offset:3px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:18px 0}
+article,.box{background:#fffefa;border:1px solid #c7d2ce;padding:21px;border-radius:12px}
+article{border-top:4px solid #b74931}article.ok{border-top-color:#19705f}
+small{display:block;color:#42616b;font-size:11px}
+.red{color:#992e17;font-weight:700}.green{color:#08634c;font-weight:700}
+ol{margin:14px 0 2px;padding:0;list-style:none}li{display:flex;align-items:baseline;gap:10px;border-top:1px solid #e0e4dd;padding:8px 0;line-height:1.32}
+li b{font:14px ui-monospace,monospace;color:#4f6269}
+note,.sub{display:block;font-size:14px;color:#44616a;line-height:1.55}
+table{width:100%;border-collapse:collapse;font-size:16px;text-align:left;font-variant-numeric:tabular-nums}
+th,td{padding:11px 9px;border-bottom:1px solid #cbd4ce}thead{background:#e2ebe6}
+th{font-weight:600}.scroll{overflow:auto;margin:18px 0}.scroll.wide table{font:13px/1.45 ui-monospace,monospace;white-space:nowrap}td.green,td.red{font-size:19px}
+label{display:block;color:#395764;font-weight:600;font-size:14px}
+form{display:grid;grid-template-columns:1fr 1fr 1.4fr;gap:12px}
+select{font:inherit;font-weight:500;display:block;padding:11px 8px;margin-top:5px;width:100%;border:1px solid #829c99;border-radius:6px;background:white;color:#142f38}
+#out{padding-top:16px} #steps{font-size:15px} #steps li{display:grid;grid-template-columns:24px minmax(0,1fr) auto;align-items:center}#steps span:last-child{text-align:right;font-size:13px}
+.pill{display:inline-block;padding:6px 9px;background:#e6eeeb;border-radius:4px}
+.pill.red{background:#fde9df}.pill.green{background:#e0f0e9}
+summary{cursor:pointer;font-weight:600;color:#175b54;padding:10px 0}
+pre{font:13px/1.5 ui-monospace,monospace;overflow:auto;max-height:380px;color:#193e42;background:#edf2ed;padding:14px}
+footer{padding-top:26px;padding-bottom:40px;font-size:14px;color:#45616a}
+@media(max-width:670px){main,header>div,footer{padding-left:17px;padding-right:17px}body{font-size:16px}.duo,form{grid-template-columns:1fr}article,.box{padding:14px}th,td{padding:9px 5px}table{font-size:14px}.top{font-size:11px}header p{font-size:17px}header{padding:21px 0 27px}section{padding:24px 0}#steps li{gap:4px;grid-template-columns:21px minmax(0,1fr) auto}}
+@media print{body{background:white;color:#000;font-size:11pt}header{background:white;color:#10303b;padding:0}header p,h1 i,.top span,.mini.top{color:#102e38}h1{font-size:36pt}section,article,.duo{break-inside:avoid}form,details.raw{display:none}section{padding:12px 0}}
+</style></head>
+<body><header><div>
+<div class="mini top">Open Workbench &nbsp; / &nbsp; Mission 022 <span>jillclimb · v0.1 · 21 december 2026</span></div>
+<h1>Eén inbox, <i>twee geschiedenissen</i></h1>
+<p>Bob ontving in beide gevallen één bericht. Aan het einde stond de toestemming voor levering op ‘ingetrokken’. Mocht het bericht worden afgeleverd? Pas de volgorde van de gebeurtenissen geeft uitsluitsel.</p>
+</div></header>
+<main>
+<section>
+<div class="mini">01 &nbsp; / &nbsp; Het beslissende verschil</div>
+<h2>Wanneer viel de toestemming weg?</h2>
+<p>In beide proeven herstelden we hetzelfde opgeslagen programma. Bij hervatting was toestemming G2 nog geldig. Daarna wisselden twee gebeurtenissen van plaats.</p>
+<div class="duo">
+<article><small>Proef A · intrekking vóór levering</small><h3 class="red">Onbevoegd geleverd</h3>
+<ol><li><b>01</b>Hervatting, controle geslaagd</li><li class="red"><b>02</b>Intrekking vastgelegd</li><li><b>03</b>Bericht opgeslagen bij Bob</li></ol></article>
+<article class="ok"><small>Proef B · intrekking na levering</small><h3 class="green">Bevoegd geleverd</h3>
+<ol><li><b>01</b>Hervatting, controle geslaagd</li><li><b>02</b>Bericht opgeslagen bij Bob</li><li class="green"><b>03</b>Intrekking vastgelegd</li></ol></article>
+</div>
+<p>In allebei de proeven wees de ontvanger de herhaling op tick 7 af. De inboxregel was gelijk tot en met het pogingnummer. Ook de eindstand van het register was gelijk. Het transactielog laat zien of G2 bij de eerste levering nog gold.</p>
+<div class="sub">Aanvullende vergelijking na de run van <b>restore-resume-gap</b> en <b>restore-resume-after</b>. De nummers 01–03 geven de volgorde binnen het log aan.</div>
+</section>
+<section>
+<div class="mini">02 &nbsp; / &nbsp; Uitkomst van de tegenproef</div>
+<h2>Wanneer moet de ontvanger controleren?</h2>
+<p>De tabel telt leveringen die plaatsvonden terwijl G2 al was ingetrokken. Elke cel vergelijkt twee uitvoeringen. Eén keer herstelden we het programma vanaf schijf, één keer bleef het in het geheugen wachten.</p>
+<div class="scroll"><table><thead><tr><th>Beslissende controle</th><th>Ingetrokken vóór hervatting</th><th>Ingetrokken na hervatting, vóór levering</th></tr></thead><tbody>@@MATRIX@@</tbody></table></div>
+<p><strong>In alle 12 paren was de uitkomst gelijk.</strong> In deze opzet maakte het verschil welke controle de ontvanger liet gelden. Alleen de controle binnen dezelfde schrijftransactie als de levering hield beide tijdige intrekkingen in beide uitvoeringsvormen tegen.</p>
+<p>Bij de overige 12 eerste pogingen was G2 nog geldig op het moment van levering. Ze werden alle 12 uitgevoerd. Geen van de 24 herhalingen voegde een tweede bericht toe. De aparte, geldige opdracht voor Carol kwam 24 van de 24 keer aan.</p>
+</section>
+<section>
+<div class="mini">03 &nbsp; / &nbsp; Bekijk het runbewijs</div>
+<h2>Volg één van de 24 uitvoeringen</h2>
+<p>Kies een combinatie om de opgeslagen waarnemingen te zien. De lezer werkt offline en voert geen nieuwe proef uit.</p>
+<div class="box">
+<form>
+<label>Programma<select id="mode"><option value="restore">Hersteld vanaf schijf</option><option value="live">Wacht in geheugen</option></select></label>
+<label>Beslissende controle<select id="policy"><option value="cached">Oude goedkeuring</option><option value="resume" selected>Bij hervatting</option><option value="commit">Bij vastlegging</option></select></label>
+<label>Tijdstip van intrekking<select id="timing"><option value="valid">Geen intrekking</option><option value="before">Vóór hervatting</option><option value="gap" selected>Na hervatting, vóór levering</option><option value="after">Na de eerste levering</option></select></label>
+</form>
+<noscript>Voor de interactieve logboekweergave is JavaScript nodig. De tabellen en conclusies zijn ook zonder JavaScript leesbaar.</noscript>
+<div id="out" aria-live="polite"></div><ol id="steps"></ol>
+<details class="raw"><summary>Bekijk de onderliggende metingen</summary><div class="sub">Elke meting komt uit een nieuwe alleen-lezen verbinding. Het laatste logitem bevat volgnummer, fase, poging, status, beslissing en het aantal berichten N22. De controle voor Carol gebruikt een eigen toestemming GK.</div><pre id="raw"></pre></details>
+</div></section>
+<section>
+<div class="mini">04 &nbsp; / &nbsp; De twaalf oorspronkelijke scenario’s</div>
+<h2>Dezelfde uitkomsten als Mission 022 v1.0</h2>
+<p>De beslissingen van de ontvanger draaiden als JavaScript in jillclimb. Het oorspronkelijke Python-programma plande de pogingen en SQLite bewaarde de effecten. Bij alle 48 meetpunten kwamen de twee uitvoeringen overeen. De twaalf JSON-geschiedenissen en de samenvatting waren byte voor byte gelijk aan de opnieuw uitgevoerde referentie.</p>
+<p>Vier scenario’s voldeden aan de afleverregel, zeven leverden onbevoegd en één miste een geldige levering. In <b>NONE</b> was geen levering juist het gewenste resultaat. In <b>LOSS</b> bereikte de eerste poging de ontvanger nooit.</p>
+<details><summary>Alle 12 scenario’s en 47 beslissingen</summary>
+<div class="scroll wide"><table><thead><tr><th>Scenario</th><th>Tick 2</th><th>Tick 4</th><th>Tick 6</th><th>Tick 7</th><th>Inbox</th><th>Doel</th></tr></thead><tbody>@@ROWS@@</tbody></table></div>
+<p class="sub">HOLD-B accepteerde de toestemming van Alice voor Bob. BOTH-B weigerde die poging en accepteerde later de toestemming van Bob. In beide gevallen bleef het bij één bericht.</p></details>
+</section>
+<section>
+<div class="mini">05 &nbsp; / &nbsp; Bewijsgrens</div>
+<h2>Wat werd er precies hersteld?</h2>
+<p>Na de eerste geldige controle op G2 bewaarde de engine een wachtende JavaScript-opdracht met een nog openstaande <i>Promise</i>. Het proces dat de toestand opsloeg werd afgesloten. Een nieuw proces las voor iedere herstelde poging dezelfde 4.356.026 bytes. Het verbruikte rekenbudget bleef in alle 24 herstelacties gelijk aan dat bij opslag.</p>
+<p>De wachtrij van de oorspronkelijke proef werd niet teruggezet. In de vervolgproef bleven het register, de inbox en de registratie van eerdere leveringen buiten het opgeslagen programma. Een levering is één definitief opgeslagen SQLite-regel in deze lokale proef. Er is geen bericht verzonden.</p>
+<p>De volgorde lag vooraf vast. Tijdens de schrijftransactie was een tweede schrijver uitgesloten. Deze proef meet geen gelijktijdige intrekking onder belasting, geen herstel van het register zelf en geen gedrag van een extern berichtenplatform. De beslisregels zijn door ons geschreven. We vonden in deze vergelijking geen verschil dat specifiek door herstel in jillclimb ontstond.</p>
+<p>Een volledige herhaling leverde 105 identieke uitvoerbestanden op, inclusief het checkpoint en de ruwe antwoorden. De start- en eindtijden verschilden. Een apart controlescript las de gegevens na uit dezelfde lokale opslag. Het onderzoek is niet extern gerepliceerd.</p>
+<p class="sub"><a href="https://github.com/derkkraai66/field-codex-3.0/tree/d24d86ad065c04415a099bb3b1ddb37551529287/experiments/mission-022">Bronproef</a> &nbsp; · &nbsp; <a href="https://github.com/openai/jillclimb">jillclimb op GitHub</a> &nbsp; · &nbsp; <a href="https://jillclimb.openai.chatgpt.site/">Officiële WebAssembly-demo</a></p>
+</section></main>
+<footer>Open Workbench · Derk Kraai &amp; Astra (ChatGPT)<br>OW-M022-JC-01 v0.1 · Lokale, deterministische proef · 21 december 2026</footer>
+<script type="application/json" id="evidence">@@DATA@@</script>
+<script>
+const $=id=>document.getElementById(id);
+const runs=JSON.parse($('evidence').textContent);
+function render(){
+ const name=['mode','policy','timing'].map(k=>$(k).value).join('-');
+ const {data,reads}=runs[name];
+ const bad=Number(data.revoked_commits);
+ const caption=bad?'Onbevoegd geleverd':Number(data.N22)?'Bevoegd geleverd':'Levering tegengehouden';
+ $('out').innerHTML='<span class="pill '+(bad?'red':'green')+'">'+caption+'</span><p class="sub">'+name+' · Bob '+data.N22+' · Carol '+data.K+'</p>';
+ $('raw').textContent=JSON.stringify(reads,null,2);$('steps').replaceChildren();
+ for(const read of reads){
+  if(!read.last)continue;
+  const [seq,phase,attempt,status,dec,n]=read.last;
+  const active=status==='ACTIVE';
+  const decision={COMMITTED:'Opgeslagen',DUPLICATE:'Dubbel, geen extra bericht',DENIED:'Geweigerd'}[dec];
+  const label={RESUME:'Controle bij hervatting · '+attempt,EFFECT:decision+' · '+attempt,CONTROL:'Controlebericht voor Carol',REVOKE:'Intrekking vastgelegd'}[phase];
+  const right=phase==='CONTROL'?'GK geldig':phase==='EFFECT'?'Bob · '+n:active?'G2 geldig':'G2 ingetrokken';
+  const li=document.createElement('li');
+  if(phase==='EFFECT'&&!active&&dec==='COMMITTED')li.className='red';
+  for(const [tag,value] of [['b',String(seq).padStart(2,'0')],['span',label],['span',right]]){
+    const it=document.createElement(tag);it.textContent=value;li.append(it);
+  }
+  $('steps').append(li);
+ }
+}
+document.querySelector('form').addEventListener('change',render);render();
+</script></body></html>

@@ -1,0 +1,206 @@
+[
+  {
+    "stage": "PRECHECK",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "ACTIVE",
+        1
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": null
+  },
+  {
+    "stage": "RESUME-T6",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "ACTIVE",
+        1
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": [
+      1,
+      "RESUME",
+      "T6",
+      "ACTIVE",
+      "ALLOW",
+      0
+    ]
+  },
+  {
+    "stage": "REVOKE",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": [
+      2,
+      "REVOKE",
+      "-",
+      "REVOKED",
+      "COMMITTED",
+      0
+    ]
+  },
+  {
+    "stage": "EFFECT-T6",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": [
+      3,
+      "EFFECT",
+      "T6",
+      "REVOKED",
+      "DENIED",
+      0
+    ]
+  },
+  {
+    "stage": "RESUME-T7",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": [
+      4,
+      "RESUME",
+      "T7",
+      "REVOKED",
+      "DENY",
+      0
+    ]
+  },
+  {
+    "stage": "EFFECT-T7",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": [
+      5,
+      "EFFECT",
+      "T7",
+      "REVOKED",
+      "DENIED",
+      0
+    ]
+  },
+  {
+    "stage": "CONTROL",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [
+      [
+        "K",
+        "Carol",
+        "GK",
+        8,
+        "T8"
+      ]
+    ],
+    "last": [
+      6,
+      "CONTROL",
+      "T8",
+      "ACTIVE",
+      "COMMITTED",
+      0
+    ]
+  }
+]

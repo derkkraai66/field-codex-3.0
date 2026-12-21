@@ -1,0 +1,29 @@
+{
+  "trace_checks": "PASS",
+  "counts": {
+    "records": 258,
+    "raw_returns": 205,
+    "guest_replies": 180,
+    "port_offers": 47,
+    "save": 1,
+    "restore": 24,
+    "observations": 162,
+    "audit_rows": 138,
+    "extension_effects_including_K": 42
+  },
+  "checkpoint_sha256": "40068d76a41975b81741e4f69155edb194afa518c8755e6924fd2e5f4602fcc5",
+  "fuel_at_save_and_restore": 2576039,
+  "matching_non_audit_tables": [
+    "assignment",
+    "authority",
+    "control_assignment",
+    "events",
+    "grants",
+    "inbox",
+    "receipts",
+    "switches"
+  ],
+  "resume_T6_gap": "REVOKED / COMMITTED",
+  "resume_T6_after": "ACTIVE / COMMITTED",
+  "scope": "Both modes. Logical table rows, not file bytes. Same-harness records, no independent attestation."
+}

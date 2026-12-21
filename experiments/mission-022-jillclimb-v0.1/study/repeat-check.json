@@ -1,0 +1,62 @@
+{
+  "port": {
+    "schedules": 12,
+    "published_files": 3,
+    "INVALID": 7,
+    "checkpoints": 48,
+    "receipts": 47,
+    "inbox_rows": 10,
+    "MET": 4,
+    "MISSED": 1
+  },
+  "extension": {
+    "runs": 24,
+    "matching_pairs": 12,
+    "totals": {
+      "valid_commits": 12,
+      "duplicate": 12,
+      "control_commits": 24,
+      "revoked_commits": 6,
+      "denied": 18
+    },
+    "by_mode": {
+      "restore": {
+        "valid_commits": 6,
+        "duplicate": 6,
+        "control_commits": 12,
+        "revoked_commits": 3,
+        "denied": 9
+      },
+      "live": {
+        "valid_commits": 6,
+        "duplicate": 6,
+        "control_commits": 12,
+        "revoked_commits": 3,
+        "denied": 9
+      }
+    },
+    "by_policy": {
+      "cached": {
+        "revoked_commits": 4,
+        "valid_commits": 4,
+        "duplicate": 8,
+        "control_commits": 8
+      },
+      "resume": {
+        "revoked_commits": 2,
+        "valid_commits": 4,
+        "duplicate": 2,
+        "control_commits": 8,
+        "denied": 8
+      },
+      "commit": {
+        "revoked_commits": 0,
+        "valid_commits": 4,
+        "duplicate": 2,
+        "control_commits": 8,
+        "denied": 10
+      }
+    }
+  },
+  "record_checks": "PASS"
+}

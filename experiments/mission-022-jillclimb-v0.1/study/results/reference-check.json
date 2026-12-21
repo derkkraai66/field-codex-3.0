@@ -1,0 +1,19 @@
+{
+  "pinned_commit": "d24d86ad065c04415a099bb3b1ddb37551529287",
+  "verified_blobs": 4,
+  "files_matched_byte_for_byte": [
+    "BOTH-B.json",
+    "HOLD-B.json",
+    "summary.csv"
+  ],
+  "schedules": 12,
+  "counts": {
+    "checkpoints": 48,
+    "receipts": 47,
+    "inbox_rows": 10,
+    "INVALID": 7,
+    "MET": 4,
+    "MISSED": 1
+  },
+  "scope": "Original Python and SQLite baseline. Same databases, fresh read-only connections. No jillclimb claim."
+}

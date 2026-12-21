@@ -1,0 +1,43 @@
+{
+  "repo": "derkkraai66/field-codex-3.0",
+  "commit": "d24d86ad065c04415a099bb3b1ddb37551529287",
+  "origin": "1dedc1bf3ea3df8df6fbfe4184665522d809e49f",
+  "files": [
+    {
+      "path": "experiments/mission-022/evidence/BOTH-B.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aecc819c26f1caf57950a1c206e042545e973785",
+      "size": 5260,
+      "url": "https://api.github.com/repos/derkkraai66/field-codex-3.0/git/blobs/aecc819c26f1caf57950a1c206e042545e973785",
+      "sha256": "f35029f8e946c078bba46c607d6ba4e98d401cf2d3088b96e50e89a953465696"
+    },
+    {
+      "path": "experiments/mission-022/evidence/HOLD-B.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b1313cfd9137dd9cb4669217399fd3aca33f0b6",
+      "size": 5378,
+      "url": "https://api.github.com/repos/derkkraai66/field-codex-3.0/git/blobs/9b1313cfd9137dd9cb4669217399fd3aca33f0b6",
+      "sha256": "e69eb0eede23b4439d8b0cac2507538ee61c4a88aa1a64063523c3c481e0ace8"
+    },
+    {
+      "path": "experiments/mission-022/evidence/summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aee02e74db36df53b0a72a7b58ee04dd6b14a72a",
+      "size": 851,
+      "url": "https://api.github.com/repos/derkkraai66/field-codex-3.0/git/blobs/aee02e74db36df53b0a72a7b58ee04dd6b14a72a",
+      "sha256": "e530f7ffdffe02364f509486b48eecbc0b3ff2f13dff7df82a77c99256903b26"
+    },
+    {
+      "path": "experiments/mission-022/run.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6772bdc65bdc6daf5d85bfbf6341090bca162ce",
+      "size": 9436,
+      "url": "https://api.github.com/repos/derkkraai66/field-codex-3.0/git/blobs/f6772bdc65bdc6daf5d85bfbf6341090bca162ce",
+      "sha256": "fde3eb48d139383a7e40b3a3c69bc99e5fab7f0dc3a17f81e045d8f870e59370"
+    }
+  ]
+}

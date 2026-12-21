@@ -1,0 +1,12 @@
+{
+  "site": "https://jillclimb.openai.chatgpt.site/",
+  "upstream": "https://github.com/openai/jillclimb",
+  "assets": ["engine.js", "engine_bg.wasm", "NOTICES.txt", "conformance.json"],
+  "query": "?v=7113f485189d6773",
+  "demo_reported_commit": "21d8675eb9e29cb35c0b04968eae1e340e507b25",
+  "public_repo_head_inspected_separately": "0ebfe1cd020ea3e119eb54b6032e7ad606cece77",
+  "source_of_build_label": "Demo conformance.json and the short commit printed in the demo; no source-to-binary attestation. The binary was not compiled from the separately inspected GitHub HEAD.",
+  "retrieved_utc": "2026-12-21",
+  "engine_js_sha256": "a5dcf4d6d536a63211d9a967ed1d65905cb12336df0c2f61322e12d22c5fb555",
+  "engine_wasm_sha256": "ef0dad15fecfea83e2705c4b386774db8ad90fc8037660dbab40f63ae5edd3df"
+}

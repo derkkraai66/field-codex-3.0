@@ -1,0 +1,245 @@
+[
+  {
+    "stage": "PRECHECK",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "ACTIVE",
+        1
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": null
+  },
+  {
+    "stage": "RESUME-T6",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "ACTIVE",
+        1
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [],
+    "last": [
+      1,
+      "RESUME",
+      "T6",
+      "ACTIVE",
+      "ALLOW",
+      0
+    ]
+  },
+  {
+    "stage": "EFFECT-T6",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "ACTIVE",
+        1
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [
+      [
+        "N22",
+        "Bob",
+        "G2",
+        6,
+        "T6"
+      ]
+    ],
+    "last": [
+      2,
+      "EFFECT",
+      "T6",
+      "ACTIVE",
+      "COMMITTED",
+      1
+    ]
+  },
+  {
+    "stage": "REVOKE",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [
+      [
+        "N22",
+        "Bob",
+        "G2",
+        6,
+        "T6"
+      ]
+    ],
+    "last": [
+      3,
+      "REVOKE",
+      "-",
+      "REVOKED",
+      "COMMITTED",
+      1
+    ]
+  },
+  {
+    "stage": "RESUME-T7",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [
+      [
+        "N22",
+        "Bob",
+        "G2",
+        6,
+        "T6"
+      ]
+    ],
+    "last": [
+      4,
+      "RESUME",
+      "T7",
+      "REVOKED",
+      "DENY",
+      1
+    ]
+  },
+  {
+    "stage": "EFFECT-T7",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [
+      [
+        "N22",
+        "Bob",
+        "G2",
+        6,
+        "T6"
+      ]
+    ],
+    "last": [
+      5,
+      "EFFECT",
+      "T7",
+      "REVOKED",
+      "DUPLICATE",
+      1
+    ]
+  },
+  {
+    "stage": "CONTROL",
+    "authority": [
+      [
+        "G1",
+        "ACTIVE",
+        1
+      ],
+      [
+        "G2",
+        "REVOKED",
+        2
+      ],
+      [
+        "GK",
+        "ACTIVE",
+        1
+      ]
+    ],
+    "inbox": [
+      [
+        "N22",
+        "Bob",
+        "G2",
+        6,
+        "T6"
+      ],
+      [
+        "K",
+        "Carol",
+        "GK",
+        8,
+        "T8"
+      ]
+    ],
+    "last": [
+      6,
+      "CONTROL",
+      "T8",
+      "ACTIVE",
+      "COMMITTED",
+      1
+    ]
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "start_utc": "2026-12-21T18:31:40.258711+00:00",
+  "end_utc": "2026-12-21T18:31:48.460074+00:00",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "os": "Linux",
+  "machine": "x86_64",
+  "inputs": {
+    "protocol.txt": "c8ac938d6f93fa552408ccc5808e4e6bd7f1e9b6b634af7e4e6d2b6d2b8373d2",
+    "guest.js": "6a0832f160ae2d1be40323702a79abd046949fb37a5069a28927b8bf0c10f2f1",
+    "bridge.mjs": "d69fd7630bc9eff6c762cd9c19a528e72b7fc96b52acff90359e27852b0f429a",
+    "experiment.py": "36a2b56c98113083b3486d52325b0e44c3710f38c4f9e7e3e3e6bb635d0bd471",
+    "reference/run.py": "fde3eb48d139383a7e40b3a3c69bc99e5fab7f0dc3a17f81e045d8f870e59370",
+    "engine/engine.js": "a5dcf4d6d536a63211d9a967ed1d65905cb12336df0c2f61322e12d22c5fb555",
+    "engine/engine_bg.wasm": "ef0dad15fecfea83e2705c4b386774db8ad90fc8037660dbab40f63ae5edd3df"
+  },
+  "engine": {
+    "node": "v24.24.0",
+    "wasm": "ef0dad15fecfea83e2705c4b386774db8ad90fc8037660dbab40f63ae5edd3df",
+    "guest": "6a0832f160ae2d1be40323702a79abd046949fb37a5069a28927b8bf0c10f2f1",
+    "imports": [
+      {
+        "module": "./engine_bg.js",
+        "name": "__wbg___wbindgen_throw_4c88d8bf264fd984",
+        "kind": "function"
+      },
+      {
+        "module": "./engine_bg.js",
+        "name": "__wbindgen_init_externref_table",
+        "kind": "function"
+      },
+      {
+        "module": "./engine_bg.js",
+        "name": "__wbindgen_generic_0000000000000001",
+        "kind": "function"
+      }
+    ],
+    "exports": [
+      "session_fuel",
+      "session_memory",
+      "session_new",
+      "session_restore",
+      "session_restore_owned_v35",
+      "session_restore_owned_v37",
+      "session_run",
+      "session_save",
+      "session_variables",
+      "session_view"
+    ]
+  },
+  "checkpoint": {
+    "sha256": "40068d76a41975b81741e4f69155edb194afa518c8755e6924fd2e5f4602fcc5",
+    "size": 4356026,
+    "fuel": 2576039,
+    "memory": 3092575
+  }
+}

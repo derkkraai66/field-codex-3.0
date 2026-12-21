@@ -1,0 +1,17 @@
+{
+  "byte_identical_files": [
+    "BASE-A.json",
+    "BASE-B.json",
+    "BOTH-A.json",
+    "BOTH-B.json",
+    "HOLD-A.json",
+    "HOLD-B.json",
+    "LATE-A.json",
+    "LATE-B.json",
+    "LOSS.json",
+    "NONE.json",
+    "SAME.json",
+    "STUCK.json",
+    "summary.csv"
+  ]
+}
