@@ -1,0 +1,37 @@
+A A 100 0 0 0 0 10
+A B 100 0 0 0 0 10
+A C 100 0 0 0 0 10
+B A 100 50 0 0 0 10
+B B 53 3 0 47 0 0
+B C 50 0 0 50 0 0
+C A 100 1 0 0 0 10
+C B 100 1 0 0 0 10
+C C 99 0 0 1 0 10
+D A 100 10 0 0 0 10
+D B 100 10 0 0 0 10
+D C 90 0 0 10 0 10
+E A 100 20 0 0 0 10
+E B 85 5 0 15 0 10
+E C 80 0 0 20 0 10
+F A 100 50 0 0 5 10
+F B 53 3 0 47 5 0
+F C 50 0 0 50 5 0
+G A 100 10 0 0 0 10
+G B 93 3 0 7 0 10
+G C 90 0 0 10 0 10
+H A 100 0 0 0 0 10
+H B 100 0 0 0 0 10
+H C 100 0 0 0 0 10
+I A 100 40 0 0 0 10
+I B 63 3 0 37 0 10
+I C 60 0 0 40 0 10
+J A 100 10 0 0 0 10
+J B 93 3 0 7 0 10
+J C 90 0 0 10 0 10
+lag 0 bad 0
+lag 1 bad 1
+lag 3 bad 3
+lag 10 bad 10
+lag 50 bad 50
+Late registration, after request before registration [51, 52, 53]
+Missing witness UNVERIFIED. All checks matched predictions.
