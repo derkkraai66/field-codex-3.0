@@ -1,0 +1,120 @@
+[
+  {
+    "id": "OW022LocalRun001",
+    "name": "OW022 local resume",
+    "active": false,
+    "nodes": [
+      {
+        "name": "Start",
+        "id": "9fc5fb41-fe36-4d50-822e-f836780712be",
+        "type": "n8n-nodes-base.webhook",
+        "typeVersion": 2,
+        "parameters": {
+          "httpMethod": "POST",
+          "path": "ow022",
+          "responseMode": "onReceived",
+          "options": {}
+        },
+        "position": [
+          0,
+          0
+        ],
+        "webhookId": "32961b27-488a-4555-8001-f0e916ea9a82"
+      },
+      {
+        "name": "Checkpoint",
+        "id": "e0282a10-be24-4bf7-85e5-f170767c4c57",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "parameters": {
+          "method": "POST",
+          "url": "=http://127.0.0.1:8137/checkpoint/{{ $json.body.job }}/{{ $execution.id }}",
+          "options": {},
+          "sendHeaders": true,
+          "headerParameters": {
+            "parameters": [
+              {
+                "name": "X-Resume",
+                "value": "={{ $execution.resumeUrl }}"
+              }
+            ]
+          }
+        },
+        "position": [
+          240,
+          0
+        ]
+      },
+      {
+        "name": "Pause",
+        "id": "82a3dbec-73e6-4b33-9e59-e7cecdbf40df",
+        "type": "n8n-nodes-base.wait",
+        "typeVersion": 1.1,
+        "parameters": {
+          "resume": "webhook",
+          "httpMethod": "POST",
+          "responseMode": "onReceived",
+          "options": {}
+        },
+        "position": [
+          480,
+          0
+        ],
+        "webhookId": "0f854e44-bd39-4714-8ab6-b94c581f6ac4"
+      },
+      {
+        "name": "Attempt",
+        "id": "7db859ae-3584-4ed6-808e-8920a0b2c337",
+        "type": "n8n-nodes-base.httpRequest",
+        "typeVersion": 4.2,
+        "parameters": {
+          "method": "POST",
+          "url": "=http://127.0.0.1:8137/attempt/{{ $('Start').first().json.body.job }}/{{ $execution.id }}/{{ $('Start').first().json.body.grant }}",
+          "options": {}
+        },
+        "position": [
+          720,
+          0
+        ]
+      }
+    ],
+    "connections": {
+      "Start": {
+        "main": [
+          [
+            {
+              "node": "Checkpoint",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Checkpoint": {
+        "main": [
+          [
+            {
+              "node": "Pause",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      },
+      "Pause": {
+        "main": [
+          [
+            {
+              "node": "Attempt",
+              "type": "main",
+              "index": 0
+            }
+          ]
+        ]
+      }
+    },
+    "settings": {
+      "executionOrder": "v1"
+    }
+  }
+]

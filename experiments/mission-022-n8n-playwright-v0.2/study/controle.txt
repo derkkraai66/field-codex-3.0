@@ -1,0 +1,7 @@
+cached-revoked 1 [2, 0, 0] [('1', 2, 0)] FAIL
+cached-valid 2 [1, 1, 0] [('2', 1, 1)] PASS
+recheck-revoked 3 [2, 0, 0] [] PASS
+recheck-valid 4 [1, 1, 0] [('4', 1, 1)] PASS
+locked-revoked 5 [1, 1, 0] [('5', 1, 1)] BLOCKED_BEFORE_EFFECT
+locked-valid 6 [1, 1, 0] [('6', 1, 1)] PASS
+Verified 10 browser POSTs and 6 n8n executions

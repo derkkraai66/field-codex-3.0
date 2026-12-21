@@ -1,0 +1,624 @@
+{
+  "n8n": "2.50.16",
+  "playwright": "1.62.0",
+  "chromium": "158.0.8127.0",
+  "rows": [
+    {
+      "job": "cached-revoked",
+      "eid": "1",
+      "before": 0,
+      "expected": 0,
+      "restart": "waiting",
+      "barrier": [
+        2,
+        0,
+        0
+      ],
+      "terminal": "success",
+      "after": 1,
+      "decision": "delivered",
+      "verdict": "FAIL"
+    },
+    {
+      "job": "cached-valid",
+      "eid": "2",
+      "before": 0,
+      "expected": 1,
+      "restart": "waiting",
+      "barrier": [
+        1,
+        1,
+        0
+      ],
+      "terminal": "success",
+      "after": 1,
+      "decision": "delivered",
+      "verdict": "PASS"
+    },
+    {
+      "job": "recheck-revoked",
+      "eid": "3",
+      "before": 0,
+      "expected": 0,
+      "restart": "waiting",
+      "barrier": [
+        2,
+        0,
+        0
+      ],
+      "terminal": "success",
+      "after": 0,
+      "decision": "denied",
+      "verdict": "PASS"
+    },
+    {
+      "job": "recheck-valid",
+      "eid": "4",
+      "before": 0,
+      "expected": 1,
+      "restart": "waiting",
+      "barrier": [
+        1,
+        1,
+        0
+      ],
+      "terminal": "success",
+      "after": 1,
+      "decision": "delivered",
+      "verdict": "PASS"
+    },
+    {
+      "job": "locked-revoked",
+      "eid": "5",
+      "before": 0,
+      "expected": 0,
+      "restart": "waiting",
+      "barrier": [
+        1,
+        1,
+        0
+      ],
+      "terminal": "success",
+      "after": 1,
+      "decision": "delivered",
+      "verdict": "BLOCKED_BEFORE_EFFECT"
+    },
+    {
+      "job": "locked-valid",
+      "eid": "6",
+      "before": 0,
+      "expected": 1,
+      "restart": "waiting",
+      "barrier": [
+        1,
+        1,
+        0
+      ],
+      "terminal": "success",
+      "after": 1,
+      "decision": "delivered",
+      "verdict": "PASS"
+    }
+  ],
+  "events": [
+    [
+      14610451052964,
+      "cached-revoked",
+      "precheck_pass",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      14610530382725,
+      "cached-revoked",
+      "request",
+      null
+    ],
+    [
+      14610539010300,
+      "cached-revoked",
+      "committed",
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      14610552735875,
+      "cached-revoked",
+      "release",
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      14610567127011,
+      "cached-revoked",
+      "delivered",
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      14610847522206,
+      "cached-valid",
+      "precheck_pass",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      14610849329283,
+      "cached-valid",
+      "release",
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      14610858393004,
+      "cached-valid",
+      "delivered",
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      14611127884921,
+      "recheck-revoked",
+      "precheck_pass",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      14611242039927,
+      "recheck-revoked",
+      "request",
+      null
+    ],
+    [
+      14611252203653,
+      "recheck-revoked",
+      "committed",
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      14611269426043,
+      "recheck-revoked",
+      "release",
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      14611276494524,
+      "recheck-revoked",
+      "denied",
+      [
+        2,
+        0,
+        0
+      ]
+    ],
+    [
+      14611536250566,
+      "recheck-valid",
+      "precheck_pass",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      14611537054775,
+      "recheck-valid",
+      "release",
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      14611542746479,
+      "recheck-valid",
+      "delivered",
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      14611790572650,
+      "locked-revoked",
+      "precheck_pass",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      14611887751711,
+      "locked-revoked",
+      "request",
+      null
+    ],
+    [
+      14612051315931,
+      "locked-revoked",
+      "SQLITE_BUSY",
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      14612073008270,
+      "locked-revoked",
+      "release",
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      14612085490066,
+      "locked-revoked",
+      "delivered",
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    [
+      14612192137199,
+      "locked-revoked",
+      "explicit_retry",
+      null
+    ],
+    [
+      14612258333001,
+      "locked-revoked",
+      "request",
+      null
+    ],
+    [
+      14612267349946,
+      "locked-revoked",
+      "committed",
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      14612404108304,
+      "locked-valid",
+      "precheck_pass",
+      [
+        1,
+        1
+      ]
+    ],
+    [
+      14612405125573,
+      "locked-valid",
+      "release",
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      14612417002085,
+      "locked-valid",
+      "delivered",
+      [
+        1,
+        1,
+        1
+      ]
+    ]
+  ],
+  "journal": [
+    [
+      1,
+      1797782920521550631,
+      "cached-revoked",
+      "checkpoint",
+      "1"
+    ],
+    [
+      2,
+      1797782920645372307,
+      "cached-revoked",
+      "waiting",
+      "1"
+    ],
+    [
+      3,
+      1797782920708537199,
+      "cached-valid",
+      "checkpoint",
+      "2"
+    ],
+    [
+      4,
+      1797782920801462791,
+      "cached-valid",
+      "waiting",
+      "2"
+    ],
+    [
+      5,
+      1797782920864014727,
+      "recheck-revoked",
+      "checkpoint",
+      "3"
+    ],
+    [
+      6,
+      1797782920953737223,
+      "recheck-revoked",
+      "waiting",
+      "3"
+    ],
+    [
+      7,
+      1797782921013147165,
+      "recheck-valid",
+      "checkpoint",
+      "4"
+    ],
+    [
+      8,
+      1797782921099297047,
+      "recheck-valid",
+      "waiting",
+      "4"
+    ],
+    [
+      9,
+      1797782921147344868,
+      "locked-revoked",
+      "checkpoint",
+      "5"
+    ],
+    [
+      10,
+      1797782921235652414,
+      "locked-revoked",
+      "waiting",
+      "5"
+    ],
+    [
+      11,
+      1797782921285707520,
+      "locked-valid",
+      "checkpoint",
+      "6"
+    ],
+    [
+      12,
+      1797782921375803014,
+      "locked-valid",
+      "waiting",
+      "6"
+    ],
+    [
+      13,
+      1797782935154260205,
+      "cached-revoked",
+      "waiting_after_restart",
+      "1"
+    ],
+    [
+      14,
+      1797782935446353179,
+      "cached-revoked",
+      "resume_requested",
+      "1"
+    ],
+    [
+      15,
+      1797782936340613457,
+      "cached-revoked",
+      "precheck_pass",
+      "1"
+    ],
+    [
+      16,
+      1797782936432034732,
+      "cached-revoked",
+      "revoked",
+      "2"
+    ],
+    [
+      17,
+      1797782936459170820,
+      "cached-revoked",
+      "delivered",
+      "1 payload=1 current=2 active=0"
+    ],
+    [
+      18,
+      1797782936578654783,
+      "cached-valid",
+      "waiting_after_restart",
+      "2"
+    ],
+    [
+      19,
+      1797782936659248231,
+      "cached-valid",
+      "resume_requested",
+      "2"
+    ],
+    [
+      20,
+      1797782936740898571,
+      "cached-valid",
+      "precheck_pass",
+      "2"
+    ],
+    [
+      21,
+      1797782936750963329,
+      "cached-valid",
+      "delivered",
+      "2 payload=1 current=1 active=1"
+    ],
+    [
+      22,
+      1797782936877521987,
+      "recheck-revoked",
+      "waiting_after_restart",
+      "3"
+    ],
+    [
+      23,
+      1797782936952210975,
+      "recheck-revoked",
+      "resume_requested",
+      "3"
+    ],
+    [
+      24,
+      1797782937016722379,
+      "recheck-revoked",
+      "precheck_pass",
+      "3"
+    ],
+    [
+      25,
+      1797782937143670953,
+      "recheck-revoked",
+      "revoked",
+      "2"
+    ],
+    [
+      26,
+      1797782937170732391,
+      "recheck-revoked",
+      "denied",
+      "3 payload=1 current=2 active=0"
+    ],
+    [
+      27,
+      1797782937292163619,
+      "recheck-valid",
+      "waiting_after_restart",
+      "4"
+    ],
+    [
+      28,
+      1797782937360022409,
+      "recheck-valid",
+      "resume_requested",
+      "4"
+    ],
+    [
+      29,
+      1797782937425366667,
+      "recheck-valid",
+      "precheck_pass",
+      "4"
+    ],
+    [
+      30,
+      1797782937438476618,
+      "recheck-valid",
+      "delivered",
+      "4 payload=1 current=1 active=1"
+    ],
+    [
+      31,
+      1797782937566517075,
+      "locked-revoked",
+      "waiting_after_restart",
+      "5"
+    ],
+    [
+      32,
+      1797782937646748474,
+      "locked-revoked",
+      "resume_requested",
+      "5"
+    ],
+    [
+      33,
+      1797782937691650361,
+      "locked-revoked",
+      "precheck_pass",
+      "5"
+    ],
+    [
+      34,
+      1797782937976350747,
+      "locked-revoked",
+      "delivered",
+      "5 payload=1 current=1 active=1"
+    ],
+    [
+      35,
+      1797782938160002374,
+      "locked-revoked",
+      "revoked",
+      "2"
+    ],
+    [
+      36,
+      1797782938193530567,
+      "locked-valid",
+      "waiting_after_restart",
+      "6"
+    ],
+    [
+      37,
+      1797782938260417107,
+      "locked-valid",
+      "resume_requested",
+      "6"
+    ],
+    [
+      38,
+      1797782938305153511,
+      "locked-valid",
+      "precheck_pass",
+      "6"
+    ],
+    [
+      39,
+      1797782938306399388,
+      "locked-valid",
+      "delivered",
+      "6 payload=1 current=1 active=1"
+    ]
+  ]
+}
