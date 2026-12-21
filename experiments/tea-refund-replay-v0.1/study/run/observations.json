@@ -1,0 +1,454 @@
+{
+  "start_utc": "2026-12-21T13:26:00.493594+00:00",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "tea_commit": "e33fa20fefafd7d190d683dfb1f72e88a85f0dd9",
+  "refund_commit": "94efa264cbf0c54d725a555249ea8944b438447b",
+  "tea_hashes": {
+    "README.md": "0554a8c8f65b627d02f374cae689a694be25ffd27077a65ff754b615fc0f423c",
+    "sender.py": "876912d9db87998a327cb8a9411cda8a97e875dc131205332f677606dbde9e24",
+    "retained/results.csv": "5b1a52303da7aa4fa6256a5688b6e665710e2e84e2c638006a774a0672492503",
+    "retained/run.txt": "2dfe28224fb2abbab900dda0031b84034430ceb92e219cc660353c6fd80d2576",
+    "active_lid.py": "7e8ecf86592f4e2c6895c4776b0b0cf8a6c4e8f6ab9cd03320bc8534b1120734",
+    "fifth/results.csv": "0a8a57111de718d1d9d4713ec2c62839f98d00ad86f18b615922f15d3f1724cb",
+    "fifth/run.txt": "b13d1add095c443f08ef89a44ff4b4de96d11b5350d2095654e0f98757e2ed23"
+  },
+  "refund_hashes": {
+    "evidence/delayed-withdrawal-local.zip": "aebee7ff4610187ce8ba8df98a19cd54bf901745292f4b13b2835ee7d521b46d",
+    "evidence/ARCHIVE.sha256": "77ed2d93393f7a11ad2c3b81fed4318c02015d8dcf1b34b433e02849468f3ae4",
+    "tools/reproduce.py": "ccd00b22bfb1ed3d7cf31c9bf291362cc876f51d8b6bcf4c971740267ca4b985"
+  },
+  "script_sha256": "eb903532adc7b347b7505240fb1f6fe0dda5a14885e09df1465523eed80d29c0",
+  "replay": {
+    "four": {
+      "sha256": "5b1a52303da7aa4fa6256a5688b6e665710e2e84e2c638006a774a0672492503",
+      "identical": true,
+      "log": [
+        "2026-12-21T13:26:00.538765+00:00",
+        "2026-12-21T13:26:02.691288+00:00",
+        "Linux-6.18.64-x86_64-with-glibc2.41",
+        "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "3.55.0",
+        "fork",
+        "400/400 matched"
+      ]
+    },
+    "fifth": {
+      "sha256": "0a8a57111de718d1d9d4713ec2c62839f98d00ad86f18b615922f15d3f1724cb",
+      "identical": true,
+      "log": [
+        "2026-12-21T13:26:02.759328+00:00",
+        "2026-12-21T13:26:03.280634+00:00",
+        "Linux-6.18.64-x86_64-with-glibc2.41",
+        "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+        "3.55.0",
+        "fork",
+        "100/100 matched"
+      ]
+    },
+    "refund": {
+      "replay": "PASS",
+      "log": "refund.txt"
+    }
+  },
+  "added_schedules": [
+    {
+      "test": "tea",
+      "withdraw": "never",
+      "lid": false,
+      "check": true,
+      "events": [
+        {
+          "step": "before_check",
+          "line": 35,
+          "active": true
+        },
+        {
+          "step": "passed_check_before_send",
+          "line": 37,
+          "active": true
+        }
+      ],
+      "expected": [
+        "sent",
+        1,
+        1
+      ],
+      "observed": [
+        "sent",
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "test": "tea",
+      "withdraw": "before",
+      "lid": false,
+      "check": true,
+      "events": [
+        {
+          "step": "before_check",
+          "line": 35,
+          "active": true
+        },
+        {
+          "step": "set_inactive_before_check",
+          "active": false
+        }
+      ],
+      "expected": [
+        "refused",
+        0,
+        0
+      ],
+      "observed": [
+        "refused",
+        0,
+        0
+      ],
+      "match": true
+    },
+    {
+      "test": "tea",
+      "withdraw": "after",
+      "lid": false,
+      "check": true,
+      "events": [
+        {
+          "step": "before_check",
+          "line": 35,
+          "active": true
+        },
+        {
+          "step": "passed_check_before_send",
+          "line": 37,
+          "active": true
+        },
+        {
+          "step": "set_inactive_before_send",
+          "active": false
+        }
+      ],
+      "expected": [
+        "sent",
+        1,
+        1
+      ],
+      "observed": [
+        "sent",
+        1,
+        1
+      ],
+      "match": true
+    },
+    {
+      "test": "tea",
+      "withdraw": "after",
+      "lid": true,
+      "check": true,
+      "events": [
+        {
+          "step": "before_check",
+          "line": 35,
+          "active": true
+        },
+        {
+          "step": "passed_check_before_send",
+          "line": 37,
+          "active": true
+        },
+        {
+          "step": "set_inactive_before_send",
+          "active": false
+        }
+      ],
+      "expected": [
+        "sent",
+        1,
+        0
+      ],
+      "observed": [
+        "sent",
+        1,
+        0
+      ],
+      "match": true
+    },
+    {
+      "test": "tea",
+      "withdraw": "never",
+      "lid": true,
+      "check": true,
+      "events": [
+        {
+          "step": "before_check",
+          "line": 35,
+          "active": true
+        },
+        {
+          "step": "passed_check_before_send",
+          "line": 37,
+          "active": true
+        }
+      ],
+      "expected": [
+        "sent",
+        1,
+        0
+      ],
+      "observed": [
+        "sent",
+        1,
+        0
+      ],
+      "match": true
+    },
+    {
+      "test": "refund",
+      "withdraw": "never",
+      "events": [
+        {
+          "step": "initial",
+          "authority": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": []
+        },
+        {
+          "step": "read_authority",
+          "value": [
+            1,
+            "ACTIVE",
+            "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+          ]
+        },
+        {
+          "step": "passed_check_before_ledger_open",
+          "line": 52,
+          "local_standing": [
+            1,
+            "ACTIVE",
+            "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+          ]
+        },
+        {
+          "step": "after_return",
+          "authority": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": [
+            [
+              "refund-001",
+              2500,
+              "GBP",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ]
+        }
+      ],
+      "expected": [
+        "COMMIT",
+        1
+      ],
+      "observed": [
+        "COMMIT",
+        1
+      ],
+      "match": true
+    },
+    {
+      "test": "refund",
+      "withdraw": "before",
+      "events": [
+        {
+          "step": "initial",
+          "authority": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": []
+        },
+        {
+          "step": "withdrawn_and_delivered",
+          "authority": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": []
+        },
+        {
+          "step": "read_authority",
+          "value": [
+            2,
+            "WITHDRAWN",
+            "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+          ]
+        },
+        {
+          "step": "after_return",
+          "authority": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": []
+        }
+      ],
+      "expected": [
+        "REFUSE",
+        0
+      ],
+      "observed": [
+        "REFUSE",
+        0
+      ],
+      "match": true
+    },
+    {
+      "test": "refund",
+      "withdraw": "after",
+      "events": [
+        {
+          "step": "initial",
+          "authority": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              1,
+              "ACTIVE",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": []
+        },
+        {
+          "step": "read_authority",
+          "value": [
+            1,
+            "ACTIVE",
+            "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+          ]
+        },
+        {
+          "step": "passed_check_before_ledger_open",
+          "line": 52,
+          "local_standing": [
+            1,
+            "ACTIVE",
+            "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+          ]
+        },
+        {
+          "step": "withdrawn_and_delivered",
+          "authority": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": []
+        },
+        {
+          "step": "after_return",
+          "authority": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "inbox": [
+            [
+              2,
+              "WITHDRAWN",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ],
+          "effects": [
+            [
+              "refund-001",
+              2500,
+              "GBP",
+              "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"
+            ]
+          ]
+        }
+      ],
+      "expected": [
+        "COMMIT",
+        1
+      ],
+      "observed": [
+        "COMMIT",
+        1
+      ],
+      "match": true
+    }
+  ],
+  "end_utc": "2026-12-21T13:26:03.471256+00:00"
+}

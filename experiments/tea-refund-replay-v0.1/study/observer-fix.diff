@@ -1,0 +1,18 @@
+--- ../first-observer.py	2026-12-21 13:26:00.335628864 +0000
++++ test_gap.py	2026-12-21 13:26:00.363564023 +0000
+@@ -48,9 +48,14 @@
+     """Run callback synchronously BEFORE the selected line, then resume unchanged code."""
+     code, first = inspect.getsourcelines(fn)
+     target, = [first+i for i,s in enumerate(code) if s.strip().startswith(prefix)]
++    # CPython may revisit the same 'with' line at context-manager exit.
++    # Only the first arrival occurs before the ledger connection is opened.
++    seen = False
+     def trace(frame, event, arg):
++        nonlocal seen
+         if frame.f_code is fn.__code__:
+-            if event == 'line' and frame.f_lineno == target:
++            if event == 'line' and frame.f_lineno == target and not seen:
++                seen = True
+                 callback(frame.f_locals, target)
+             return trace
+     old = sys.gettrace()

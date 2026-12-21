@@ -1,0 +1,11 @@
+OS: Linux-6.18.64-x86_64-with-glibc2.41
+Python: 3.12.16
+SQLite: 3.55.0
+Command: python -I -B checkpoint.py
+Checkpoint output:
+{"sqlite": "3.55.0", "request_sha256": "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"}
+{"checkpoint": "withdrawal committed upstream, delivery delayed, source unavailable", "decision": "HOLD", "effects": []}
+{"checkpoint": "withdrawal delivered, source available, identical retry", "decision": "REFUSE", "effects": []}
+{"checkpoint": "matched active approval, current source available", "decision": "COMMIT", "effects": [["refund-001", 2500, "GBP", "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"]]}
+{"checkpoint": "deliberate cached-approval control, effect detected after withdrawal", "decision": "COMMIT", "effects": [["refund-001", 2500, "GBP", "210f98c64684b8448749361fcb21e0b276cf93fccb5510c896aba5bd53f95aa0"]]}
+PASS
