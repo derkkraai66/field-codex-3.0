@@ -1,0 +1,12 @@
+{
+  "started": "2026-12-21T19:19:36.852224+00:00",
+  "version": "OW-LM-01 v0.1",
+  "runner_sha256": "24864f924d5b3b9664689b36d123a4c6a3c248c556e4836a6459491b97a50889",
+  "frozen_manifest_sha256": "e601a8a7740ed16d1783f81b409257b4846ede58ca4b9d7f3a4c0a571f4135a1",
+  "python": "3.12.16",
+  "platform": "Linux",
+  "sqlite": "3.55.0",
+  "journal": "WAL",
+  "synchronous": "FULL",
+  "finished": "2026-12-21T19:19:57.469977+00:00"
+}

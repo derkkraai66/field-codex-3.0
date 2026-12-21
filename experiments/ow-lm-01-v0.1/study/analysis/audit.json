@@ -1,0 +1,70 @@
+{
+  "count": 3016,
+  "core": {
+    "READ": {
+      "stops": {
+        "PASS": 153,
+        "FAIL": 213
+      },
+      "late_K": 0,
+      "valid_J": {
+        "0": 366
+      },
+      "breaches_by_profile": {
+        "delay30": 30,
+        "delay90": 61,
+        "lock60": 61,
+        "reboot75": 61
+      }
+    },
+    "WAIT60": {
+      "stops": {
+        "PASS": 275,
+        "FAIL": 91
+      },
+      "late_K": 0,
+      "valid_J": {
+        "60000": 366
+      },
+      "breaches_by_profile": {
+        "delay90": 30,
+        "reboot75": 61
+      }
+    },
+    "GLOBAL": {
+      "stops": {
+        "PASS": 366
+      },
+      "late_K": 548,
+      "valid_J": {
+        "0": 92,
+        "30000": 31,
+        "45000": 76,
+        "60000": 76,
+        "75000": 76,
+        "90000": 15
+      },
+      "breaches_by_profile": {}
+    },
+    "SCOPED": {
+      "stops": {
+        "PASS": 366
+      },
+      "late_K": 0,
+      "valid_J": {
+        "0": 92,
+        "30000": 31,
+        "45000": 76,
+        "60000": 76,
+        "75000": 76,
+        "90000": 15
+      },
+      "breaches_by_profile": {}
+    }
+  },
+  "observed_readbacks": 6032,
+  "physical_lock_lanes": 123,
+  "busy_replies": 245,
+  "crash_committed_records": 122,
+  "forecast_mismatches": []
+}

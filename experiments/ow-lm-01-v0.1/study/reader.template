@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De laatste minuut · Open Workbench · OW-LM-01</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:#192f31;font:17px/1.53 system-ui,sans-serif;--dark:#113b39;--teal:#086252;--line:#c5d2c8;--rust:#9c381b}header{background:var(--dark);color:#fffdf1;padding:2em 0 2.4em}main,header>div,footer{margin:auto;max-width:895px;width:90%}h1,h2,h3,p{margin:0 0 .7em}h1,h2{font:normal clamp(2.7rem,6.9vw,4.6rem)/1.07 Georgia,serif;letter-spacing:-.04em}h1{margin:.5em 0 .29em}h2{font-size:clamp(1.95rem,4.8vw,2.7rem);margin:.23em 0 .45em}h3{font-size:1.04em;margin-top:1.1em}p{max-width:72ch}.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.label,small,.minor{font-size:.84rem;line-height:1.5}.label{text-transform:uppercase;letter-spacing:.11em;font-weight:720;color:var(--teal);font-size:.75rem}header .label{color:#c4e7d4}header p{font-size:clamp(1.04rem,2.3vw,1.32rem);max-width:59ch;line-height:1.43}.time{font-variant-numeric:tabular-nums;font-weight:640;color:#ffd69c;letter-spacing:.03em}.scale{margin-top:24px;padding-top:13px;border-top:1px solid #769990;position:relative}.scale:before{content:'';position:absolute;inset:0 0 auto;height:8px;background:repeating-linear-gradient(90deg,#96bdb2 0 1px,transparent 1px calc(100% / 60));border-right:2px solid #ffd69c}.scale span{color:#d7e7dc;font-size:.81rem}section{border-bottom:1px solid var(--line);padding:2em 0}strong,th{font-weight:690}a{color:inherit;text-underline-offset:3px}nav{display:flex;gap:10px 24px;flex-wrap:wrap;padding-top:18px;font-size:.9em;color:var(--teal)}.panel,aside{background:white;border:1px solid #d6ddd4;padding:clamp(.85em,2.4vw,1.5em);border-radius:14px;margin:1.1em 0}.panel p:last-child,aside p:last-child,section p:last-child{margin-bottom:0}aside{background:#ffead8;border:0;border-left:4px solid #bb5727;color:#632c19;border-radius:0 10px 10px 0}.minor,small{color:#47615f;display:block}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:1em 0}.stat{color:var(--dark);padding:.9em;background:#dcebe1;border-radius:10px;font-size:.92em}.stat b{font:normal clamp(1.7rem,4vw,2.23rem) Georgia,serif;display:block;margin-bottom:.16em}.good{color:var(--teal)}.bad{color:var(--rust)}table{border-collapse:collapse;width:100%;margin:.65em 0 1em;text-align:left;font-size:.94em;font-variant-numeric:tabular-nums}th,td{padding:10px 8px;border-bottom:1px solid #d2dbd4;vertical-align:top}th:first-child,td:first-child{padding-left:0}th:last-child,td:last-child{padding-right:0}thead{color:#425a57;font-size:.86em}tr.best{background:#dfede3}tr.best th{padding-left:7px}.num{text-align:right}td span{display:block;font-size:.86em}.controls{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:10px}label{font-weight:650;font-size:.84rem;min-width:0}select,button{display:block;border:1px solid #8da49e;padding:10px;border-radius:7px;color:var(--dark);background:white;font:inherit;font-weight:520;width:100%;margin-top:4px;min-height:44px;cursor:pointer}select{font-size:1rem}button{width:auto;padding:7px 12px;font-size:.86rem}button:hover,button[aria-pressed=true]{background:var(--dark);color:white}button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #e8a13f;outline-offset:2px}.jump{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 1.25em}.facts{display:grid;grid-template-columns:1fr 1fr;gap:5px 16px}.facts div{padding:9px 0;border-top:1px solid var(--line)}.facts b{display:block;font-variant-numeric:tabular-nums;font-size:1em}summary{cursor:pointer;color:var(--teal);font-weight:670;padding:.55em 0}details{margin:.5em 0;overflow-wrap:anywhere}code{font-size:.9em;overflow-wrap:anywhere}.quote{font:normal 1.5em/1.26 Georgia,serif;color:var(--teal);max-width:33em;margin-top:1em}footer{padding:2em 0 3em}.line{display:flex;gap:10px;border-top:1px solid var(--line);padding:.65em 0}.line b{flex:0 0 110px}.intro{font-size:1.08em}
+@media(max-width:650px){body{font-size:16px}header{padding:1.35em 0 1.7em}section{padding:1.55em 0}.grid{grid-template-columns:1fr;gap:5px}.stat{display:grid;grid-template-columns:113px 1fr;padding:.65em .8em;align-items:center}.stat b{font-size:1.5em;margin:0}.controls{grid-template-columns:1fr 1fr}.controls label:first-child{grid-column:span 2}th,td{padding:8px 4px;overflow-wrap:anywhere}table{font-size:.85em}thead{font-size:.89em}.facts b{font-size:.91em}.line b{flex-basis:87px}.minor,small{font-size:.82rem}nav{gap:8px 16px}.jump{gap:5px}button{font-size:.8rem;padding:5px 9px}.scale span{font-size:.74rem}}
+@media(max-width:410px){#trace table,#btrace table{font-size:.77rem}#detail td span{font-size:.79em}th,td{hyphens:auto}#detail table{font-size:.81rem}} @media print{body{background:white;font-size:10pt}header,header .label,.time,.scale span{background:white;color:#173c37}nav,.jump,.controls,.scale{display:none}header,section{padding:1em 0}table,.panel,.stat,aside{break-inside:avoid}h2,h3{break-after:avoid}}
+</style>
+<header><div>
+<div class="bar label"><span>Open Workbench</span><span>OW-LM-01 &nbsp; / &nbsp; v0.1</span></div>
+<h1>De laatste minuut</h1>
+<p>Je mag tot vijf uur van gedachten veranderen. Het loket ontvangt je intrekking om <span class="time">16:59:59,999</span>. Wie draagt de tijd die de verwerking daarna nog kost?</p>
+<div class="scale bar"><span>16:59:00</span><span>61 meetpunten</span><span>17:00:00</span></div>
+</div></header>
+<main>
+<nav><a href="#uitslag">Uitkomst</a><a href="#kijken">Bekijk de proef</a><a href="#herstel">Herstel</a><a href="#bewijs">Bewijsgrenzen</a></nav>
+<section id="uitslag">
+<div class="label">01 &nbsp; Hoofdproef · tweemaal uitgevoerd</div>
+<h2>Alleen de betrokken opdracht wacht.</h2>
+<p class="intro">In zes scenario’s werkte die regel op elk getest moment. De regel ging wel mis toen we het loket terugzetten naar een oudere kopie. Toen verdween een al bevestigde intrekking.</p>
+<p>J is een geplande levering aan Bob. K is een afzonderlijk toegestane levering aan Carol bij dezelfde ontvanger. We vergelijken steeds twee situaties. In de ene trekken we J in. In de andere sturen we op hetzelfde moment een neutrale melding. Zo zien we ook of een geldige J nog doorgaat.</p>
+<div class="grid">
+<div class="stat"><b>366 / 366</b>intrekkingen definitief gehonoreerd</div>
+<div class="stat"><b>366 / 366</b>geldige leveringen van J binnen 90 s</div>
+<div class="stat"><b>732 / 732</b>leveringen van K op de eerste beurt</div>
+</div>
+<p><strong>Wat vooraf werd toegestaan.</strong> J mag alvast worden voorbereid. Uitvoering mag pas wanneer het loket de periode heeft afgesloten, alle genummerde berichten binnen zijn en geen tijdige intrekking is gevonden. Toen we K ook op de berichten voor J lieten wachten, liep K in 548 gevallen vertraging op.</p>
+<table><thead><tr><th>Beslisregel</th><th class="num">Toch geleverd<br>van 366</th><th class="num">K vertraagd<br>van 732</th><th class="num">Geldige J<br>max. wachttijd</th></tr></thead><tbody>
+<tr><th>Direct lezen</th><td class="num bad">213</td><td class="num">0</td><td class="num">0 s</td></tr>
+<tr><th>Vast 60 s wachten</th><td class="num bad">91</td><td class="num">0</td><td class="num">60 s</td></tr>
+<tr><th>Samen wachten</th><td class="num">0</td><td class="num bad">548</td><td class="num">90 s</td></tr>
+<tr class="best"><th>Alleen J wacht</th><td class="num">0</td><td class="num">0</td><td class="num">90 s</td></tr>
+</tbody></table>
+<p class="minor">Per regel en per uitvoering. ‘Toch geleverd’ telt J na een tijdig ontvangen intrekking. ‘K vertraagd’ betekent dat K de eerste beurt om 17:00 miste. Alle vier regels leverden elke geldige J in de hoofdproef binnen de vooraf gekozen 120 seconden. Bij alleen J wachten gingen er 92 direct door en 274 later.</p>
+<details><summary>Wanneer leverde het systeem J ten onrechte?</summary>
+<table><thead><tr><th>Scenario</th><th>Direct</th><th>Na 60 s</th><th>Samen</th><th>Alleen J</th></tr></thead>
+<tbody><tr><td>Geen storing</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>30 s onderweg</td><td>30</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>90 s onderweg</td><td>61</td><td>30</td><td>0</td><td>0</td></tr>
+<tr><td>Schrijven geblokkeerd tot +60 s</td><td>61</td><td>0</td><td>0</td><td>0</td></tr>
+<tr><td>Herstart op +75 s</td><td>61</td><td>61</td><td>0</td><td>0</td></tr>
+<tr><td>Sluitbericht op +45 s</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table>
+<p class="minor">Elke rij bevat 61 intrekkingen per regel. Elke tijd heeft ook een neutrale tegenproef. Bij gelijke tijd gaat verwerking in het register voor. Bij 30 s vertraging telt een ontvangst op 16:59:30,000 dus nog mee bij direct lezen.</p></details>
+</section>
+<section id="kijken">
+<div class="label">02 &nbsp; Gegevens uit de eerste uitvoering</div>
+<h2>Ga naar de laatste milliseconde.</h2>
+<p>Kies een van de 754 vastgelegde situaties. De vier regels kregen steeds dezelfde berichten. Je kunt ook een proef met een lege inbox vergelijken met een verdwenen intrekking.</p>
+<div class="panel" id="reader">
+<div class="controls">
+<label>Situatie<select id="profile"></select></label>
+<label>Handeling<select id="kind"></select></label>
+<label>Tijdstip<select id="moment"></select></label>
+</div>
+<div class="jump"><button type="button" data-go="L0365">90 s vertraging</button><button type="button" data-go="L0609">Procesuitval</button><button type="button" data-go="L0733">Lege inbox</button><button type="button" data-go="L0743">Oude kopie</button><button type="button" data-go="L0745">Klik onderweg</button></div>
+<div id="detail" aria-live="polite"></div>
+<details id="timeline"><summary>Wat kon de ontvanger per beurt zien?</summary><div id="trace"></div>
+<p class="minor">Het sluitbericht geeft het laatste nummer n. De reeks is volledig als alle nummers 1 tot en met n er zijn. ‘Ja’ onder intrekking betekent dat het register de inhoud al kent. Een eenmaal geleverde opdracht kan in deze proef niet worden teruggehaald.</p></details>
+<noscript>Deze keuzelijst werkt met JavaScript in een gewone browser. De tabellen en het tegenvoorbeeld hieronder blijven zonder script leesbaar.</noscript>
+</div>
+<p><strong>L0365.</strong> Eén milliseconde voor de grens ontvangt het loket de intrekking. Het register krijgt haar om 17:01:29,999. K gaat om 17:00:00 door. Als alleen J wacht, wijst de ontvanger J om 17:01:30 definitief af. In de gekoppelde proef L0366 gaat de geldige J dan precies één keer door.</p>
+<p><strong>De klok van wie?</strong> In L0749 krijgt de afzender pas tien seconden na de grens een bevestiging van een tijdige ontvangst. De intrekking werkt. In L0745 drukt de afzender op dezelfde tijd, maar het loket ontvangt het verzoek één milliseconde te laat. In L0747 is het loket onbereikbaar. In deze twee proeven leveren alle vier de regels J.</p>
+</section>
+<section id="herstel">
+<div class="label">03 &nbsp; Tegenvoorbeeld · buiten de hoofdproef</div>
+<h2>Hetzelfde nummer, een ander bericht.</h2>
+<p>Bij een gewone herstart lazen we alle 122 opgeslagen meldingen van het uitgevallen proces terug. In proef L0743 herstelden we het loket uit een oudere kopie. Daar ontbrak de intrekking die het een milliseconde voor de grens had bevestigd.</p>
+<div class="panel">
+<div class="line"><b>16:59:59,999</b><span>De intrekking heeft nummer 1. Een aparte waarnemer bewaart de bevestiging.</span></div>
+<div class="line"><b>Herstel</b><span>De oude kopie bevat nog geen berichten. De administratie begint opnieuw te tellen.</span></div>
+<div class="line"><b>17:00:00</b><span>Een neutrale sluitnotitie krijgt nummer 1. Het loket meldt dat 1 het laatste nummer is. De reeks lijkt compleet.</span></div>
+<div class="line"><b>Gevolg</b><span class="bad">Alle vier de regels leveren J. Drie doen dat meteen, de regel met een vaste wachttijd na 60 seconden.</span></div>
+</div>
+<p>Vergelijk L0733 en L0743. Na weglating van het proefnummer zijn de registerberichten, sluiting, acht lezingen, beslissingen en leveringen identiek. Alleen het bewaarde bewijs van vóór het terugzetten laat het verschil zien. De beslisregels hadden daar geen toegang toe.</p>
+<aside><p><strong>Onvolledig bewijs heeft ook een prijs.</strong> Bij een ontbrekend bericht of een ontbrekende afsluiting bleef de beslissing voor J nog open op +180 seconden. In beide neutrale tegenproeven miste een geldige J de grens van 120 seconden. K ging bij de regel die alleen J liet wachten telkens meteen door.</p></aside>
+</section>
+<section>
+<div class="label">04 &nbsp; Verkennend vervolg B · na de eerste uitkomst</div>
+<h2>Wat moet het herstel overleven?</h2>
+<p>Nu laat het loket vóór de bevestiging een tweede administratie de volledige melding opslaan. Eén regel gebruikt daarvan alleen het aantal meldingen als ondergrens. De andere leest de inhoud voor dezelfde opdracht en versie. Een tijdige intrekking in een van beide administraties volstaat zodra beide afgesloten reeksen beschikbaar zijn.</p>
+<table><thead><tr><th>Herstel en toegang tot tweede registratie</th><th>Alleen aantal<br>na intrekking</th><th>Inhoud<br>na intrekking</th><th>Geldige J<br>beide regels</th></tr></thead>
+<tbody id="brows">
+<tr><th>Geen herstel</th><td>Stop</td><td>Stop</td><td>Direct</td></tr>
+<tr><th>Eerste teruggezet</th><td>Door</td><td>Stop</td><td>Direct</td></tr>
+<tr><th>Eerste teruggezet, tweede op +75 s</th><td>Door +75 s</td><td>Stop +75 s</td><td>+75 s</td></tr>
+<tr><th>Eerste teruggezet, tweede onbereikbaar</th><td>Open</td><td>Open</td><td>Open</td></tr>
+<tr><th>Tweede teruggezet</th><td>Stop</td><td>Stop</td><td>Direct</td></tr>
+<tr><th>Beide teruggezet</th><td>Door</td><td>Door</td><td>Direct</td></tr>
+</tbody></table>
+<p class="minor">‘Door’ na intrekking is een onterechte levering. ‘Stop’ is een definitieve weigering. Per rij één intrekking en één neutrale melding op −1 ms, elk met twee regels. K ging bij beide regels 12 van de 12 keer op de eerste beurt door. ‘Open’ betekent nog geen beslissing op +180 s. De twee administraties zijn afzonderlijke bestanden op dezelfde machine.</p>
+<aside><p>Bij herstel van alleen de eerste administratie maakte de inhoud het verschil, direct én na 75 seconden. Toen beide administraties hun geheugen verloren, leverden beide regels J ten onrechte. Een apart opgeslagen nummer kon de vervangen melding niet herkennen.</p></aside>
+<details><summary>Alle 24 beoordelingen van vervolg B</summary><div id="btrace"></div></details>
+</section>
+<section id="bewijs">
+<div class="label">05 &nbsp; Onderzoeksgrenzen</div>
+<h2>Wat hebben we precies gemeten?</h2>
+<p><strong>Uitgevoerd op 21 december 2026.</strong> Een deterministische lokale proef met een gesimuleerde klok. De SQLite-transacties, de schrijfblokkade, het abrupt stoppen van een proces en het terugzetten van bestanden zijn werkelijk uitgevoerd. De pauzes, het netwerk, het ontvangsttijdstip en de herstarttijd zijn gemodelleerd. Een levering is één duurzaam opgeslagen rij bij de ontvanger. Er zijn geen berichten naar personen verstuurd.</p>
+<p>Per ronde telden we 732 hoofdgevallen, 6 blanco controles en 16 grensgevallen. Vier beslisregels gaven 3.016 beoordelingen. Een apart controlescript reconstrueerde 33.176 beslispogingen. Per ronde zijn 6.032 teruglezingen vergeleken met de ontvanger. In vervolg B kwamen er 12 situaties en 24 beoordelingen bij. Beide proeven zijn tweemaal gedraaid met dezelfde uitkomsten. De herhaling controleert reproduceerbaarheid en telt niet mee als extra steekproef.</p>
+<details><summary>Voorwaarden en beperkingen</summary>
+<p>We namen één vertrouwd loket, een geldige bevoegdheid en één bronklok aan. Het ontvangstrecht loopt in dit model tot strikt vóór 17:00:00. We testten elke hele seconde vanaf 16:59:00 en de laatste milliseconde. Het model controleert de bevoegdheid van de afzender niet. Voor een belofte op basis van het indrukken van de knop is extra bewijs nodig, ook bij uitval van de verbinding.</p>
+<p>Per proef zijn registerlezing en uitvoering na elkaar gepland. J en K gebruiken dezelfde ontvanger. K is een al bevoegde opdracht die geen nieuwe registratie in het geblokkeerde register nodig heeft. Er is geen meting van wachtrijen onder belasting, concurrerende wijzigingen tussen controle en levering, misbruik of echte netwerkpartities. Op +90 s krijgt K zijn tweede beurt. De vertraging bij samen wachten hangt dus mede van het rooster af.</p>
+<p>De herstart betreft één abrupt gestopt proces per uitvoering, gedeeld door 122 meldingen. In vervolg B zijn storingen tussen de twee schrijfacties, gedeelde infrastructuur buiten het terugzetten en conflicterende bevoegdheden niet getest. De lokale vastlegging van voorspellingen vóór beide proeven is geen externe preregistratie of onafhankelijke certificering.</p>
+</details>
+<p><strong>Voorstel naar aanleiding van Evelyne-Claudia’s vraag.</strong> Leg bij het geven van toestemming vast waar iemand nog kan intrekken, welke ontvangst telt en welk bewijs na herstel beschikbaar moet zijn. Laat de onomkeerbare stap voor die opdracht pas toe wanneer dit controleerbaar is. Spreek ook af hoe een geldige opdracht weer verder kan als bewijs uitblijft.</p>
+<p class="quote">Wie iemand tot vijf uur de tijd geeft, moet zelf de tijd dragen die daarna nodig is om dat antwoord te verwerken.</p>
+</section>
+</main><footer><strong>Derk Kraai &amp; Astra (ChatGPT)</strong><br>Open Workbench · OW-LM-01 v0.1
+<p class="minor">Met dank aan Evelyne-Claudia Yantony en Darz’ Morris voor de gedachtewisseling over de vrijheid van volgende generaties om onze besluiten te herzien.</p></footer>
+<script id="data" type="application/json">%%CASES%%</script>
+<script id="extra" type="application/json">%%REPAIR%%</script>
+<script>
+'use strict';
+const $=s=>document.getElementById(s), records=JSON.parse($('data').textContent),cases=Object.entries(records), extra=JSON.parse($('extra').textContent);
+const profiles={direct:"Geen storing",delay30:"30 s onderweg",delay90:"90 s onderweg",lock60:"Schrijfblokkade tot +60 s",reboot75:"Herstart op +75 s",seal45:"Sluitbericht op +45 s",lost:"Eerste bericht ontbreekt",noseal:"Sluitbericht ontbreekt",rollback:"Oude kopie teruggezet",transit:"Klik 2 ms onderweg",offline:"Loket onbereikbaar",acklate:"Bevestiging op +10 s",tie:"Precies op de grens",post:"1 ms na de grens"};
+const kinds={WITHDRAW:"Intrekking",REVIEW:"Neutraal",NONE:"Geen melding"}, arms=["Direct lezen","Vast 60 s","Samen wachten","Alleen J wacht"];
+const fmt=x=>x===null?'Geen':new Date(61200000+x).toISOString().slice(11,23).replace('.',',');
+const sec=x=>x===null?'Geen':x===0?'Direct':'+'+(x/1000).toLocaleString('nl-NL')+' s';
+function opts(id,list){$(id).replaceChildren(...list.map(([val,name])=>new Option(name,String(val))));}
+opts('profile',Object.entries(profiles));
+function fill(profile,kind,t){
+ const a=cases.filter(x=>x[1][0]===profile);
+ const ks=Array.from(new Set(a.map(x=>x[1][1])));
+ opts('kind',ks.map(k=>[k,kinds[k]]));$('kind').value=ks.includes(kind)?kind:ks[0];
+ const ts=a.filter(x=>x[1][1]===$('kind').value).map(x=>x[1][2]);
+ opts('moment',ts.map(v=>[v,$('kind').value==='NONE'?'Niet van toepassing':fmt(v)]));
+ $('moment').value=String(ts.includes(t)?t:ts[ts.length-1]);
+ $('moment').disabled=ts.length===1;
+ draw();
+}
+function go(id){const [p,k,t]=records[id];$('profile').value=p;fill(p,k,t)}
+function draw(){
+ const [id,[p,k,t,a,b,c,results,steps]]=cases.find(([_,r])=>r[0]===$('profile').value&&r[1]===$('kind').value&&r[2]===Number($('moment').value));
+ $('detail').dataset.case=id;
+ document.querySelectorAll('[data-go]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.go===id)));
+ let note=({rollback:'Een eerder bevestigde melding verdween uit de herstelde bron. De sluitnotitie kreeg opnieuw nummer 1.',lost:'De oorspronkelijke melding bereikte het register niet binnen de proef.',noseal:'Het register ontving geen sluitbericht.',transit:'Het verzoek arriveerde om 17:00:00,001, te laat voor deze regel.',offline:'Het loket kon de handeling niet ontvangen.',acklate:'De ontvangst bij het loket telt, ook als de afzender de bevestiging later krijgt.',tie:'Volgens de proefafspraak valt ontvangst op de grens buiten de termijn.',post:'Deze handeling valt buiten de termijn.'})[p]||'';
+ if(k==='NONE')note='Blanco controle. Het loket verstuurt alleen de sluitnotitie en de afsluiting.';
+ const fact=(l,x)=>'<div><small>'+l+'</small><b>'+x+'</b></div>';
+ let html='<div class="bar"><span class="label">'+id+' · '+kinds[k]+'</span><small>'+profiles[p]+'</small></div><div class="facts">'+fact('Bediening',k==='NONE'?'Geen':fmt(t))+fact('Duurzaam ontvangen',fmt(a))+fact('Bevestiging afzender',fmt(b))+fact('Melding in register',fmt(c))+'</div>';
+ if(note)html+='<p class="minor">'+note+'</p>';
+ html+='<table><thead><tr><th>Regel</th><th>Besluit J</th><th>J geleverd</th><th>K geleverd</th></tr></thead><tbody>';
+ results.forEach(([d,at,j,other],i)=>{
+ const bad=k==='WITHDRAW'&&a!==null&&j!==null;
+ const dec=d==='HOLD'?'Open':d==='COMMIT'?'Door':'Stop';
+ html+='<tr><th>'+arms[i]+'</th><td>'+dec+'<span>'+(at===null?'op +180 s':sec(at))+'</span></td><td class="'+(bad?'bad':d==='DENY'?'good':'')+'">'+sec(j)+(bad?'<span>na intrekking</span>':'')+'</td><td class="'+(other===0?'good':'bad')+'">'+sec(other)+'</td></tr>';
+ });
+ $('detail').innerHTML=html+'</tbody></table><small>Tijden vanaf 17:00:00. ‘Stop’ is een definitieve weigering. ‘Geen’ betekent geen waargenomen levering binnen 180 s. Een open besluit kan nog veranderen.</small>';
+ $('trace').innerHTML='<table><thead><tr><th>Beurt</th><th>Sluiting n</th><th>Nummers</th><th>Volledig</th><th>Intrekking</th></tr></thead><tbody>'+steps.map(([t,n,ids,all,w])=>'<tr><td>'+sec(t)+'</td><td>'+(n??'–')+'</td><td>'+(ids.join(', ')||'–')+'</td><td>'+(all?'Ja':'Nee')+'</td><td>'+(w?'Ja':'Nee')+'</td></tr>').join('')+'</tbody></table>';
+}
+for(const id of ['profile','kind'])$(id).onchange=()=>fill($('profile').value,$('kind').value,Number($('moment').value));
+$('moment').onchange=draw;
+document.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));go('L0365');
+$('btrace').innerHTML='<table><thead><tr><th>Geval</th><th>Regel</th><th>Besluit J</th><th>J</th><th>K</th></tr></thead><tbody>'+extra.map(r=>'<tr><td>'+r.case+'<span>'+kinds[r.kind]+'</span></td><td>'+(r.arm==='CONTENT'?'Inhoud':'Aantal')+'</td><td>'+({HOLD:'Open',DENY:'Stop',COMMIT:'Door'})[r.decision]+(r.first_ms?'<span>'+sec(+r.first_ms)+'</span>':'')+'</td><td>'+(r.J_ms===''?'Geen':sec(+r.J_ms))+'</td><td>'+sec(+r.K_ms)+'</td></tr>').join('')+'</tbody></table>';
+</script>
+</html>

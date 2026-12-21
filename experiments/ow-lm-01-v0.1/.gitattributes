@@ -1,0 +1,3 @@
+# The experiment and its manifests require byte-preserving checkouts.
+study/** -text
+*.zip -text
