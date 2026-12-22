@@ -1,0 +1,14 @@
+24 positions: gate controls and audit OK
+0 {'seed': 19.5, 'mode': 0, 'products': 520.825, 'late': 260.875, 'refused': 114.075, 'blocked': 120.6, 'stopA': 61.75, 'stopB': 64.525, 'repeat': 0.08336, 'flip': 0.50798, 'focus': 0.39732, 'd2': 233.05, 'd5': 228.35, 'd8': 232.65}
+1 {'seed': 19.5, 'mode': 1, 'products': 542.675, 'late': 273.625, 'refused': 117.35, 'blocked': 130.225, 'stopA': 68.4, 'stopB': 68.525, 'repeat': 0.28387, 'flip': 0.49377, 'focus': 0.39723, 'd2': 233.95, 'd5': 227.025, 'd8': 227.475}
+2 {'seed': 19.5, 'mode': 2, 'products': 534.65, 'late': 269.4, 'refused': 118.825, 'blocked': 127.2, 'stopA': 66.95, 'stopB': 67.55, 'repeat': 0.08013, 'flip': 0.50198, 'focus': 0.72121, 'd2': 52.65, 'd5': 192.175, 'd8': 364.475}
+3 {'seed': 19.5, 'mode': 3, 'products': 563.95, 'late': 287.325, 'refused': 123.325, 'blocked': 131.5, 'stopA': 69.6, 'stopB': 68.5, 'repeat': 0.27672, 'flip': 0.49061, 'focus': 0.71029, 'd2': 51.15, 'd5': 191.4, 'd8': 359.125}
+4 {'seed': 19.5, 'mode': 4, 'products': 426.7, 'late': 214.75, 'refused': 93.7, 'blocked': 100.3, 'stopA': 53.7, 'stopB': 51.55, 'repeat': 0.30273, 'flip': 0.4927, 'focus': 1.0, 'd2': 945.575, 'd5': 0, 'd8': 0}
+5 {'seed': 19.5, 'mode': 5, 'products': 566.525, 'late': 286.3, 'refused': 124.45, 'blocked': 128.175, 'stopA': 66.825, 'stopB': 68.625, 'repeat': 0.29364, 'flip': 0.48884, 'focus': 1.0, 'd2': 0, 'd5': 662.325, 'd8': 0}
+6 {'seed': 19.5, 'mode': 6, 'products': 574.125, 'late': 289, 'refused': 126.675, 'blocked': 133.05, 'stopA': 68.5, 'stopB': 71.625, 'repeat': 0.27033, 'flip': 0.49317, 'focus': 1.0, 'd2': 0, 'd5': 0, 'd8': 545.725}
+repeat 2 40 0.07396135463049962 0.31406671620194754
+focus 1 40 0.19604739002323784 0.4176555713871852
+late 1 31 -24 57
+late 2 32 -14 44
+late 0 38 -13 60
+{'products': 149178, 'late': 75251, 'refused': 32736, 'blocked': 34842, 'stopA': 18229, 'stopB': 18436}

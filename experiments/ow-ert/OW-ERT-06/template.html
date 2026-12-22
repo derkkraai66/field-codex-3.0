@@ -1,0 +1,54 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wat wordt mogelijk als je vertrekt?</title>
+<style>body{max-width:760px;margin:auto;padding:5vw;background:#faf7ed;color:#173c39;font:17px/1.53 system-ui}h1,h2{font:bold 2.45em/1.06 Georgia;letter-spacing:-.03em}h2{font-size:1.55em;margin-top:1.6em}small,summary{font-weight:bold;color:#934d29}section{border-left:4px solid #b95527;padding-left:1em}button,select{background:white;color:inherit;padding:8px;font:inherit;border:1px solid #93aca6;border-radius:6px;margin:3px 0;max-width:100%}article{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}svg{width:100%;display:block;background:#e6e3d6;cursor:pointer}figure{margin:0;min-width:0}figcaption{font-size:.87em}b{color:#934d29}details{margin-top:16px}summary{cursor:pointer}table{width:100%;border-collapse:collapse;font-size:.95em}td{border-bottom:1px solid #c3ccc5;padding:.4em 0}td:last-child{text-align:right}</style>
+<small>OPEN WORKBENCH　/　OW-ERT-06　/　0.1</small>
+<h1>Wat wordt mogelijk als je vertrekt?</h1>
+<p>In wereld 20077 maakt een tijdelijke structuur de weg vrij naar een gebied dat ze zelf nog afsluit. Pas als ze verdwijnt, komen vier lege plekken voor het eerst binnen bereik.</p>
+<button onclick="choose(20077,1)">De laatste stap</button> <button onclick="choose(20102,0)">Voor wie?</button> <button onclick="other()">Andere startplek</button>
+<br><label>Wereld <select id="seed"></select></label> <label>Links <select id="mode"><option value="1">Blijft staan</option><option value="0">Nooit aanwezig</option></select></label>
+<article><figure><strong id="label"></strong><svg id="a" viewBox="0 0 21 21"></svg><figcaption id="la"></figcaption></figure><figure><strong>Na vertrek</strong><svg id="b" viewBox="0 0 21 21"></svg><figcaption id="lb"></figcaption></figure></article>
+<p id="note"></p>
+<small>Probeer een ander vertrekpunt</small>
+<p>Tik op een plek die in beide kaarten vrij is. Blauw is je startpunt, mint is bereikbaar, crème is onbereikbaar. Donker zijn muren, grijs zijn losse blokken, oranje is de structuur. Paarse randen markeren plekken die vanaf de oorspronkelijke ingang pas bij vertrek voor het eerst opengaan en eerder al leeg waren.</p>
+<button onclick="start=10;draw()">Terug naar de ingang</button>
+<section id="fixed"></section>
+<h2>Drie geschiedenissen</h2>
+<p>512 werelden van 21 bij 21. Een tijdelijke structuur krijgt 60 willekeurige bewegingspogingen en kan één los blok tegelijk duwen. Vergelijk haar afwezigheid vanaf het begin, blijven staan na poging 60 en verdwijnen met behoud van alle verschoven blokken. De ingang bovenaan blijft vrij. Een bestemming telt als er op dat moment een route over vrije vakken bestaat in vier windrichtingen. Geen duwen door de bezoeker.</p>
+<table><tr><td>Na vertrek meer bestemmingen dan zonder bezoek</td><td>99</td></tr><tr><td>Evenveel</td><td>324</td></tr><tr><td>Minder</td><td>89</td></tr><tr><td>Strenge winsttoets</td><td>38</td></tr><tr><td>Voor het eerst open door vertrek, strenge toets</td><td>8</td></tr><tr><td>Beide toetsen gehaald</td><td>5</td></tr></table>
+<p>De strenge winsttoets telt alle oorspronkelijke bestemmingen die minstens één keer verloren gingen, ook tijdelijk. De nieuwe bestemmingen moeten dat aantal én de ene ingenomen plek overtreffen. Ook op plekken die voor en na leeg zijn moet de balans positief zijn. De strenge vertrektoets vereist een al leeg vak dat geen enkele keer bereikbaar was tijdens het bezoek en ook zonder bezoek dicht bleef. De laatste standplaats telt niet mee.</p>
+<p>Over alle werelden samen verschenen 3.203 nieuwe bestemmingen en verdwenen er 3.333. Een gelijk aantal kan andere plekken betekenen. Als de kosten per tik meetellen en de omgeving na vertrek 60 tikken stilstaat, is de balans in 53 werelden positief. Voordelen tijdens het bezoek tellen daarbij niet mee.</p>
+<h2>Hoe lang blijft het verschil bestaan?</h2>
+<p>Na vertrek krijgt de omgeving per tik twintig gelote kansen een blok naar een vrij buurvak te verschuiven. Diezelfde pogingen gelden ook zonder bezoek, bij blijven staan en bij verder bewegen. Van 3.203 nieuwe bestemmingen bleven er 21 gedurende alle 60 tikken bereikbaar én onbereikbaar in de wereld zonder bezoek. Geen van de 84 strenge vertrekplekken hield tot het einde een exclusief voordeel tegenover alle drie de alternatieven. Dat kan ook gebeuren als een andere geschiedenis dezelfde toegang krijgt.</p>
+<p>In wereld 20077 blijven alle vier de bijzondere plekken twee tikken uitsluitend bereikbaar na vertrek. Op de derde tik opent in de doorbewegende variant één plek. Op de vierde tik zijn de drie nog bereikbare plekken ook bij stilstaan toegankelijk.</p>
+<h2>Voor wie?</h2>
+<p>De aanvullende controle achteraf neemt alle plekken die voor en na het bezoek vrij zijn als mogelijke start én bestemming. Elk verbonden paar telt eenmaal. In 36 van de 38 strenge winstgevallen neemt dit aantal toe. In twee neemt het af. In wereld 20102 ziet de ingang 122 bestemmingen extra, terwijl 196 van de 248 gedeelde vrije startplekken minder gedeelde bestemmingen bereiken.</p>
+<p>De bewoners kiezen hier niets. De structuur is één mobiel vak, het vertrek is opgelegd. De proef meet mogelijke routes op afzonderlijke momenten. Ze meet geen gemaakte reizen, welzijn of bedoeling.</p>
+<script>
+const data=DATAHERE,el=id=>document.getElementById(id),seed=el('seed'),mode=el('mode');
+for(let k of Object.keys(data))seed.add(new Option(k,k));
+let start=10,common=[];
+const bit=i=>1n<<BigInt(i),has=(v,i)=>!!(v&bit(i));
+function reach(block,i){
+ let active=new Set([i]);for(const x of active)for(const y of [x-21,x+21,x-1,x+1])if(y>=0&&y<441&&(Math.abs(x-y)===21||Math.floor(x/21)===Math.floor(y/21))&&!has(block,y))active.add(y);
+ return active}
+function draw(){
+ let [w,b,[d,p],s,[n,f,l,g,k,u,h],[better,worse,delta]]=data[seed.value];w=BigInt(w);b=BigInt(b);d=BigInt(d);s=BigInt(s);
+ let frozen=+mode.value===1,occ=[w|(frozen?d|bit(p):b),w|d];
+ common=Array.from({length:441},(_,i)=>i).filter(i=>!has(occ[0]|occ[1],i));
+ if(!common.includes(start))start=10;
+ let r=occ.map(x=>reach(x,start));
+ el('label').textContent=frozen?'Blijft staan':'Nooit aanwezig';
+ ['a','b'].forEach((id,j)=>{
+ let svg='';for(let i=0;i<441;i++){
+ let x=i%21,y=Math.floor(i/21),color=has(w,i)?'#293e3d':frozen&&!j&&p===i?'#dd651a':has(occ[j],i)?'#91998d':r[j].has(i)?'#a5d6be':'#faf7ed';
+ svg+='<rect data-i="'+i+'" x="'+(x+.02)+'" y="'+(y+.02)+'" width=".96" height=".96" fill="'+color+'" '+(has(s,i)?'stroke="#802c9b" stroke-width=".14"':'')+'/>';
+ if(i===start)svg+='<circle pointer-events="none" cx="'+(x+.5)+'" cy="'+(y+.5)+'" r=".42" fill="#1649df"/>'}
+ el(id).innerHTML=svg;el('l'+id).textContent=(r[j].size-1)+' bereikbaar'});
+ let diff=common.reduce((v,i)=>v+Number(r[1].has(i))-Number(r[0].has(i)),0);
+ el('note').textContent='Vanaf rij '+Math.floor(start/21)+', kolom '+(start%21)+' (vanaf nul) verandert het aantal bereikbare bestemmingen die op beide kaarten vrij zijn met '+(diff>0?'+':'')+diff+'.';
+ el('fixed').textContent='Vanaf de vaste ingang in wereld '+seed.value+' zijn er zonder bezoek '+n+' bestemmingen, bij stilstaan '+f+' en na vertrek '+l+'. Ten opzichte van geen bezoek komen er '+g+' bij en vallen er '+k+' weg. Tijdens het bezoek vielen '+u+' oorspronkelijke bestemmingen minstens één keer weg. Strenge vertrekplekken: '+h+'.';
+ return r.map(x=>x.size-1)}
+function choose(s,m){seed.value=s;mode.value=m;start=10;draw()}
+function other(){choose(20102,0);let lowest=Infinity,best=10;let [w,b,[d]]=data[20102];for(let i of common){let a=reach(BigInt(w)|BigInt(b),i),z=reach(BigInt(w)|BigInt(d),i);let diff=common.reduce((v,k)=>v+Number(z.has(k))-Number(a.has(k)),0);if(diff<lowest){lowest=diff;best=i}}start=best;draw()}
+for(let id of ['a','b'])el(id).onclick=e=>{let i=Number(e.target.dataset.i);if(common.includes(i)){start=i;draw()}};
+mode.onchange=seed.onchange=()=>{start=10;draw()};choose(20077,1)
+</script></html>

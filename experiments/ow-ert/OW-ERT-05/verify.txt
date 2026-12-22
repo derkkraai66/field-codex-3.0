@@ -1,0 +1,21 @@
+604 first O/B7 6 [[11, 11], [13, 10]] total B7 veto 4
+604 X1 [(3, 9, 9), (3, 9, 4), (3, 11, 8)]
+604 X3 [(3, 9, 9), (3, 9, 4), (3, 11, 8)]
+604 X7 [(3, 9, 9), (3, 9, 4), (3, 11, 8)]
+721 first O/B7 7 [[13, 13]] total B7 veto 4
+721 X1 [(3, 10, 4), (3, 9, 9), (3, 11, 4)]
+721 X3 [(3, 10, 4), (3, 9, 9), (3, 11, 4)]
+721 X7 [(3, 10, 4), (3, 9, 9), (3, 11, 4)]
+1272 first O/B7 6 [[13, 8]] total B7 veto 8
+1781 first O/B7 7 [[9, 2]] total B7 veto 4
+2658 first O/B7 7 [[10, 12]] total B7 veto 6
+3017 first O/B7 8 [[14, 10]] total B7 veto 8
+4643 first O/B7 6 [[13, 11]] total B7 veto 2
+4848 first O/B7 9 [[7, 13]] total B7 veto 1
+5218 first O/B7 7 [[14, 8]] total B7 veto 6
+5751 first O/B7 15 [[9, 15]] total B7 veto 5
+5853 first O/B7 5 [[10, 10]] total B7 veto 7
+6642 first O/B7 9 [[8, 2], [8, 3]] total B7 veto 2
+6823 first O/B7 21 [[10, 15], [10, 16]] total B7 veto 2
+8495 first O/B7 10 [[13, 3], [14, 3]] total B7 veto 2
+verified 14

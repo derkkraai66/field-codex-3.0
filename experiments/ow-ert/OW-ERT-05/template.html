@@ -1,0 +1,49 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Wat laat je achter? • OW-ERT-05</title>
+<style>body{max-width:760px;margin:auto;padding:5vw;background:#faf7ed;color:#173c39;font:17px/1.53 system-ui}h1,h2{font:bold 2.45em/1.06 Georgia;letter-spacing:-.03em}h2{font-size:1.55em;margin-top:1.6em}small,summary{font-weight:bold;color:#934d29}section{border-left:4px solid #b95527;padding-left:1em}button,select{background:white;color:inherit;padding:7px;font:inherit;border:1px solid #93aca6;border-radius:6px;margin:3px 0;max-width:100%}article{display:grid;grid-template-columns:1fr 1fr;gap:8px}svg{width:100%;display:block;background:#e6e3d6}figure{margin:0;min-width:0}figcaption{font-size:.87em}b{color:#934d29}details{margin-top:16px}summary{cursor:pointer}input{width:100%;accent-color:#196251}table{width:100%;border-collapse:collapse;font-size:.92em}td,th{border-bottom:1px solid #c3ccc5;padding:.4em 0;text-align:right}td:first-child,th:first-child{text-align:left}</style>
+<small>OPEN WORKBENCH　/　OW-ERT-05　/　0.1</small>
+<h1>Wat laat je achter?</h1>
+<p>In wereld 4848 gebruikt lijn A op tik 6 een plek die op tik 9 opnieuw actief kan worden via lijn B. Rechts verhinderen we dat hergebruik. Dit blijft de enige geweigerde activering in die hele variant.</p>
+<label>Wereld <select id="seed"></select></label><br><label>Rechts <select id="mode"></select></label>
+<article><figure>Vrij na rust<svg id="a" viewBox="0 0 24 24"></svg><figcaption id="sa"></figcaption></figure><figure id="right"><span id="label"></span><svg id="b" viewBox="0 0 24 24"></svg><figcaption id="sb"></figcaption></figure></article>
+<output id="tick"></output><input type="range" min="0" max="120" value="9" id="time" aria-label="Tik">
+<button onclick="go(4848,4,9)">De ene plek</button> <button onclick="go(4848,4,40)">Beide weg</button> <button onclick="go(4848,8,40)">Ook A blokkeren</button> <button onclick="go(721,8,9)">Wereld 721</button> <button onclick="at(120)">Eindstand</button>
+<p><strong style="color:#006454">Groen A</strong> · <b>Oranje B</b> · lichte tinten geven de verplichte rust aan. De blauwe rand markeert in 4848 rij 7, kolom 13, geteld vanaf nul. Extra reserveringen zijn onzichtbaar. De kaarten tonen de activiteit.</p>
+<h2>Hoe lang houdt elke lijn stand?</h2>
+<p id="which"></p><table><thead><tr><th>Na gebruik door A</th><th>A uit op</th><th>B uit op</th></tr></thead><tbody id="rows"></tbody></table>
+<p>Een streep betekent nog actief op tik 120. Een nul betekent vanaf het begin afwezig. Hierboven staan twee gevallen uit de hoofdreeks en twaalf geselecteerde gevallen uit een vervolg. Deze selectie geeft geen frequenties.</p>
+<h2>Wat de wereldregels bepalen</h2>
+<p>Op een rooster met doorlopende randen kan een vrije plek door precies twee actieve buren opnieuw actief worden. Eén van de twee geeft de kleur door, bepaald door een vooraf gelote munt per plek en tik. Na activiteit volgt één rusttik. Bij vrij hergebruik doet de kleur er voor de beweging niet toe. Een lijn houdt stand zolang ergens activiteit van die afkomst blijft bestaan. De oorspronkelijke vorm mag verdwijnen.</p>
+<p>We verlengen op plekken van A de wachttijd met één, drie of zeven kansen op hergebruik. Dat geldt voor doorgifte van B, van A of van beide. Een geslaagde nieuwe activering vervangt de eerdere reservering. De blokkade wordt van buitenaf opgelegd. De lijnen hebben geen voorkeuren of doelen.</p>
+<h2>De eerste 256 werelden</h2>
+<table><tr><th>Beperking</th><th>A actief op 120</th><th>Verlies / winst¹</th></tr>
+<tr><td>Geen extra</td><td>116</td><td>–</td></tr><tr><td>Alleen B · 7</td><td>135</td><td>16 / 35</td></tr><tr><td>Alleen A · 7</td><td>60</td><td>67 / 11</td></tr><tr><td>Beide · 1</td><td>64</td><td>62 / 10</td></tr><tr><td>Beide · 3</td><td>68</td><td>60 / 12</td></tr><tr><td>Beide · 7</td><td>69</td><td>61 / 14</td></tr></table>
+<p>¹ A valt uit waar ze bij vrij hergebruik bleef bestaan, of omgekeerd. Voor elke vergelijking zijn dezelfde beginstand en muntvelden gebruikt.</p>
+<section>In 604 en 721 daalde de levensduur van A bij elke verlenging voor beide lijnen. Het gemeten beslag nam ook daadwerkelijk toe. Over alle werelden samen ontbreekt die stapsgewijze daling.</section>
+<p>Tot aan de vroegste uitval telden we in 604 achtereenvolgens 0, 209, 612 en 1.412 extra gereserveerde plekken opgeteld over de tikken. In 721 waren het 0, 112, 273 en 425.</p>
+<h2>Heeft A de ruimte voor B nodig?</h2>
+<p>De vooraf gekozen toets eiste dat beide lijnen vrij overleven, A zonder B verdwijnt, B bij blokkade voor B eerder dan A verdwijnt en ook A uitvalt. Bovendien moest A bij uitsluitend eigen blokkade overleven en bij blokkade voor beide verdwijnen. Voor deze vergelijkingen geldt zeven tikken extra.</p>
+<p>Geen treffer in 256 werelden. Een afzonderlijke uitbreiding na deze uitkomst gaf ook geen volledige treffer in 8.192 nieuwe werelden. In twaalf daarvan vielen beide lijnen in de gevraagde volgorde uit wanneer B werd geblokkeerd en verdween A zonder B. Vijf misten de eis bij blokkade voor beide. De zeven overige misten de eis bij blokkade voor A alleen.</p>
+<p>Wereld 4848 is een van die vijf. De open variant en de variant met één weigering verschillen voor het eerst op tik 9. Als beide lijnen zeven tikken moeten wachten, verdwijnt B op tik 20 en blijft A bestaan. Een andere geschiedenis kan dus een ander voortbestaan mogelijk maken. Geen bewijs voor algemene wederkerigheid, vrijwillig afstand doen of een universele wet van groei.</p>
+<script>
+const data=DATAHERE;
+const el=id=>document.getElementById(id),seed=el('seed'),mode=el('mode'),time=el('time');
+const labels=['Vrij','Zonder B','Alleen B · 1','Alleen B · 3','Alleen B · 7','Alleen A · 7','Beide · 1','Beide · 3','Beide · 7'];
+for(let s of Object.keys(data))seed.add(new Option(s,s));for(let i=1;i<9;i++)mode.add(new Option(labels[i],i));
+let cells;
+function load(){
+ const raw=atob(data[seed.value]);cells=new Uint8Array(raw.length*3)
+ for(let i=0;i<raw.length;i++){let b=raw.charCodeAt(i);for(let j=0;j<3;j++){cells[3*i+j]=b%5;b=Math.floor(b/5)}}
+ let rows='';for(let i=0;i<9;i++){
+ let end=[0,0];for(let t=0;t<=120;t++){let p=(t*9+i)*576;for(let j=p;j<p+576;j++)if(cells[j]>2)end[cells[j]-3]=t+1}
+ rows+='<tr><td>'+labels[i]+'</td>'+end.map(x=>'<td>'+(x===121?'–':x)+'</td>').join('')+'</tr>'}
+ el('rows').innerHTML=rows;el('which').textContent='Wereld '+seed.value;draw()}
+function draw(){
+ let t=+time.value;el('tick').textContent='Tik '+t+' van 120';el('label').textContent=labels[+mode.value];
+ for(let id of ['a','b']){let p=(t*9+(id==='a'?0:+mode.value))*576,svg='',n=[0,0];
+ for(let j=0;j<576;j++){let v=cells[p+j];if(v===2)continue;if(v>2)n[v-3]++;
+ svg+='<rect x="'+(j%24+.04)+'" y="'+(Math.floor(j/24)+.04)+'" width=".92" height=".92" fill="'+['#e2baa0','#a0c9bd','','#006454','#bd4a14'][v]+'"/>'}
+ if(seed.value==4848)svg+='<rect x="12.91" y="6.91" width="1.18" height="1.18" fill="none" stroke="#1649e5" stroke-width=".2"/>';
+ el(id).innerHTML=svg;el('s'+id).textContent='A '+n[0]+' · B '+n[1]}}
+function go(s,m,t){seed.value=s;mode.value=m;time.value=t;load()}function at(t){time.value=t;draw()}
+seed.onchange=load;mode.onchange=draw;time.oninput=draw;go(4848,4,9)
+</script></html>

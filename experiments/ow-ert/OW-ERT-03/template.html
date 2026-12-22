@@ -1,0 +1,45 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ruimte vóór relatie · OW-ERT-03</title>
+<style>body{margin:auto;max-width:740px;background:#faf7ed;color:#173c39;font:17px/1.5 system-ui;padding:5vw}h1,h2{font: bold 2.45em/1.04 Georgia;letter-spacing:-.03em}h2{font-size:1.55em;margin-top:1.6em}small,summary{font-weight:bold;color:#934d29}section{border-left:4px solid #b95527;padding-left:1em}select,button{background:white;color:inherit;padding:8px;font:inherit;border:1px solid #93aca6;border-radius:6px;margin:3px 0}article{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}canvas{width:100%;display:block}figure{margin:0;min-width:0}figcaption{font-size:.87em}b{color:#934d29}details{margin-top:16px}summary{cursor:pointer}</style>
+<small>OPEN WORKBENCH　/　OW-ERT-03　/　0.1</small>
+<h1>Ruimte vóór relatie</h1>
+<p>Bewoner 60 schuift een blokje naar het noorden en vertrekt. De volgende 49 bezoekers doen precies hetzelfde als ze zonder die verschuiving hadden gedaan. Dan zet bewoner 110 een stap naar het westen.</p>
+<section>In één geschiedenis kan die stap. In de andere staat er een blokje tegen een tweede aan. Bewoner 110 blijft staan.</section>
+<h2>Twee geschiedenissen naast elkaar</h2>
+<p>Wereld 317, vlak vóór bezoek 110. De cirkel markeert de plek vanwaar de bewoner bij stap 23 naar links probeert te gaan. Blauw markeert een verschil in bezetting. Roestbruin toont blokjes in volle vierkanten van 2 bij 2.</p>
+<label>Wereld <select id="seed"></select></label> <label>Na bezoek <select id="num"></select></label><br>
+<label>Rechts <select id="variant"><option value="1">Laatste duw van 60 teruggezet</option><option value="2">Opnieuw verdeeld</option><option value="3">Duwen en trekken</option></select></label>
+<article><figure><strong>Sporen blijven</strong><canvas width="480" height="480" id="a"></canvas><figcaption id="ta"></figcaption></figure><figure><strong id="label"></strong><canvas width="480" height="480" id="b"></canvas><figcaption id="tb"></figcaption></figure></article>
+<p id="info"></p><button id="reset">Terug naar de casus</button> <button id="end">Eindstand en trekken</button>
+<h2>Wat blijft er liggen?</h2>
+<p>Per wereld volgen 200 bewoners elkaar op. Een bewoner probeert per stap een willekeurige richting, duwt hoogstens één blokje en vertrekt na maximaal 30 pogingen. Voor iedere poging is er 3% kans op eerder vertrek. Er zijn 160 blokjes. De bovenrand sluit aan op de onderrand, links op rechts.</p>
+<p>Over 80 werelden groeide het gemiddelde aantal volle vierkanten van 3,23 naar 27,95. Bij herschikken na elk bezoek eindigde het op 3,39. De blijvende variant won alle 80 vergelijkingen. Zonder duwen bleef de beginstand behouden.</p>
+<p>In een vol vierkant ontbreekt voor iedere duw de vrije plaats vóór of achter het blokje. Gemiddeld zaten na 200 bezoeken 86,21 van de 160 blokjes zo vast. Andere blokkades zijn hier niet meegeteld. In een aanvullende proef trok een vrije stap een eventueel blokje direct achter de bewoner mee. Er bleven gemiddeld 2,21 volle vierkanten over, nu weer los te maken.</p>
+<h2>Een voorspelling die strandde</h2>
+<p>Ik verwachtte na bezoek 70 in minstens 40 werelden zowel een plek met meer als een plek met minder mogelijke richtingen door die ene duw. Het werden er <b>16 van 80</b>. In 21 werelden had bewoner 60 geen geslaagde duw. Die tellen mee. Na bezoek 200 waren het er 41. Dat latere resultaat is verkennend.</p>
+<p>In 42 werelden zag de controle bij minstens één volgende bezoeker op dezelfde plek met dezelfde richting een uitvoerbare tegenover een geblokkeerde stap. In 38 werelden veranderde ook minstens één startpositie omdat een plek bezet was. In wereld 317 bleven alle startposities gelijk.</p>
+<details open><summary>Wat zegt dit over gezag?</summary><p>De omgeving kan latere handelingsruimte beperken zonder dat iemand een bevel geeft. Of iemand daarover mag beslissen is een andere vraag. In deze wereld bestaan geen regels voor bevoegdheid, eigendom of toestemming. De bewoners zijn toevalsprocessen. Er is geen maat voor samenwerking en geen bewijs van bedoeling, leren of onderlinge zorg.</p></details>
+<details><summary>Lees de kaart</summary><p>Groen is een los getekend blokje buiten de getelde vierkanten. Dat garandeert geen verplaatsbaarheid. Vierkanten kunnen elkaar overlappen. Bij beide hoofdkaarten telt de vergelijking alleen vakken die in beide werelden leeg zijn. Een richting is mogelijk bij lopen of een geldige duw. De kaart toont een momentopname na vertrek. De cirkel in de casus markeert een latere positie, afgeleid uit het spoor.</p></details>
+<script>
+const data=DATAHERE;
+const el=id=>document.getElementById(id),seed=el('seed'),num=el('num'),v=el('variant');
+for(let k of Object.keys(data))seed.add(new Option(k,k));
+for(let k of Object.keys(data[317]))num.add(new Option(k,k));
+function next(i,d){return d===0?(i+552)%576:d===2?(i+24)%576:24*Math.floor(i/24)+(i%24+(d===1?1:23))%24}
+function draw(){
+let s=+seed.value,n=+num.value,m=+v.value,arr=data[s][n],maps=[arr[0],arr[m]].map(x=>BigInt('0x'+x).toString(2).padStart(576,'0').split('').reverse().map(Number));
+el('label').textContent=['','Duw teruggezet','Herschikt','Ook trekken'][m];
+maps.forEach((f,j)=>{
+let id=j?'b':'a',c=el(id).getContext('2d'),lock=new Set(),q=0;
+c.fillStyle='#e6e3d6';c.fillRect(0,0,480,480);
+f.forEach((z,i)=>{let cells=[i,next(i,1),next(i,2),next(next(i,1),2)];if(cells.every(k=>f[k])){q++;cells.forEach(k=>lock.add(k))}});
+f.forEach((z,i)=>{let x=i%24*20,y=Math.floor(i/24)*20;if(z){c.fillStyle=lock.has(i)?'#b95527':'#21544e';c.fillRect(x+1,y+1,18,18)}
+if(m===1&&z!==maps[1-j][i]){c.strokeStyle='#2173f0';c.lineWidth=4;c.strokeRect(x+1,y+1,18,18)}
+if(s===317&&n===109&&m===1&&i===330){c.beginPath();c.arc(x+10,y+10,8,0,7);c.strokeStyle='#10151c';c.lineWidth=4;c.stroke()}});
+el('t'+id).textContent=q+' vierkanten · '+lock.size+' blokjes daarin'});
+let more=0,less=0;
+function count(f,i){return [0,1,2,3].filter(d=>!f[next(i,d)]||!f[next(next(i,d),d)]).length}
+maps[0].forEach((z,i)=>{if(!z&&!maps[1][i]){let diff=count(maps[0],i)-count(maps[1],i);more+=diff>0;less+=diff<0}});
+el('info').textContent=m===1?'Op '+more+' gedeelde vrije plekken zijn links meer richtingen mogelijk, op '+less+' minder.':m===3?'Met trekken zijn de bruine vierkanten niet permanent vergrendeld.':'Na ieder vertrek worden alle blokjes opnieuw verdeeld.'}
+function reset(){seed.value=317;num.value=109;v.value=1;draw()}
+el('reset').onclick=reset;el('end').onclick=()=>{num.value=200;v.value=3;draw()};seed.onchange=num.onchange=v.onchange=draw;reset()
+</script></html>

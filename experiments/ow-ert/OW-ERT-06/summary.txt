@@ -1,0 +1,31 @@
+seed pos zero neg sum mean median min max 512 0 0 10370816 20255.5 20255.5 20000 20511
+N pos zero neg sum mean median min max 474 38 0 47523 92.818 72.0 0 272
+F pos zero neg sum mean median min max 474 38 0 45944 89.734 65.0 0 269
+D pos zero neg sum mean median min max 474 38 0 47393 92.564 69.5 0 270
+G pos zero neg sum mean median min max 215 297 0 3203 6.256 0.0 0 211
+L pos zero neg sum mean median min max 240 272 0 3333 6.51 0.0 0 185
+U pos zero neg sum mean median min max 254 258 0 14131 27.6 0.0 0 211
+net pos zero neg sum mean median min max 99 324 89 -130 -0.254 0.0 -185 210
+gain_free pos zero neg sum mean median min max 84 428 0 2474 4.832 0.0 0 207
+loss_free pos zero neg sum mean median min max 104 408 0 2715 5.303 0.0 0 183
+E pos zero neg sum mean median min max 218 294 0 1449 2.83 0.0 0 141
+restored pos zero neg sum mean median min max 167 345 0 987 1.928 0.0 0 138
+new_exit pos zero neg sum mean median min max 67 445 0 462 0.902 0.0 0 127
+strict pos zero neg sum mean median min max 8 504 0 84 0.164 0.0 0 57
+H1 pos zero neg sum mean median min max 38 474 0 38 0.074 0.0 0 1
+H2 pos zero neg sum mean median min max 8 504 0 8 0.016 0.0 0 1
+cost pos zero neg sum mean median min max 254 258 0 203421 397.307 0.0 0 7096
+balance15 pos zero neg sum mean median min max 42 257 213 -205371 -401.115 0.0 -9136 3093
+balance60 pos zero neg sum mean median min max 53 257 202 -211221 -412.541 0.0 -16684 12543
+balance120 pos zero neg sum mean median min max 63 257 192 -219021 -427.775 0.0 -27784 25143
+endG pos zero neg sum mean median min max 89 423 0 317 0.619 0.0 0 90
+continuousG pos zero neg sum mean median min max 17 495 0 21 0.041 0.0 0 4
+endStrict pos zero neg sum mean median min max 0 512 0 0 0 0.0 0 0
+continuousStrict pos zero neg sum mean median min max 0 512 0 0 0 0.0 0 0
+postNet pos zero neg sum mean median min max 74 336 102 -698 -1.363 0.0 -229 169
+5 {'seed': 20077, 'N': 120, 'F': 208, 'D': 213, 'G': 94, 'L': 1, 'U': 44, 'net': 93, 'gain_free': 89, 'loss_free': 0, 'E': 5, 'restored': 0, 'new_exit': 5, 'strict': 4, 'H1': 1, 'H2': 1, 'cost': 351, 'balance15': 1044, 'balance60': 5229, 'balance120': 10809, 'endG': 0, 'continuousG': 0, 'endStrict': 0, 'continuousStrict': 0, 'postNet': 0}
+38 {'seed': 20053, 'N': 87, 'F': 164, 'D': 165, 'G': 84, 'L': 6, 'U': 28, 'net': 78, 'gain_free': 78, 'loss_free': 1, 'E': 1, 'restored': 1, 'new_exit': 0, 'strict': 0, 'H1': 1, 'H2': 0, 'cost': 286, 'balance15': 884, 'balance60': 4394, 'balance120': 9074, 'endG': 1, 'continuousG': 0, 'endStrict': 0, 'continuousStrict': 0, 'postNet': -4}
+8 {'seed': 20077, 'N': 120, 'F': 208, 'D': 213, 'G': 94, 'L': 1, 'U': 44, 'net': 93, 'gain_free': 89, 'loss_free': 0, 'E': 5, 'restored': 0, 'new_exit': 5, 'strict': 4, 'H1': 1, 'H2': 1, 'cost': 351, 'balance15': 1044, 'balance60': 5229, 'balance120': 10809, 'endG': 0, 'continuousG': 0, 'endStrict': 0, 'continuousStrict': 0, 'postNet': 0}
+0 -
+0 -
+38 {'seed': 20053, 'N': 87, 'F': 164, 'D': 165, 'G': 84, 'L': 6, 'U': 28, 'net': 78, 'gain_free': 78, 'loss_free': 1, 'E': 1, 'restored': 1, 'new_exit': 0, 'strict': 0, 'H1': 1, 'H2': 0, 'cost': 286, 'balance15': 884, 'balance60': 4394, 'balance120': 9074, 'endG': 1, 'continuousG': 0, 'endStrict': 0, 'continuousStrict': 0, 'postNet': -4}

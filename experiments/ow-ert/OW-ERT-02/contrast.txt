@@ -1,0 +1,3 @@
+share F minus G, gepaard verschil van verschillen 0.02193452917337925 50
+participation F minus G, gepaard verschil van verschillen -0.1 29
+total F minus G, gepaard verschil van verschillen 1.4 29

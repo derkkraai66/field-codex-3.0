@@ -1,0 +1,11 @@
+O alive A/B, mean duration A, loss gain, mean veto + claim 116 122 70.82 0 0 [0. 0.]
+N alive A/B, mean duration A, loss gain, mean veto + claim 189 0 96.36 19 92 [0. 0.]
+B1 alive A/B, mean duration A, loss gain, mean veto + claim 119 116 70.84 16 19 [  1.77734375 781.48046875]
+B3 alive A/B, mean duration A, loss gain, mean veto + claim 123 113 72.9 15 22 [   2.68359375 1997.95703125]
+B7 alive A/B, mean duration A, loss gain, mean veto + claim 135 93 76.43 16 35 [3.33203125e+00 4.15627344e+03]
+A7 alive A/B, mean duration A, loss gain, mean veto + claim 60 188 39.86 67 11 [   6.8515625  1566.68359375]
+X1 alive A/B, mean duration A, loss gain, mean veto + claim 64 184 42.12 62 10 [ 11.3046875 248.6328125]
+X3 alive A/B, mean duration A, loss gain, mean veto + claim 68 177 43.4 60 12 [  7.7734375 742.828125 ]
+X7 alive A/B, mean duration A, loss gain, mean veto + claim 69 155 43.6 61 14 [   8.49609375 1714.64453125]
+H1 [] H2 [604, 721] overlap []
+opposite slopes 22 0

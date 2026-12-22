@@ -1,0 +1,1 @@
+OK 512 worlds, 60 moves, 4 x 60 follow-up states per world

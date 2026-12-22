@@ -1,0 +1,44 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Een spoor opent ruimte · Open Workbench</title>
+<style>body{max-width:820px;margin:auto;padding:5vw;background:#faf7ed;color:#173c39;font:17px/1.53 system-ui}h1,h2{font:bold 2.45em/1.06 Georgia;letter-spacing:-.03em}h2{font-size:1.55em;margin-top:1.6em}small,summary{font-weight:bold;color:#934d29}section{border-left:4px solid #b95527;padding-left:1em}button{background:white;color:inherit;padding:8px;font:inherit;border:1px solid #93aca6;border-radius:6px;margin:3px 0}article{display:grid;grid-template-columns:1fr 1fr;gap:8px}svg{width:100%;display:block;background:#e6e3d6}figure{margin:0;min-width:0}figcaption{font-size:.87em}b{color:#934d29}details{margin-top:16px}summary{cursor:pointer}input[type=range]{width:100%;accent-color:#196251}button.active{background:#173c39;color:white}output{font-weight:bold}table{width:100%;border-collapse:collapse}td{border-bottom:1px solid #c3ccc5;padding:.4em 0}td:last-child{text-align:right}</style>
+<small>OPEN WORKBENCH　/　OW-ERT-04　/　0.1</small>
+<h1>Een spoor opent ruimte</h1>
+<p>In wereld 440 blijft één plek leeg. Op tik 133 kun je die plek ineens vanaf de rand bereiken. Wat gebeurt er als je 53 tikken eerder één bewegend patroon weghaalt?</p>
+<article><figure>Oorspronkelijk<svg id="a" aria-label="Oorspronkelijke wereld"></svg><figcaption id="sa"></figcaption></figure><figure>Zonder patroon<svg id="b" aria-label="Vergelijkingswereld"></svg><figcaption id="sb"></figcaption></figure></article>
+<p><output id="tick"></output>　<label><input id="zoom" type="checkbox" checked> Inzoomen</label></p>
+<input type="range" min="80" max="160" value="133" id="t" aria-label="Tik">
+<div id="buttons"></div>
+<p id="note"></p>
+<small>Oranje</small> toont bezette plekken die tussen de twee kaarten verschillen. De blauwe stip markeert het doel. De blauwe lijn volgt een vrije route vanaf de buitenrand, indien aanwezig. Zet de zoom uit om die route helemaal te zien.
+<noscript>Open dit bestand met JavaScript in je browser om de kaarten te vergelijken.</noscript>
+<h2>Hoe de wereld werkt</h2>
+<p>Een veld van 80 bij 80 krijgt één willekeurige beginstand. Daarna rekent elke plek met dezelfde regel van Conways Game of Life. Bij drie bezette buren raakt of blijft de plek bezet. Bij twee behoudt ze haar toestand. Anders wordt ze leeg. Alle plekken veranderen tegelijk. Buiten het veld blijft alles leeg.</p>
+<p>Voor beweging telt de vorm. We zochten op drie meetmomenten kleine vrijliggende patronen die in afzondering na vier en acht tikken dezelfde vorm met een vaste verschuiving vertoonden. Voor toegang tellen alleen horizontale en verticale stappen over lege vakken. De route is een momentopname. Er loopt geen reiziger door de wereld.</p>
+<h2>Drie afzonderlijke vragen</h2>
+<table><tr><td>Werelden met een verplaatsend patroon</td><td>69/100</td></tr><tr><td>Werelden met heropening van een leeg vak</td><td>57/100</td></tr><tr><td>Gerichte plaatsingen met strenge heropening</td><td>17/81</td></tr></table>
+<p>De eerste twee tellingen tonen nog geen oorzakelijk verband. Van 2.707 ingesloten vakken op tik 40 bleven er 248 leeg tot het einde. Daarvan werden er 115 minstens tien opeenvolgende tikken bereikbaar.</p>
+<p>Voor de gerichte proef namen we het eerste gevonden patroon uit wereld 400 en plaatsten het bij een afgesloten ruit. In 17 posities bleef het midden altijd leeg en was het de laatste tien tikken bereikbaar. In 55 andere werd het midden op enig moment bezet. In negen ontstond nooit toegang. De ruit bleef in afzondering dicht. Een andere rangschikking met evenveel cellen op dezelfde begrenzing haalde 0 van 81. De 81 posities zijn variaties op één patroon.</p>
+<h2>Een opening zonder plaatsing</h2>
+<section>Daarna onderzochten we alle 122 detecties in hun oorspronkelijke wereld. We verwijderden per herhaling één patroon en lieten beide werelden doorlopen. Slechts één geval voldeed aan de aanvullende strenge vergelijking. Dat is de wereld bovenaan.</section>
+<p>De plek op rij 37, kolom 26 (vanaf nul) bleef in beide geschiedenissen leeg van tik 80 tot 160. Met het patroon was ze bereikbaar op 133 en 134, even afgesloten op 135 en opnieuw bereikbaar vanaf 136 tot en met 160. Zonder het patroon bleef ze afgesloten.</p>
+<p>Ook bij precies vijf bezette plekken in hetzelfde vak van 3 bij 3 maakt de vorm verschil. Van alle 126 rangschikkingen gaven acht ooit toegang en drie een continu leeg doel dat de laatste tien tikken bereikbaar was. Dit is een verkenning achteraf op één gekozen plek. Detecties kunnen hetzelfde patroon op verschillende momenten betreffen.</p>
+<h2>Welke ruimte ontstond er?</h2>
+<p>Op tik 160 telde de oorspronkelijke wereld 326 bezette plekken en de andere 281. De wereld met toegang had dus 45 lege vakken minder. De ligging van de vrije ruimte bepaalt of je er iets aan hebt.</p>
+<p>Deze bekende regel laat bewegende patronen toe. De proef toont een gevolg van hun plaats en vorm. De cellen blijven op hun plek terwijl hun toestand verandert. Er is geen materiaalbehoud, beslissing, opdracht of recht om te handelen gemodelleerd. Een patroon dat een opening veroorzaakt heeft daarmee nog geen bedoeling of bevoegdheid.</p>
+<script>
+const frames=FRAMES,$=x=>document.getElementById(x);
+const points=[80,100,120,133,135,136,160];
+$('buttons').innerHTML=points.map(t=>'<button onclick="go('+t+')" id="j'+t+'">'+t+'</button>').join(' ');
+function go(t){$('t').value=t;draw()}
+function draw(){
+let t=+$('t').value,f=frames[t-80],zoom=$('zoom').checked;
+$('tick').textContent='Tik '+t+' / 160';
+for(let n of points)$('j'+n).className=n===t?'active':'';
+for(let j of [0,1]){
+let id=j?'b':'a',svg=$(id),r=f[3+j],diff=new Set(f[2].map(p=>p.join(',')));
+svg.setAttribute('viewBox',zoom?'14 30 25 28':'0 0 80 80');
+let line=r.map(([y,x])=>(x+.5)+','+(y+.5)).join(' ');
+svg.innerHTML=f[j].map(([y,x])=>'<rect x="'+(x+.035)+'" y="'+(y+.035)+'" width=".93" height=".93" fill="'+(diff.has(y+','+x)?'#c3561a':'#194944')+'"/>').join('')+'<polyline points="'+line+'" fill="none" stroke="#2864df" stroke-width=".34"/><circle cx="26.5" cy="37.5" r=".43" fill="#184acd"/>';
+$('s'+id).textContent=(r.length?'Bereikbaar':'Afgesloten')+' · '+f[j].length+' bezet'}
+$('note').textContent=t<121?'Het verschil tussen beide werelden reist naar linksboven.':t<133?'De verschillen verspreiden zich. De plek is nog afgesloten.':t===135?'De route sluit één tik. De plek zelf blijft leeg.':'Alleen links is er een vrije route naar het doel.'}
+$('t').oninput=draw;$('zoom').onchange=draw;draw()
+</script></html>
