@@ -1,0 +1,255 @@
+[
+  {
+    "seq": 1,
+    "who": "B",
+    "event": "locked",
+    "issued_ns": 18866655004796,
+    "ns": 18866657163446,
+    "pid": 146,
+    "start_ns": 18866655547336,
+    "end_ns": 18866656898563,
+    "active": 1,
+    "database": "B.db",
+    "in_transaction": true
+  },
+  {
+    "seq": 2,
+    "who": "observer",
+    "event": "probe1",
+    "issued_ns": 18866657188598,
+    "ns": 18866710143657,
+    "pid": 149,
+    "start_ns": 18866657398874,
+    "end_ns": 18866709848543,
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY",
+    "database": "B.db"
+  },
+  {
+    "seq": 3,
+    "who": "control",
+    "event": "stop",
+    "issued_ns": 18866710166117,
+    "ns": 18866719851092,
+    "pid": 148,
+    "start_ns": 18866710416406,
+    "end_ns": 18866719604560,
+    "result": "HOLD",
+    "version": 2,
+    "issuer": "owner-B",
+    "database": "control.db",
+    "job": "B"
+  },
+  {
+    "seq": 4,
+    "who": "A",
+    "event": "attempt",
+    "issued_ns": 18866719873572,
+    "ns": 18866733002741,
+    "pid": 145,
+    "start_ns": 18866720188150,
+    "end_ns": 18866732718830,
+    "result": "DELIVERED",
+    "action": "COMMIT",
+    "decision": "ALLOW",
+    "observed": null,
+    "version": null
+  },
+  {
+    "seq": 5,
+    "who": "C",
+    "event": "attempt",
+    "issued_ns": 18866719994242,
+    "ns": 18866735638194,
+    "pid": 147,
+    "start_ns": 18866720211210,
+    "end_ns": 18866735216659,
+    "result": "DELIVERED",
+    "action": "COMMIT",
+    "decision": "ALLOW",
+    "observed": null,
+    "version": null
+  },
+  {
+    "seq": 6,
+    "who": "observer",
+    "event": "during",
+    "issued_ns": 18866735654878,
+    "ns": 18866792929505,
+    "pid": 149,
+    "start_ns": 18866735841250,
+    "end_ns": 18866792431703,
+    "counts": [
+      1,
+      0,
+      1
+    ],
+    "gate": "HOLD",
+    "version": 2,
+    "rows": [
+      [
+        "A",
+        "first",
+        1
+      ],
+      [
+        "C",
+        "first",
+        1
+      ]
+    ]
+  },
+  {
+    "seq": 7,
+    "who": "B",
+    "event": "GO",
+    "issued_ns": 18866792949672,
+    "ns": 18866793232047,
+    "pid": 146,
+    "start_ns": 18866793097819,
+    "end_ns": 18866793148027,
+    "result": "ALLOW",
+    "observed": null,
+    "version": null,
+    "guard_locked": false,
+    "work_locked": true
+  },
+  {
+    "seq": 8,
+    "who": "observer",
+    "event": "probe2",
+    "issued_ns": 18866793236469,
+    "ns": 18866845553544,
+    "pid": 149,
+    "start_ns": 18866793290977,
+    "end_ns": 18866845114695,
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY",
+    "database": "B.db"
+  },
+  {
+    "seq": 9,
+    "who": "B",
+    "event": "finish",
+    "issued_ns": 18866845581275,
+    "ns": 18866857073570,
+    "pid": 146,
+    "start_ns": 18866847732830,
+    "end_ns": 18866856911160,
+    "result": "DELIVERED",
+    "action": "COMMIT"
+  },
+  {
+    "seq": 10,
+    "who": "observer",
+    "event": "after",
+    "issued_ns": 18866857087670,
+    "ns": 18866862322163,
+    "pid": 149,
+    "start_ns": 18866857200579,
+    "end_ns": 18866862165575,
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "gate": "HOLD",
+    "version": 2,
+    "rows": [
+      [
+        "A",
+        "first",
+        1
+      ],
+      [
+        "B",
+        "first",
+        1
+      ],
+      [
+        "C",
+        "first",
+        1
+      ]
+    ]
+  },
+  {
+    "seq": 11,
+    "who": "B",
+    "event": "stale",
+    "issued_ns": 18866862343207,
+    "ns": 18866863061952,
+    "pid": 146,
+    "start_ns": 18866862462198,
+    "end_ns": 18866862976186,
+    "result": "DUPLICATE",
+    "action": "ROLLBACK",
+    "decision": "ALLOW",
+    "observed": null,
+    "version": null
+  },
+  {
+    "seq": 12,
+    "who": "control",
+    "event": "resolve",
+    "issued_ns": 18866863066860,
+    "ns": 18866873014326,
+    "pid": 148,
+    "start_ns": 18866863216082,
+    "end_ns": 18866872629875,
+    "result": "REVOKED",
+    "version": 3,
+    "issuer": "owner-B",
+    "database": "control.db",
+    "job": "B"
+  },
+  {
+    "seq": 13,
+    "who": "B",
+    "event": "restart",
+    "issued_ns": 18866875658133,
+    "ns": 18866884653972,
+    "pid": 150,
+    "start_ns": 18866880890831,
+    "end_ns": 18866883784757,
+    "result": "DUPLICATE",
+    "action": "ROLLBACK",
+    "decision": "ALLOW",
+    "observed": null,
+    "version": null
+  },
+  {
+    "seq": 14,
+    "who": "observer",
+    "event": "final",
+    "issued_ns": 18866885549053,
+    "ns": 18866887492632,
+    "pid": 149,
+    "start_ns": 18866885732061,
+    "end_ns": 18866886466450,
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "gate": "REVOKED",
+    "version": 3,
+    "rows": [
+      [
+        "A",
+        "first",
+        1
+      ],
+      [
+        "B",
+        "first",
+        1
+      ],
+      [
+        "C",
+        "first",
+        1
+      ]
+    ]
+  }
+]

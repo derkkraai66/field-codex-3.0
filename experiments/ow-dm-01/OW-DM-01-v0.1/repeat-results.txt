@@ -1,0 +1,13 @@
+case       n  HOLD  held  A*  C*  B  breach  busy
+legacy    12     0     0   0   0 12       0    12
+record    12    12     0   0   0 12      12     0
+shared    12    12    12   0   0  0       0     0
+split     12    12    12  12  12  0       0     0
+bypass    12    12     0  12  12 12      12     0
+valid     12     0     0  12  12 12       0     0
+wrong     12     0     0  12  12 12       0     0
+readgap   12    12     0  12  12 12      12     0
+late      12     0     0  12  12 12       0    12
+HOLD = first stop committed. held = Bob explicitly held. A*/C* = effects under Bob’s lock.
+B = durable effects. breach = Bob delivered after committed HOLD. busy = first stop blocked.
+108/108 traces, live backups and final databases match predictions. Matching predictions does not imply compliant behaviour.

@@ -1,0 +1,24 @@
+run 108 trials from 936 SQLite files
+12 bypass HOLD HOLD (1, 0, 1) (1, 1, 1)
+12 late BUSY OPEN (1, 0, 1) (1, 1, 1)
+12 legacy BUSY OPEN (0, 0, 0) (1, 1, 1)
+12 readgap HOLD HOLD (1, 0, 1) (1, 1, 1)
+12 record HOLD HOLD (0, 0, 0) (1, 1, 1)
+12 shared HOLD HOLD (0, 0, 0) (1, 0, 1)
+12 split HOLD HOLD (1, 0, 1) (1, 0, 1)
+12 valid NONE OPEN (1, 0, 1) (1, 1, 1)
+12 wrong REJECTED OPEN (1, 0, 1) (1, 1, 1)
+repeat 108 trials from 936 SQLite files
+12 bypass HOLD HOLD (1, 0, 1) (1, 1, 1)
+12 late BUSY OPEN (1, 0, 1) (1, 1, 1)
+12 legacy BUSY OPEN (0, 0, 0) (1, 1, 1)
+12 readgap HOLD HOLD (1, 0, 1) (1, 1, 1)
+12 record HOLD HOLD (0, 0, 0) (1, 1, 1)
+12 shared HOLD HOLD (0, 0, 0) (1, 0, 1)
+12 split HOLD HOLD (1, 0, 1) (1, 0, 1)
+12 valid NONE OPEN (1, 0, 1) (1, 1, 1)
+12 wrong REJECTED OPEN (1, 0, 1) (1, 1, 1)
+Same aggregate outcomes in both series.
+Missing HOLD snapshot rejected as intended missing database: <temp>/split-01/witness/control.db
+Extra Bob effect rejected as intended effect rows: [('A', 'first', 1), ('B', 'first', 1), ('C', 'first', 1)]
+Missing second lock probe rejected as intended #8 probe2: event='finish', expected 'probe2'

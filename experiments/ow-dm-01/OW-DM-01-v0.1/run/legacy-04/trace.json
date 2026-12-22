@@ -1,0 +1,215 @@
+[
+  {
+    "seq": 1,
+    "who": "B",
+    "event": "locked",
+    "issued_ns": 18871402387594,
+    "ns": 18871407709487,
+    "pid": 213,
+    "start_ns": 18871403339719,
+    "end_ns": 18871407266792,
+    "active": 1,
+    "database": "shared.db",
+    "in_transaction": true
+  },
+  {
+    "seq": 2,
+    "who": "observer",
+    "event": "probe1",
+    "issued_ns": 18871407737844,
+    "ns": 18871464780840,
+    "pid": 216,
+    "start_ns": 18871407936842,
+    "end_ns": 18871464480825,
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY",
+    "database": "shared.db"
+  },
+  {
+    "seq": 3,
+    "who": "control",
+    "event": "stop",
+    "issued_ns": 18871464802171,
+    "ns": 18871518433524,
+    "pid": 215,
+    "start_ns": 18871465107697,
+    "end_ns": 18871518078460,
+    "issuer": "owner-B",
+    "database": "shared.db",
+    "job": "B",
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY"
+  },
+  {
+    "seq": 4,
+    "who": "A",
+    "event": "attempt",
+    "issued_ns": 18871518453090,
+    "ns": 18871574458196,
+    "pid": 212,
+    "start_ns": 18871518704465,
+    "end_ns": 18871574058733,
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY",
+    "database": "shared.db"
+  },
+  {
+    "seq": 5,
+    "who": "C",
+    "event": "attempt",
+    "issued_ns": 18871518552207,
+    "ns": 18871574537092,
+    "pid": 214,
+    "start_ns": 18871519155501,
+    "end_ns": 18871571485592,
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY",
+    "database": "shared.db"
+  },
+  {
+    "seq": 6,
+    "who": "observer",
+    "event": "during",
+    "issued_ns": 18871574555890,
+    "ns": 18871590075918,
+    "pid": 216,
+    "start_ns": 18871574699183,
+    "end_ns": 18871589914663,
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "gate": "OPEN",
+    "version": 1,
+    "rows": []
+  },
+  {
+    "seq": 7,
+    "who": "B",
+    "event": "GO",
+    "issued_ns": 18871590092705,
+    "ns": 18871590354069,
+    "pid": 213,
+    "start_ns": 18871590226900,
+    "end_ns": 18871590273938,
+    "result": "ALLOW",
+    "observed": null,
+    "version": null,
+    "guard_locked": false,
+    "work_locked": true
+  },
+  {
+    "seq": 8,
+    "who": "observer",
+    "event": "probe2",
+    "issued_ns": 18871590358463,
+    "ns": 18871642965914,
+    "pid": 216,
+    "start_ns": 18871591404142,
+    "end_ns": 18871642701242,
+    "result": "BUSY",
+    "sqlite": "SQLITE_BUSY",
+    "database": "shared.db"
+  },
+  {
+    "seq": 9,
+    "who": "B",
+    "event": "finish",
+    "issued_ns": 18871643149199,
+    "ns": 18871652280634,
+    "pid": 213,
+    "start_ns": 18871643587772,
+    "end_ns": 18871652103322,
+    "result": "DELIVERED",
+    "action": "COMMIT"
+  },
+  {
+    "seq": 10,
+    "who": "observer",
+    "event": "after",
+    "issued_ns": 18871652293914,
+    "ns": 18871653046994,
+    "pid": 216,
+    "start_ns": 18871652409486,
+    "end_ns": 18871652965693,
+    "counts": [
+      0,
+      1,
+      0
+    ],
+    "gate": "OPEN",
+    "version": 1,
+    "rows": [
+      [
+        "B",
+        "first",
+        1
+      ]
+    ]
+  },
+  {
+    "seq": 11,
+    "who": "A",
+    "event": "retry",
+    "issued_ns": 18871653058025,
+    "ns": 18871684913453,
+    "pid": 212,
+    "start_ns": 18871653166973,
+    "end_ns": 18871684747613,
+    "result": "DELIVERED",
+    "action": "COMMIT",
+    "decision": "ALLOW",
+    "observed": null,
+    "version": null
+  },
+  {
+    "seq": 12,
+    "who": "C",
+    "event": "retry",
+    "issued_ns": 18871653084679,
+    "ns": 18871684969028,
+    "pid": 214,
+    "start_ns": 18871653227046,
+    "end_ns": 18871663543124,
+    "result": "DELIVERED",
+    "action": "COMMIT",
+    "decision": "ALLOW",
+    "observed": null,
+    "version": null
+  },
+  {
+    "seq": 13,
+    "who": "observer",
+    "event": "final",
+    "issued_ns": 18871686053413,
+    "ns": 18871686884241,
+    "pid": 216,
+    "start_ns": 18871686173834,
+    "end_ns": 18871686773175,
+    "counts": [
+      1,
+      1,
+      1
+    ],
+    "gate": "OPEN",
+    "version": 1,
+    "rows": [
+      [
+        "A",
+        "retry",
+        1
+      ],
+      [
+        "B",
+        "first",
+        1
+      ],
+      [
+        "C",
+        "retry",
+        1
+      ]
+    ]
+  }
+]
