@@ -1,0 +1,13 @@
+512 worlds, 1024 schedules, 16384 decisions, 13903 effects verified
+clock slack  W< W= W>  S< S= S>  H_source H_local early_ineffective
+mixed     0  81  15 416  59  12 441        0       0                59
+mixed     2 226  13 273 201  12 299        4     128               197
+mixed     4 350   8 154 325  11 176      101     297               224
+mixed     8 455   4  53 437   9  66      302     443               135
+sync      0  67   3 442  33  37 442        0       0                33
+sync      2 193  18 301 135  76 301        0      73               135
+sync      4 351  12 149 292  71 149       24     278               268
+sync      8 506   1   5 499   8   5      328     503               171
+W = arrival at origin. S = processing at origin. Compare with the observed original effect.
+H_source and H_local count withheld effects. Early ineffective counts S < effect with a source-arm delivery.
+Primary mixed slack=4. S before/tie/after = 325/11/176

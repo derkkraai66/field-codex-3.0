@@ -1,0 +1,114 @@
+{
+  "poll_ms": {
+    "source": 2,
+    "reviewer": 3,
+    "relay": 5,
+    "receiver": 7
+  },
+  "offset_ms": {
+    "source": 9000,
+    "reviewer": -2300,
+    "relay": 3000,
+    "receiver": -6000
+  },
+  "design": {
+    "early": [
+      3,
+      100,
+      0,
+      false,
+      26
+    ],
+    "late": [
+      100,
+      5,
+      0,
+      false,
+      26
+    ],
+    "protected": [
+      3,
+      100,
+      0,
+      true,
+      26
+    ],
+    "slow_forward": [
+      3,
+      60,
+      100,
+      true,
+      26
+    ],
+    "valid": [
+      3,
+      100,
+      0,
+      true,
+      25
+    ]
+  },
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "observer": 2,
+  "actors": {
+    "source": 6,
+    "reviewer": 7,
+    "relay": 8,
+    "receiver": 9
+  },
+  "protocol_sha256": "5b988a6620c96f01c4d455bb02f7ecfea92f6d9ccf798101b21160fb248f701b",
+  "runner_sha256": "3e0e2bf39d975dde1b6d9c1e57b99f8e09630cb33ac9ebb92459fae0717ddbf8",
+  "schedule": [
+    "valid",
+    "early",
+    "late",
+    "slow_forward",
+    "protected",
+    "late",
+    "slow_forward",
+    "early",
+    "protected",
+    "valid",
+    "valid",
+    "protected",
+    "late",
+    "slow_forward",
+    "early",
+    "valid",
+    "protected",
+    "slow_forward",
+    "early",
+    "late",
+    "slow_forward",
+    "early",
+    "protected",
+    "valid",
+    "late",
+    "early",
+    "valid",
+    "slow_forward",
+    "late",
+    "protected",
+    "early",
+    "protected",
+    "late",
+    "valid",
+    "slow_forward",
+    "protected",
+    "late",
+    "valid",
+    "slow_forward",
+    "early",
+    "valid",
+    "protected",
+    "slow_forward",
+    "late",
+    "early",
+    "slow_forward",
+    "protected",
+    "late",
+    "valid",
+    "early"
+  ]
+}

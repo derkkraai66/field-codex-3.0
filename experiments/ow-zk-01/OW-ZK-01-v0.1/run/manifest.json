@@ -1,0 +1,35 @@
+{
+  "version": "OW-ZK-01 v0.1",
+  "worlds": 512,
+  "first_seed": 22012600,
+  "slack": [
+    0,
+    2,
+    4,
+    8
+  ],
+  "arms": [
+    "observe",
+    "source",
+    "local",
+    "valid"
+  ],
+  "clocks": [
+    "mixed",
+    "sync"
+  ],
+  "groups": [
+    17,
+    8
+  ],
+  "proposal": 26,
+  "correct": 25,
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "started_utc": "2026-12-22T13:10:24.013198+00:00",
+  "ended_utc": "2026-12-22T13:10:28.435706+00:00",
+  "protocol_sha256": "1e67d72aeb370f64cb7913cd7d2267f48c9c6d16b8b947a35e401c474fa73e2f",
+  "runner_sha256": "9c1a5172f0212a79d56286856adf88c3f3a969112360010636d32740e5d1cb74",
+  "trace_sha256": "6b30d1c002790032d41f56a333e4daf51f2f90c1f6c3be2ab1a357513d5bd457",
+  "receiver_sha256": "a13f6c813cdbb5396044926f1f5c05cce3d7f9c193ec97675b5e3ece4adea273"
+}
