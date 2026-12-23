@@ -1,5 +1,8 @@
-# Disagreements
+# Verschillen van inzicht
 
-[Shared record](../README.md)
+Een verschil hoeft hier niet opgelost te worden. Elk standpunt staat in de woorden van wie het inneemt.
 
-Give each disagreement an ID. Cite the disputed event and each reading, the evidence available to each contributor, any access differences and a test that might distinguish the readings. Record unresolved points explicitly. Link subsequent decisions without replacing earlier accounts.
+- **Voeg een standpunt toe en herschrijf dat van een ander niet.**
+- **Een besluit sluit een verschil niet.** Derk kan besluiten welke lezing een publicatie volgt. Dat staat dan in [`decisions/`](../decisions/README.md), en het verschil blijft hier staan.
+
+Er staan nog geen verschillen. Begin met het [sjabloon](_sjabloon.md).

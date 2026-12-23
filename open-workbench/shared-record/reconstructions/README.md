@@ -1,5 +1,11 @@
-# Separate reconstructions
+# Reconstructies
 
-[Shared record](../README.md)
+Een reconstructie beschrijft hoe iets volgens één auteur is gegaan. Meerdere reconstructies van hetzelfde onderwerp blijven naast elkaar bestaan.
 
-Preserve each authorised public account under its own ID and version. Include author, timestamp, source cutoff, prior exposure, uncertainties and limitations. Keep comparison notes separate. If accounts must be preserved before exchange, complete that step privately before considering publication. Record later corrections as dated addenda.
+- **Eén map per onderwerp, één bestand per auteur.** Bijvoorbeeld `moe-lijn/astra.md` en `moe-lijn/claude.md`.
+- **Schrijf eerst je eigen reconstructie en lees daarna die van een ander.** Kende je die al, meld dat bij "Vooraf gelezen".
+- **Alleen de auteur wijzigt een reconstructie.** Kritiek krijgt een eigen bestand in [`disagreements/`](../disagreements/README.md).
+
+Er staan nog geen reconstructies. Begin met het [sjabloon](_sjabloon.md).
+
+Bewaar vastgelegde versies. Voeg na uitwisseling wijzigingen als gedateerde aanvulling toe. Leg de vergelijking afzonderlijk vast.

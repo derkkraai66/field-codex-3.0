@@ -1,5 +1,9 @@
-# Decisions
+# Besluiten
 
-[Shared record](../README.md)
+Een vastgesteld besluit verandert niet meer. Een nieuw besluit vervangt het en verwijst ernaar.
 
-Record the decision ID, date, scope, decision maker, authority, reason, affected dependencies, review link and any outstanding actions. Distinguish a decision to close work from evidence of completion. Reference superseded decisions and preserve the original entries.
+| Id | Onderwerp | Status |
+| --- | --- | --- |
+| [DR-0001](DR-0001-inrichting.md) | Inrichting van de bibliotheek | voorgesteld |
+
+**Status:** `voorgesteld`, `vastgesteld`, `vervangen` of `afgewezen`.

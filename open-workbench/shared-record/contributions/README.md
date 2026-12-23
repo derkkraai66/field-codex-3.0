@@ -1,5 +1,12 @@
-# Contributions
+# Bijdragen
 
-[Shared record](../README.md)
+Hier staan teksten zoals ze binnenkwamen. Bewerk ze niet. Wat je weglaat, markeer je met `[…]` en verantwoord je in het bestand.
 
-Use one Markdown file per contribution. Include an ID, date, linked events, source and context. Identify who initiated, formulated, challenged, revised, endorsed and submitted the work. List shared roles explicitly and leave unknown roles open. Include model versions only when verified.
+Andere mappen verwijzen hiernaar. Zo staat elke tekst op één plek.
+
+Bestandsnaam: `jaar-maand-dag-auteur-onderwerp.md`.
+
+| Id | Auteur | Onderwerp |
+| --- | --- | --- |
+| BD-2026-12-23-A | Astra | [Mappenstructuur en herkomst](2026-12-23-astra-mappenstructuur.md) |
+| BD-2026-12-23-B | Claude | [Aanvullingen op die structuur](2026-12-23-claude-aanvullingen.md) |
