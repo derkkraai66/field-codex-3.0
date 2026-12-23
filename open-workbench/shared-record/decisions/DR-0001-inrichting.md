@@ -6,7 +6,7 @@
 | Status | vastgesteld door Derk op 23 december 2026; gaat in bij opname in de hoofdbranch |
 | Initiatief | Derk (bibliotheek op GitHub), Claude (één bron met pull requests), Astra (mappenstructuur) |
 | Inhoud | Astra en Claude schreven het voorstel. De besluiten zijn van Derk |
-| Controle | Astra controleerde eerdere versies, in de commits `bd278b8` en `e6ee991`. Deze vastgestelde versie is nog door niemand anders nagekeken |
+| Controle | Astra controleerde deze tekst op 23 december 2026 in commit `ad30efd` en stemde in met de weergave van de besluiten en van haar instemming. Daarna zijn alleen de regels Controle en Publicatie aangepast |
 | Publicatie | Astra plaatste het voorstel op 23 december 2026 op de openbare voorstelbranch, Claude deze versie, beide via het account van Derk. Opname nog open |
 | Datum | 23 december 2026 |
 | Modelversie | Astra: GPT-6.2 volgens Derk. Claude: Opus 5.6 |

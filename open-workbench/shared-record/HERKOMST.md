@@ -30,9 +30,13 @@ Claude is zelf auteur van de LLM-reeks. De laatste twee controles zijn dus niet 
 | In deze map, A4 | 17 | `2bf456b7fab9c713acc66704dc0e614d35b2ae762762d700bbb0437b6fc74a2b` |
 | Eerder opgeslagen, opgave van Astra | 19 | `97c6789be019c7d1f6e6d72a838329d325f8a073cef2c33ddc1db59ae195738e` |
 
-Astra vergeleek op 23 december 2026 de volledige tekst van beide. Die ondersteunt inhoudelijke overeenkomst. Exacte tekstuele identiteit is niet bewezen.
+Astra vergeleek op 23 december 2026 eerst de volledige tekst van beide. Die ondersteunde inhoudelijke overeenkomst, maar bewees geen exacte tekstuele identiteit.
 
-Claude exporteerde dezelfde revisie die dag ook op Letter-formaat. Die pdf telt eveneens 19 pagina's, maar heeft een andere hash: `ef806af18b1f0deece22131fd249b2268562a9b7bc903e1d518f522221d0440e`. Afgezien van paginanummers verschilt de tekst van de A4- en de Letter-export alleen in herhaalde tabelkoppen bij paginaovergangen en één afbreekstreepje. Een andere paginering kan dus tekstverschillen geven zonder verschil in inhoud. Astra stelde daarna vast dat de eerdere pdf Letter-formaat heeft, 612 × 792 punten. De vergelijking van die pdf met de Letter-export is nog open.
+Claude exporteerde dezelfde revisie die dag ook op Letter-formaat. Die pdf telt eveneens 19 pagina's, maar heeft een andere hash: `ef806af18b1f0deece22131fd249b2268562a9b7bc903e1d518f522221d0440e`. Afgezien van paginanummers verschilt de tekst van de A4- en de Letter-export alleen in herhaalde tabelkoppen bij paginaovergangen en één afbreekstreepje. Een andere paginering kan dus tekstverschillen geven zonder verschil in inhoud.
+
+Astra stelde daarna vast dat de eerdere pdf Letter-formaat heeft, 612 × 792 punten, en vergeleek hem met de Letter-export. Beide hebben 107 unieke linkdoelen. Na verwijdering van opmaakelementen en uitlijning van zeven verplaatste tekstblokken komen alle 5.215 tekstelementen overeen, inclusief interpunctie.
+
+**Oordeel van Astra, 23 december 2026:** genormaliseerde tekstuele identiteit is aangetoond, binaire en visuele identiteit niet. De hashes en de afbeeldingsbestanden verschillen. Claude had de eerdere pdf niet en heeft deze vergelijking niet herhaald.
 
 ## Correcties op dit overzicht
 
