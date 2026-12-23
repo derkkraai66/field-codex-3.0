@@ -54,3 +54,10 @@ Alleen Derk voegt samen.
 Zolang Astra en Claude via zijn account werken, is dat een huisregel en geen technisch slot. GitHub ziet dan één gebruiker, en die kan [zijn eigen pull request niet goedkeuren](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/approving-a-pull-request-with-required-reviews). Een verplichte goedkeuring werkt pas als een AI onder een eigen identiteit indient, bijvoorbeeld als GitHub-app.
 
 In een privérepo vraagt een [beschermde hoofdbranch](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) bovendien een betaald GitHub-plan.
+
+## Bezwaar en derden
+
+Volgens [DR-0001](decisions/DR-0001-inrichting.md):
+
+- Een bezwaar houdt opname niet tegen. Het krijgt een eigen bestand in [`disagreements/`](disagreements/README.md).
+- Teksten van derden en afspraken met derden komen er alleen in met hun instemming.

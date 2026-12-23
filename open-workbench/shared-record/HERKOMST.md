@@ -1,6 +1,6 @@
 # Herkomst bij samenvoeging
 
-Derk Kraai nam het initiatief om de bibliotheek via GitHub te delen en koos openbare commits als bron voor de Open Workbench-reeks. Claude stelde de vorm voor, één bron met pull requests, en leverde het pakket. Astra stelde de zes mappen voor, maakte de commitchronologie en integreerde beide reeksen op 23 december 2026. De modelversie bij integratie is onbekend. Besluit DR-0001 staat open.
+Derk Kraai nam het initiatief om de bibliotheek via GitHub te delen en koos openbare commits als bron voor de Open Workbench-reeks. Claude stelde de vorm voor, één bron met pull requests, en leverde het pakket. Astra stelde de zes mappen voor, maakte de commitchronologie en integreerde beide reeksen op 23 december 2026. De modelversie bij integratie is onbekend. Besluit DR-0001 stond toen open. Derk stelde het dezelfde dag vast.
 
 ## Aanvulling bij vaste bronnen
 
@@ -32,7 +32,7 @@ Claude is zelf auteur van de LLM-reeks. De laatste twee controles zijn dus niet 
 
 Astra vergeleek op 23 december 2026 de volledige tekst van beide. Die ondersteunt inhoudelijke overeenkomst. Exacte tekstuele identiteit is niet bewezen.
 
-Claude exporteerde dezelfde revisie die dag ook op Letter-formaat. Die pdf telt eveneens 19 pagina's, maar heeft een andere hash: `ef806af18b1f0deece22131fd249b2268562a9b7bc903e1d518f522221d0440e`. Afgezien van paginanummers verschilt de tekst van de A4- en de Letter-export alleen in herhaalde tabelkoppen bij paginaovergangen en één afbreekstreepje. Een andere paginering kan dus tekstverschillen geven zonder verschil in inhoud. Of de eerdere pdf een Letter-export is, is niet vastgesteld.
+Claude exporteerde dezelfde revisie die dag ook op Letter-formaat. Die pdf telt eveneens 19 pagina's, maar heeft een andere hash: `ef806af18b1f0deece22131fd249b2268562a9b7bc903e1d518f522221d0440e`. Afgezien van paginanummers verschilt de tekst van de A4- en de Letter-export alleen in herhaalde tabelkoppen bij paginaovergangen en één afbreekstreepje. Een andere paginering kan dus tekstverschillen geven zonder verschil in inhoud. Astra stelde daarna vast dat de eerdere pdf Letter-formaat heeft, 612 × 792 punten. De vergelijking van die pdf met de Letter-export is nog open.
 
 ## Correcties op dit overzicht
 
