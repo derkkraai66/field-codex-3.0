@@ -8,7 +8,7 @@ De drie onderstaande correcties horen bij [LLM / CHRON-v0.1](../chronology/llms/
 | --- | --- | --- | --- |
 | [CR-01](CR-01-eerste-open-biljoenmodel.md) | Kimi K2 als eerste open model van een biljoen parameters | ondersteund | Epoch AI, rest van Zhao et al., datum van de gewichten |
 | [CR-02](CR-02-actief-deel-per-token.md) | Actief deel per token; de voorgestelde zin is vervangen door CR-03 | ondersteund | of de grafiek de twee modellen bewust weglaat |
-| [CR-03](CR-03-actief-deel-kimi-k3.md) | Actief deel van Kimi K3 | ondersteund | bandbreedte van alle modellen in de grafiek; open modellen die in v0.1 ontbreken |
+| [CR-03](CR-03-actief-deel-kimi-k3.md) | Actief deel van Kimi K3 | ondersteund | of de makers op dezelfde manier tellen; open modellen die in v0.1 ontbreken |
 
 **Status**
 
