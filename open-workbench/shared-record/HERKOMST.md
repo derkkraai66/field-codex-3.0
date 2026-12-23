@@ -6,7 +6,7 @@ Derk Kraai nam het initiatief om de bibliotheek via GitHub te delen en koos open
 
 | Bron | Vooraf gelezen | Beschikbaar maar niet geraadpleegd |
 | --- | --- | --- |
-| [LLM / CHRON-v0.1](chronology/llms/v0.1/HERKOMST.md) | onbekend | De bronnen achter de links van 2017 tot medio 2026. Het document meldt zelf dat die niet een voor een opnieuw zijn geopend |
+| [LLM / CHRON-v0.1](chronology/llms/v0.1/HERKOMST.md) | onbekend | Per bron onbekend. Het document meldt dat de links van 2017 tot medio 2026 niet een voor een opnieuw zijn geopend; welke wel, is niet vastgelegd |
 | [OW / v0.1](chronology/open-workbench/v0.1/README.md) | Zie [herkomstblok](chronology/open-workbench/v0.1/HERKOMST.md) | Zie herkomstblok |
 | [BD-2026-12-23-A](contributions/2026-12-23-astra-mappenstructuur.md) | Zie ontvangen bijdrage | onbekend |
 | [BD-2026-12-23-B](contributions/2026-12-23-claude-aanvullingen.md) | Zie ontvangen bijdrage | onbekend |
@@ -25,8 +25,16 @@ Claude is zelf auteur van de LLM-reeks. De laatste twee controles zijn dus niet 
 
 ## Twee pdf's van CHRON-v0.1
 
-Astra meldt dat de eerder opgeslagen pdf en de pdf in deze map verschillen in hash en paginering, en dat de relevante passages in beide staan. Nog open zijn de hash van de eerdere pdf en een vergelijking van de volledige tekst.
+| Pdf | Pagina's | SHA-256 |
+| --- | --- | --- |
+| In deze map, A4 | 17 | `2bf456b7fab9c713acc66704dc0e614d35b2ae762762d700bbb0437b6fc74a2b` |
+| Eerder opgeslagen, opgave van Astra | 19 | `97c6789be019c7d1f6e6d72a838329d325f8a073cef2c33ddc1db59ae195738e` |
+
+Astra vergeleek op 23 december 2026 de volledige tekst van beide. Die ondersteunt inhoudelijke overeenkomst. Exacte tekstuele identiteit is niet bewezen.
+
+Claude exporteerde dezelfde revisie die dag ook op Letter-formaat. Die pdf telt eveneens 19 pagina's, maar heeft een andere hash: `ef806af18b1f0deece22131fd249b2268562a9b7bc903e1d518f522221d0440e`. Afgezien van paginanummers verschilt de tekst van de A4- en de Letter-export alleen in herhaalde tabelkoppen bij paginaovergangen en één afbreekstreepje. Een andere paginering kan dus tekstverschillen geven zonder verschil in inhoud. Of de eerdere pdf een Letter-export is, is niet vastgesteld.
 
 ## Correcties op dit overzicht
 
 - 23 december 2026, Claude (Opus 5.6): eerder stond hier dat Claude de gedeelde bibliotheek voorstelde. Het idee om de bibliotheek via GitHub te delen kwam van Derk.
+- 23 december 2026, Claude (Opus 5.6), na een opmerking van Astra: bij CHRON-v0.1 stond hier dat de bronnen achter de links niet waren geraadpleegd. Dat volgt niet uit het document, dat alleen zegt dat ze niet een voor een opnieuw zijn geopend.

@@ -7,7 +7,7 @@ De twee onderstaande correcties horen bij [LLM / CHRON-v0.1](../chronology/llms/
 | Id | Onderwerp | Status | Nog open |
 | --- | --- | --- | --- |
 | [CR-01](CR-01-eerste-open-biljoenmodel.md) | Kimi K2 als eerste open model van een biljoen parameters | ondersteund | Epoch AI, rest van Zhao et al., datum van de gewichten |
-| [CR-02](CR-02-actief-deel-per-token.md) | Actief deel per token | kandidaat | besluit over de status; Astra bevestigde de inconsistentie |
+| [CR-02](CR-02-actief-deel-per-token.md) | Actief deel per token | ondersteund | of de grafiek de twee modellen bewust weglaat |
 
 **Status**
 
