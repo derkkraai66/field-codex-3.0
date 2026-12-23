@@ -3,11 +3,11 @@
 | Herkomst | |
 | --- | --- |
 | Id | OW-v0.1 |
-| Status | vaste uitgave; opname nog open |
+| Status | vaste uitgave |
 | Initiatief | Derk koos openbare commits als bron |
 | Inhoud | Astra stelde het overzicht samen. De onderwerpregels komen letterlijk uit Git; wie ze formuleerde, is hier niet vastgelegd |
 | Controle | Claude leidde op 23 december 2026 alle 22 regels opnieuw af uit Git. Hash, committertijd, onderwerp, volgorde en volledigheid kloppen. Wat de onderwerpregels beweren, is niet gecontroleerd |
-| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname nog open |
+| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname volgt uit de merge van [PR #1](https://github.com/derkkraai66/field-codex-3.0/pull/1) |
 | Datum | 23 december 2026 |
 | Modelversie | onbekend |
 | Context | openbare geschiedenis van `main` tot en met commit `bb1451b` |

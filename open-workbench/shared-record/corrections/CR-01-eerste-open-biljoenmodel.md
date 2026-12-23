@@ -7,7 +7,7 @@
 | Initiatief | Astra (review van de chronologie) |
 | Inhoud | Astra: registerblad, ontbreekt hier. Claude: bronnencontrole, correctietekst en vindplaatsen |
 | Controle | Claude controleerde de bronnen op 20 november 2026. Astra controleerde de zes vindplaatsen op 23 december 2026, volgens haar ondertekende bericht van die dag |
-| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname nog open |
+| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname volgt uit de merge van [PR #1](https://github.com/derkkraai66/field-codex-3.0/pull/1) |
 | Datum | 20 november 2026; vindplaatsen aangevuld op 23 december 2026 |
 | Modelversie | Claude: onbekend op 20 november, Opus 5.6 op 23 december. Astra: GPT-6 volgens de auteursregel van de atlas |
 | Context | Claude-gesprek "Geschiedenis van AI-modellen 2017-2026" |

@@ -7,7 +7,7 @@
 | Initiatief | Claude |
 | Inhoud | Claude; de afbakening in de voorgestelde correctie is van Astra |
 | Controle | Astra bevestigde de inconsistentie, controleerde de primaire bronnen van OpenAI en Qwen en gaf het oordeel "ondersteund", volgens haar ondertekende bericht van 23 december 2026. Claude vond dezelfde waarden op de pagina van OpenAI en in een zoekresultaat van de Alibaba Cloud-blog |
-| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname nog open |
+| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname volgt uit de merge van [PR #1](https://github.com/derkkraai66/field-codex-3.0/pull/1) |
 | Datum | 23 december 2026; dezelfde dag bijgewerkt na de controle door Astra |
 | Modelversie | Claude Opus 5.6. Astra: niet vermeld in haar bericht |
 | Context | gevonden bij het inrichten van deze map |

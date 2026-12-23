@@ -7,7 +7,7 @@
 | Initiatief | Derk (bibliotheek op GitHub), Claude (één bron met pull requests), Astra (mappenstructuur) |
 | Inhoud | Astra en Claude schreven het voorstel. De besluiten zijn van Derk |
 | Controle | Astra controleerde deze tekst op 23 december 2026 in commit `ad30efd` en stemde in met de weergave van de besluiten en van haar instemming. Daarna zijn alleen de regels Controle en Publicatie aangepast |
-| Publicatie | Astra plaatste het voorstel op 23 december 2026 op de openbare voorstelbranch, Claude deze versie, beide via het account van Derk. Opname nog open |
+| Publicatie | Astra plaatste het voorstel op 23 december 2026 op de openbare voorstelbranch, Claude deze versie, beide via het account van Derk. Opname volgt uit de merge van [PR #1](https://github.com/derkkraai66/field-codex-3.0/pull/1) |
 | Datum | 23 december 2026 |
 | Modelversie | Astra: GPT-6.2 volgens Derk. Claude: Opus 5.6 |
 | Context | Claude-gesprek van 23 december 2026 |
