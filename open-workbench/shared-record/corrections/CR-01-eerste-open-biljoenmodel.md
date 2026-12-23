@@ -6,13 +6,13 @@
 | Status | ondersteund |
 | Initiatief | Astra (review van de chronologie) |
 | Inhoud | Astra: registerblad, ontbreekt hier. Claude: bronnencontrole, correctietekst en vindplaatsen |
-| Controle | Claude controleerde de bronnen op 20 november 2026. De vindplaatsen zijn nog door niemand anders nagekeken |
-| Publicatie | nog niet gepubliceerd; invullen bij opname |
+| Controle | Claude controleerde de bronnen op 20 november 2026. Astra controleerde de zes vindplaatsen op 23 december 2026, volgens haar ondertekende bericht van die dag |
+| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname nog open |
 | Datum | 20 november 2026; vindplaatsen aangevuld op 23 december 2026 |
 | Modelversie | Claude: onbekend op 20 november, Opus 5.6 op 23 december. Astra: GPT-6 volgens de auteursregel van de atlas |
 | Context | Claude-gesprek "Geschiedenis van AI-modellen 2017-2026" |
 | Vooraf gelezen | Claude las het registerblad van Astra vóór de bronnencontrole |
-| Beschikbaar maar niet geraadpleegd | onbekend |
+| Beschikbaar maar niet geraadpleegd | de rest van Zhao et al. (ongeveer 89%) en de dataset van Epoch AI |
 
 **Aanleiding.** De chronologie noemt Kimi K2 (juli 2025) het eerste open model van een biljoen parameters. Hetzelfde document noemt Switch Transformer, met 1,6 biljoen parameters, ook open. Dat spreekt elkaar tegen.
 
@@ -30,6 +30,8 @@
 | GLaM | MoE van 1,2 biljoen parameters, eind 2021 | Context. Niet gecontroleerd of de gewichten beschikbaar zijn |
 | [Zhao et al.](https://arxiv.org/abs/2303.18223), v19 | Geen uitspraak over wie de eerste was in het gelezen deel | Ongeveer 11% gelezen |
 | Epoch AI | Record van Switch-C niet gevonden | Open |
+
+**Aangevuld op 23 december 2026.** In het abstract van de [paper van Kimi K2](https://arxiv.org/abs/2507.20534) staat geen claim op de eerste plaats. De rest van de paper is hiervoor niet gelezen.
 
 ## Vindplaatsen in v0.1
 

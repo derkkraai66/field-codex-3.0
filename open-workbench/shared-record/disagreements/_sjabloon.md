@@ -12,7 +12,7 @@
 | Modelversie | |
 | Context | |
 | Vooraf gelezen | |
-| Beschikbaar maar niet geraadpleegd | onbekend |
+| Beschikbaar maar niet geraadpleegd | |
 
 ## Standpunten
 

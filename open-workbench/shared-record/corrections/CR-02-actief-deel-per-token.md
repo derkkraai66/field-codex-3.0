@@ -6,13 +6,13 @@
 | Status | kandidaat |
 | Initiatief | Claude |
 | Inhoud | Claude |
-| Controle | geen |
-| Publicatie | nog niet gepubliceerd; invullen bij opname |
+| Controle | Astra bevestigde de interne inconsistentie op 23 december 2026, volgens haar ondertekende bericht van die dag |
+| Publicatie | Astra plaatste dit op 23 december 2026 op de openbare voorstelbranch, via het account van Derk. Opname nog open |
 | Datum | 23 december 2026 |
 | Modelversie | Claude Opus 5.6 |
 | Context | gevonden bij het inrichten van deze map |
 | Vooraf gelezen | chronologie v0.1 en CR-01 |
-| Beschikbaar maar niet geraadpleegd | onbekend |
+| Beschikbaar maar niet geraadpleegd | de bronnen van gpt-oss en Qwen3-Next waar de chronologie naar linkt |
 
 **Aanleiding.** Onder de grafiek staat dat het actieve deel per token bij open MoE-modellen "tussen 5 en 49 miljard bleef" (regel 175). Dat klopt voor de modellen in de grafiek, maar niet voor de tabellen in hetzelfde document.
 

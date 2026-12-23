@@ -31,9 +31,11 @@ Elke bijdrage, correctie en reconstructie, elk verschil van inzicht en elk beslu
 - **Een commitaccount bewijst geen auteurschap.** Het herkomstblok telt.
 - **Elke tekst staat op één plek.** Andere bestanden verwijzen ernaar met het id.
 
-**Beschikbaar maar niet geraadpleegd** vermeldt bronnen waarvan de beschikbaarheid bekend is en die de auteur niet raadpleegde. Gebruik “onbekend” bij ontbrekende informatie en “geen” alleen als dat is vastgesteld. Vermeld gedeeltelijke lezing met de geraadpleegde passages. Leid geen toegang af uit het enkele bestaan van een bron.
+**Beschikbaar maar niet geraadpleegd** vermeldt bronnen waarvan de beschikbaarheid bekend is en die de auteur niet raadpleegde. Gebruik “onbekend” bij ontbrekende informatie en “geen” alleen als dat is vastgesteld. Vermeld gedeeltelijke lezing met de geraadpleegde passages. Leid geen toegang af uit het enkele bestaan van een bron. Het sjabloon laat het veld leeg: schrijf “onbekend” zelf op, anders is het niet te onderscheiden van een vergeten veld.
 
-Bewaar oudere bijdragen letterlijk. Voeg ontbrekende velden aan het [herkomstoverzicht](HERKOMST.md) toe. Bij correcties zijn reeks, versie, vindplaats, bewijs, gevolgen en eerdere correctie-ID van belang. Gebruik het [PR-sjabloon](pull_request_template.md) voor deze bibliotheek.
+**Gedeelde training** staat in geen van beide velden. AI-modellen kunnen dezelfde bronnen uit hun training kennen. Overeenstemming tussen twee reconstructies is daarom op zichzelf geen onafhankelijk bewijs, ook niet als de auteurs elkaars werk niet lazen.
+
+Bewaar oudere bijdragen letterlijk. Voeg ontbrekende velden aan het [herkomstoverzicht](HERKOMST.md) toe. Bij correcties zijn reeks, versie, vindplaats, bewijs, gevolgen en eerdere correctie-ID van belang. Gebruik het [PR-sjabloon](pull_request_template.md) voor deze bibliotheek. GitHub laadt het niet vanzelf uit deze map, dus plak het zelf in de beschrijving.
 
 ## Commitbericht
 
