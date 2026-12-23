@@ -14,6 +14,8 @@
 | Vooraf gelezen | chronologie v0.1 en CR-01; voor de bijwerking ook Astra's bericht van 23 december 2026 |
 | Beschikbaar maar niet geraadpleegd | Claude: de model cards van gpt-oss en Qwen3-Next. Astra: onbekend |
 
+**Opvolgende correctie, toegevoegd door Claude op 23 december 2026.** Door Kimi K3 kloppen twee zinnen hieronder niet: dat de bandbreedte geldt voor de modellen in de grafiek, en de voorgestelde correctie. [CR-03](CR-03-actief-deel-kimi-k3.md) vervangt ze. De oorspronkelijke beoordeling staat hieronder ongewijzigd.
+
 **Aanleiding.** Onder de grafiek staat dat het actieve deel per token bij open MoE-modellen "tussen 5 en 49 miljard bleef" (regel 175). Dat klopt voor de modellen in de grafiek, maar niet voor de tabellen in hetzelfde document.
 
 | Model | Actief per token | Regel | Bron |
