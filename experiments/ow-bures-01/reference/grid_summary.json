@@ -1,0 +1,9 @@
+{
+  "dataset": "grid",
+  "equilibria": 75,
+  "sign_pass": 75,
+  "derivative_comparisons_pass": 450,
+  "max_relative_fd_error": "2.9270851642260312924e-15",
+  "max_absolute_sector_residual": "3.6310597410451966452e-53",
+  "precision_digits": 65
+}

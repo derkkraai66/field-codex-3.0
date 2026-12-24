@@ -1,0 +1,9 @@
+{
+  "dataset": "registered",
+  "equilibria": 3,
+  "sign_pass": 3,
+  "derivative_comparisons_pass": 18,
+  "max_relative_fd_error": "1.667971453967465877e-15",
+  "max_absolute_sector_residual": "2.2514998356653233287e-56",
+  "precision_digits": 65
+}

@@ -1,0 +1,7 @@
+The Coq Proof Assistant, version 8.20.1
+compiled with OCaml 5.3.0
+The Coq Proof Checker, version 8.20.1
+39729d7e2aa4ef71fcdbb336282b460f52fc67abb90c5ca62abad54f403d1bfa  coqc
+575eba6327098bea9cb524cbb810fca87b12e461303e859810498b445126c41e  coqchk
+186c6aa5d70350c45ede210bbc469f828165e0dfaef9bfe4650feb9f97d75a7c  coqtop
+1383d4586261848e1c31de077ba6b75587269954d18c99f9a7d9741e9f9855df  coqdep
