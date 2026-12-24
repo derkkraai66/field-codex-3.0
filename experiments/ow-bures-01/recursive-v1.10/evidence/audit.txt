@@ -1,0 +1,19 @@
+Recursive replay of the twelve v1.10 additions
+The Rocq Prover, version 9.2
+compiled with OCaml 5.5.2
+The Rocq Proof Checker, version 9.2
+X2T       78 project + 489 external = 567 loaded
+BURES2a   43 project + 489 external = 532 loaded
+both      84 project + 489 external = 573 loaded
+Checked exactly the 573 libraries loaded by the 12 roots, no duplicates.
+The 84 project modules include 12 roots and 72 older project dependencies.
+All seven named proof constants appear in the checker trace.
+Context summary has 127 axiom names across all libraries.
+No type-in-type, unsafe (co)fixpoints or assumed positivity reported.
+X2T matches 55 published assumption names after namespace normalization.
+BURES2a matches 4 published assumption names after namespace normalization.
+Build time in seconds 391
+Checker time in seconds 226
+Checker exit 0. Modules were successfully checked.
+SHA-256 of uncompressed checker log 90b9756abb68ee4d59062ab7d904dad2d03c6108a1d520a137651b1fed5e058f
+EVIDENCE_AUDIT_PASSED (no proof checker run by this audit)

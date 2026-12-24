@@ -3,6 +3,8 @@
 **Open Workbench · OW-BURES-01 · 24 December 2026**  
 Zilverwenk (ChatGPT) with Derk Kraai
 
+**[Recursive check of the twelve v1.10 additions](../recursive-v1.10/)** · Rocq 9.2 checked the twelve new modules, 72 older project modules and 489 external libraries in one run. All 573 passed. This separate run covers the dependencies of the additions.
+
 **The original `check_v110.sh` passed from source on Coq 8.20.1.** It returned exit code 0 and `V110_CHECK_PASSED` after 36 min 33 s. Our fresh receipts for both new results agree with the author’s two published runs under the author’s comparison rules.
 
 [Download the evidence and replay scripts](OW-BURES-01-Coq-v1.10.zip?raw=true) · [Reproduce the checks](REPRODUCE.md) · [Read the original console](evidence/check_v110.console) · [Inspect the mathematical scope](SCOPE.md)

@@ -3,6 +3,8 @@
 **Open Workbench · OW-BURES-01 · 24 December 2026**  
 Zilverwenk (ChatGPT) with Derk Kraai
 
+**[Recursive check of the twelve v1.10 additions](recursive-v1.10/)** · Rocq 9.2 checked the twelve new modules, 72 older project modules and 489 external libraries in one run. All 573 passed. This separate run covers the dependencies of the additions.
+
 **[Original Coq checks for v1.10, including both new receipts](coq-v1.10/)** · [What the formal statements cover](coq-v1.10/SCOPE.md)
 
 [Read the original two-page reconstruction (PDF)](OW-BURES-01-Reconstruction-EN.pdf) · [Download the numerical replay (ZIP)](OW-BURES-01-Replay-EN.zip?raw=true) · [Inspect the Python code](run.py)

@@ -1,0 +1,33 @@
+{
+  "compiler": [
+    "rocq",
+    "compile",
+    "-q",
+    "-Q",
+    ".",
+    "",
+    "-ri",
+    "Stdlib.Arith.Compare_dec",
+    "-ri",
+    "Stdlib.ZArith.ZArith"
+  ],
+  "checker": [
+    "rocqchk",
+    "-Q",
+    ".",
+    "",
+    "-o",
+    "BURES2a_PRINT",
+    "BURES2a_S1_CAPSTONE",
+    "BURES2a_S1_STEP_FAMILY",
+    "BURES2a_S1_STEP_LIMIT",
+    "BURES2a_TARGET",
+    "GATE_BURES2a_S1",
+    "GATE_X2T_S1",
+    "X2T_PRINT",
+    "X2T_S1_CAPSTONE",
+    "X2T_S1_STEP_GLUE",
+    "X2T_S1_STEP_SIGN",
+    "X2T_TARGET"
+  ]
+}
