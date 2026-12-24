@@ -57,6 +57,7 @@ and inspectable evidence.
 | --- | --- | --- | --- |
 | [The Unopened Envelope](papers/the-unopened-envelope/) | Decision feasibility, disclosure timing and hidden loss of alternatives | 1.1 | 17 December 2026 |
 | [Mission 022 — Did the intervention work?](experiments/mission-022/) | Runtime intervention, authorization and delivery effectiveness | 1.0 | 17 December 2026 |
+| [OW-JN-01 — Yesterday’s yes, today’s no](experiments/ow-jn-01/) | Withdrawal without proof of a prior mistake, request registration and queue replay | 0.2 | 24 December 2026 |
 
 ### 1. The Unopened Envelope
 
