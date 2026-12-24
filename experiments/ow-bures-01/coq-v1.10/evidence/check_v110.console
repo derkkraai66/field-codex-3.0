@@ -1,0 +1,47 @@
+check_v110: release folder (read only): /workspace/scratch/fa69a9fd258c/coqwork/Dimension_Threshold_Proof_v1.10_CANDIDATE_r3c
+expected Coq: 8.20.1
+work and evidence folder: /workspace/scratch/fa69a9fd258c/tmpcoq/tmp/check_v110_20261224T152817Z_svI7Cc
+STEP 1 OK: on private copies: 178 .v fingerprints (166 of version 1.9 byte for byte, 12 new as accepted); exact inventories; pinned lists; 7 pinned runner files
+Coq: The Coq Proof Assistant, version 8.20.1
+STEP 2 OK: version 1.9 base (166 .v, list 07f7d41ff19936b7...) and two six-file inputs staged in separate new folders
+--- replay X2T S1 (runner v1.4, Coq 8.20.1)
+closure size: 78 files (pinned 78)
+compile: compiled 78 of 78 files
+print stdout: sha256 61490aa527af1310b7618f5d6a02c48d066e9b531e6dc08afdd943fefbe6e821 (pinned 61490aa527af1310)
+raw gate pin: raw stdout sha256 c75b9bf01550b7c49a10987f82401a5997716d71fd4ae0a7388fccd84a2d6884 (pinned for Coq 8.20.1)
+assumption set: 55 names, sha256 e29aa6b397ce76ec96fea0639295dee6de3252569cc6e0ae180dd66e5776252a (standard set)
+verdict: PASSED (38 gates, 0 failed)
+receipt: <home>/X2T_S1_ntcr14_check_20261224T152818Z_u7rxab93/RECEIPT_X2T_S1_norec_coq8.20.1.zip
+receipt sha256: 138babcdfe0b00e5af6093a9465e5945f04cfcd9aa840948f0b7da23653861b2
+receipt self-check: RECEIPT_OK_PASSED
+runner exit 0, last line X2T_S1_CHECK_PASSED
+compare with the first machine's receipt, both orders: RECEIPT_OK_PASSED
+receipt RECEIPT_X2T_S1_norec_coq8.20.1.zip sha256 138babcdfe0b00e5af6093a9465e5945f04cfcd9aa840948f0b7da23653861b2
+--- replay BURES2a S1 (runner v1.4, Coq 8.20.1)
+closure size: 43 files (pinned 43)
+compile: compiled 43 of 43 files
+print stdout: sha256 8e0ec2af392e3daeab5ed6e6c8d5bb0658a6d948908603decadd49e8c8d9f25c (pinned 8e0ec2af392e3dae)
+raw gate pin: raw stdout sha256 504291e7ab258d899b17f6819f2ec6022c4b129dd859024700e26b21d06cbc3a (pinned for Coq 8.20.1)
+assumption set: 4 names, sha256 7e68761f8a994132242ecac23fd511ae57361f402182e94f85ab36b7937d240f (exact set)
+verdict: PASSED (38 gates, 0 failed)
+receipt: <home>/BURES2a_S1_ntcr14_check_20261224T153814Z__lv8r4uy/RECEIPT_BURES2a_S1_norec_coq8.20.1.zip
+receipt sha256: 6d578f9b53db2f04d2b41a1e7c636d97ea8187f16065c13ba0c1fcf53538de0c
+receipt self-check: RECEIPT_OK_PASSED
+runner exit 0, last line BURES2a_S1_CHECK_PASSED
+compare with the first machine's receipt, both orders: RECEIPT_OK_PASSED
+receipt RECEIPT_BURES2a_S1_norec_coq8.20.1.zip sha256 6d578f9b53db2f04d2b41a1e7c636d97ea8187f16065c13ba0c1fcf53538de0c
+STEP 3 OK: both runner replays passed; each receipt is new, matches its recorded sha256 and compares with the first machine's receipt in both orders
+--- full build: coq_v110/run_v110.sh from the private copy (its own work folder is made under /workspace/scratch/fa69a9fd258c/tmpcoq/tmp/check_v110_20261224T152817Z_svI7Cc)
+fingerprints ok: 180 files
+exact inventory OK: 180 files plus SHA256SUMS.txt
+COQDEP_STATEMENT_FILES_STRICT_OK (23 files)
+ok FULL_CHAIN_CAPSTONE
+ok MATRIX_CHAIN_CAPSTONE
+COQCHK_ALL_109_EXIT_ZERO
+V110_CANDIDATE_CHAIN_PASSED (pins=127, coqdep=23, builds=178, print_gates=11, type_gates=15, axiom_gates=26, coqchk_norec=109)
+STEP 4 OK: 178 files compiled; 109 re-checked with coqchk -norec, including all 12 new files
+STEP 5 OK: both receipts rechecked
+evidence: /workspace/scratch/fa69a9fd258c/tmpcoq/tmp/check_v110_20261224T152817Z_svI7Cc/out
+receipt sha256: 138babcdfe0b00e5af6093a9465e5945f04cfcd9aa840948f0b7da23653861b2  RECEIPT_X2T_S1_norec_coq8.20.1.zip
+receipt sha256: 6d578f9b53db2f04d2b41a1e7c636d97ea8187f16065c13ba0c1fcf53538de0c  RECEIPT_BURES2a_S1_norec_coq8.20.1.zip
+V110_CHECK_PASSED

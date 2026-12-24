@@ -1,0 +1,2 @@
+1764 listed files present with matching SHA-256, no other files, the eleven fingerprint lists read in full and equal to the pinned r3c lists, no links
+INVENTORY_STRICT_OK

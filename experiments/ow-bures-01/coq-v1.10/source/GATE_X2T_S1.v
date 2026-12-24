@@ -1,0 +1,3 @@
+Require X2T_TARGET X2T_S1_CAPSTONE.
+Check (X2T_S1_CAPSTONE.X2T_all : X2T_TARGET.X2T_statement).
+Print Assumptions X2T_S1_CAPSTONE.X2T_all.

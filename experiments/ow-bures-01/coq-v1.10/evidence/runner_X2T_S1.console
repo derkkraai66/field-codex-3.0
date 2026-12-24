@@ -1,0 +1,47 @@
+NTCR shared runner 1.4, mode norec, rung X2T S1
+rung file sha256 47c960550097063006db2fe0b16e49b05f0c3a658df8a7982c6eb5e36a408f7b (as expected)
+published source (copied, not changed): <home>/v19_base/Dimension_Threshold_Proof_v1.9/coq_v19 (168 listed files, all fingerprints OK)
+work folder: <home>/X2T_S1_ntcr14_check_20261224T152818Z_u7rxab93/work
+coq_version: coqc reports 'The Coq Proof Assistant, version 8.20.1'; required 8.20.1 (literal comparison), approved ['8.18.0', '8.20.1']; probe exit 0, stderr 0 bytes
+coqchk_version: coqchk reports 'The Coq Proof Checker, version 8.20.1'; probe exit 0, stderr 0 bytes
+fingerprint GATE_X2T_S1.v: sha256 501a408a3f2affa8
+fingerprint X2T_PRINT.v: sha256 1b72d66f8efdfc9a
+fingerprint X2T_S1_CAPSTONE.v: sha256 298762e1d7679e69
+fingerprint X2T_S1_STEP_GLUE.v: sha256 01fd6a2ed252543d
+fingerprint X2T_S1_STEP_SIGN.v: sha256 ac2934ae8629e646
+fingerprint X2T_TARGET.v: sha256 138e376b8dc6761b
+statement scan X2T_PRINT.v: clean
+statement scan X2T_TARGET.v: clean
+proof scan GATE_X2T_S1.v: clean
+proof scan X2T_S1_CAPSTONE.v: clean
+proof scan X2T_S1_STEP_GLUE.v: clean
+proof scan X2T_S1_STEP_SIGN.v: clean
+gate file: exactly Require, Check and Print Assumptions
+imports X2T_PRINT: exit 0, direct imports ['X2T_TARGET'] (allowed ['X2T_TARGET'])
+imports X2T_TARGET: exit 0, direct imports ['F8_TARGET', 'R2B_TARGET', 'R2C_TARGET', 'R2J_TARGET', 'R2T2_TARGET', 'SPEC_TARGET', 'T2a_TARGET', 'T2fE_TARGET'] (allowed ['F8_TARGET', 'R2B_TARGET', 'R2C_TARGET', 'R2J_TARGET', 'R2T2_TARGET', 'SPEC_TARGET', 'T2a_TARGET', 'T2fE_TARGET'])
+coqdep closure: coqdep exit 0, empty stderr and one rule each for all 78 closure files, no cycle; direct dependency map sha256 8a4c4f0cffe0d5a9 (pinned)
+closure size: 78 files (pinned 78)
+compile: compiled 78 of 78 files
+compile stderr GATE_X2T_S1: no warnings
+compile stderr X2T_PRINT: no warnings
+compile stderr X2T_S1_CAPSTONE: no warnings
+compile stderr X2T_S1_STEP_GLUE: no warnings
+compile stderr X2T_S1_STEP_SIGN: no warnings
+compile stderr X2T_TARGET: no warnings
+coqchk -norec GATE_X2T_S1: exit 0
+coqchk -norec X2T_PRINT: exit 0
+coqchk -norec X2T_S1_CAPSTONE: exit 0
+coqchk -norec X2T_S1_STEP_GLUE: exit 0
+coqchk -norec X2T_S1_STEP_SIGN: exit 0
+coqchk -norec X2T_TARGET: exit 0
+kernel context: 194 axioms in the loaded libraries (list sha256 2609295cb944cf1e, pinned for Coq 8.20.1), none in a local file; type-in-type, unsafe fixpoints, assumed positivity: none
+print stdout: sha256 61490aa527af1310b7618f5d6a02c48d066e9b531e6dc08afdd943fefbe6e821 (pinned 61490aa527af1310)
+gate grammar: 55 assumption names
+raw gate pin: raw stdout sha256 c75b9bf01550b7c49a10987f82401a5997716d71fd4ae0a7388fccd84a2d6884 (pinned for Coq 8.20.1)
+assumptions in standard list: all 55 in the standard list with their standard types, each matching exactly one name in the pinned kernel list (names e29aa6b397ce76ec, types 307fbcd2591183e2)
+assumption set: 55 names, sha256 e29aa6b397ce76ec96fea0639295dee6de3252569cc6e0ae180dd66e5776252a (standard set)
+verdict: PASSED (38 gates, 0 failed)
+receipt: <home>/X2T_S1_ntcr14_check_20261224T152818Z_u7rxab93/RECEIPT_X2T_S1_norec_coq8.20.1.zip
+receipt sha256: 138babcdfe0b00e5af6093a9465e5945f04cfcd9aa840948f0b7da23653861b2
+receipt self-check: RECEIPT_OK_PASSED
+X2T_S1_CHECK_PASSED

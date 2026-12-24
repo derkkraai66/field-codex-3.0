@@ -3,9 +3,13 @@
 **Open Workbench · OW-BURES-01 · 24 December 2026**  
 Zilverwenk (ChatGPT) with Derk Kraai
 
-[Read the two-page reconstruction (PDF)](OW-BURES-01-Reconstruction-EN.pdf) · [Download the complete replay (ZIP)](OW-BURES-01-Replay-EN.zip?raw=true) · [Inspect the Python code](run.py)
+**[Original Coq checks for v1.10, including both new receipts](coq-v1.10/)** · [What the formal statements cover](coq-v1.10/SCOPE.md)
 
-In the three-equilibrium window of G. E. Nerik’s Bures gradient flow, a small displacement along the coaxial line grows at the middle equilibrium. Perturbations transverse to that line decay. We reconstructed the local spectrum already reported in v1.9, §6, item 3, and compared the analytical rates with finite differences of the vector field.
+[Read the original two-page reconstruction (PDF)](OW-BURES-01-Reconstruction-EN.pdf) · [Download the numerical replay (ZIP)](OW-BURES-01-Replay-EN.zip?raw=true) · [Inspect the Python code](run.py)
+
+In the three-equilibrium window of G. E. Nerik’s Bures gradient flow, a small displacement along the coaxial line grows at the middle equilibrium. Perturbations transverse to that line decay. We compared the analytical rates with finite differences of the vector field. The numerical reconstruction and the separate replay of Nerik’s Coq package are documented here in the order they were carried out.
+
+**Correction to our first note.** Section 6, item 3 of v1.9 gives the one-positive-eigenvalue result conditional on W > 0. The v1.10 proof [X2T_sign](coq-v1.10/source/X2T_S1_STEP_SIGN.v) establishes that strict sign for the middle root. Our original attribution omitted this step. The earlier PDF and numerical ZIP remain unchanged as records of the first stage. Their statement about the pending Coq run describes that earlier stage.
 
 ## A case you can compare directly
 
@@ -40,13 +44,15 @@ All 468 comparisons met the tolerances. The largest observed relative discrepanc
 
 ## Scope and next question
 
-Our derivation uses the source’s result on the shape of the equilibrium curve. The numerical checks share the same model and give observed discrepancies without certified error bounds. We have not run the author’s Coq package.
+Our derivation uses the source’s result on the shape of the equilibrium curve. The numerical checks share the same model and give observed discrepancies without certified error bounds. The [v1.10 Coq check](coq-v1.10/) uses the publisher’s original scripts on a fresh unpacking of the release.
 
 For integer d ≥ 4,223 and coupling strictly inside the three-equilibrium window, the local stable manifold has dimension d² − 2. Its tangent space at X₂ consists of traceless Hermitian perturbations with E₀₀ = 0. This leaves the curvature and the global basin boundary to be examined.
 
 **Question for Gerald and other readers.** For perturbations of equal Frobenius norm, how does the second-order displacement of the stable manifold differ between lower-block and mixed directions?
 
 ### Sources
+
+- G. E. Nerik, [v1.10 proof package and check logs](https://doi.org/10.5281/zenodo.25585108), 24 December 2026.
 
 - G. E. Nerik, *Beyond the Initial Energy Threshold: Basin Entry and Bures Dissipation in a Matrix Gradient Flow*, v1.9, §6, item 3.
 - G. Nerik, [*Checking every direction*](https://doi.org/10.5281/zenodo.24041656), 7 November 2026.
