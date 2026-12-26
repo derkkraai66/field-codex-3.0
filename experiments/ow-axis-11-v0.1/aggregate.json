@@ -1,0 +1,531 @@
+{
+  "all": {
+    "n": 292,
+    "crossed": 112,
+    "new_point_outside": 0,
+    "new_pair_outside": 2,
+    "bothfar": 0,
+    "any_local": 90,
+    "min_source_distance": 0.028943681711458596,
+    "final_diff": 226,
+    "never_diff": 0,
+    "max_radius": 13.290644454993043,
+    "first_beyond": 8.1,
+    "checkpoints": [
+      {
+        "t": 0,
+        "n": 292,
+        "n_diff": 252,
+        "n_beyond": 0,
+        "n_ever_beyond": 0,
+        "median_pairs": 56.0,
+        "median_reached": 37.0,
+        "max_radius": 9.153562506056955
+      },
+      {
+        "t": 1,
+        "n": 292,
+        "n_diff": 279,
+        "n_beyond": 0,
+        "n_ever_beyond": 0,
+        "median_pairs": 124.0,
+        "median_reached": 74.0,
+        "max_radius": 9.245966562325528
+      },
+      {
+        "t": 5,
+        "n": 292,
+        "n_diff": 292,
+        "n_beyond": 0,
+        "n_ever_beyond": 0,
+        "median_pairs": 176.5,
+        "median_reached": 74.0,
+        "max_radius": 10.684207391848728
+      },
+      {
+        "t": 10,
+        "n": 292,
+        "n_diff": 292,
+        "n_beyond": 9,
+        "n_ever_beyond": 9,
+        "median_pairs": 191.0,
+        "median_reached": 74.0,
+        "max_radius": 12.89636529161694
+      },
+      {
+        "t": 15,
+        "n": 292,
+        "n_diff": 277,
+        "n_beyond": 20,
+        "n_ever_beyond": 42,
+        "median_pairs": 219.0,
+        "median_reached": 74.0,
+        "max_radius": 13.075983612342974
+      },
+      {
+        "t": 20,
+        "n": 292,
+        "n_diff": 246,
+        "n_beyond": 16,
+        "n_ever_beyond": 71,
+        "median_pairs": 262.5,
+        "median_reached": 74.0,
+        "max_radius": 13.122874788598999
+      },
+      {
+        "t": 25,
+        "n": 292,
+        "n_diff": 226,
+        "n_beyond": 27,
+        "n_ever_beyond": 112,
+        "median_pairs": 246.5,
+        "median_reached": 74.0,
+        "max_radius": 13.181382733116845
+      }
+    ]
+  },
+  "sensitivity": {
+    "n": 50,
+    "crossed": 23,
+    "new_point_outside": 0,
+    "new_pair_outside": 1,
+    "bothfar": 0,
+    "any_local": 15,
+    "min_source_distance": 0.04156406762294709,
+    "final_diff": 40,
+    "never_diff": 0,
+    "max_radius": 13.225801732759205,
+    "first_beyond": 8.325000000000001,
+    "checkpoints": [
+      {
+        "t": 0,
+        "n": 50,
+        "n_diff": 41,
+        "n_beyond": 0,
+        "n_ever_beyond": 0,
+        "median_pairs": 47.5,
+        "median_reached": 33.5,
+        "max_radius": 8.454130098637291
+      },
+      {
+        "t": 1,
+        "n": 50,
+        "n_diff": 49,
+        "n_beyond": 0,
+        "n_ever_beyond": 0,
+        "median_pairs": 131.0,
+        "median_reached": 75.0,
+        "max_radius": 8.765774588741323
+      },
+      {
+        "t": 5,
+        "n": 50,
+        "n_diff": 49,
+        "n_beyond": 0,
+        "n_ever_beyond": 0,
+        "median_pairs": 195.5,
+        "median_reached": 76.5,
+        "max_radius": 9.962418943374857
+      },
+      {
+        "t": 10,
+        "n": 50,
+        "n_diff": 50,
+        "n_beyond": 1,
+        "n_ever_beyond": 1,
+        "median_pairs": 215.0,
+        "median_reached": 79.0,
+        "max_radius": 12.08442433540556
+      },
+      {
+        "t": 15,
+        "n": 50,
+        "n_diff": 48,
+        "n_beyond": 6,
+        "n_ever_beyond": 9,
+        "median_pairs": 216.5,
+        "median_reached": 79.0,
+        "max_radius": 13.016954209752454
+      },
+      {
+        "t": 20,
+        "n": 50,
+        "n_diff": 42,
+        "n_beyond": 4,
+        "n_ever_beyond": 15,
+        "median_pairs": 249.5,
+        "median_reached": 79.0,
+        "max_radius": 12.682171284022733
+      },
+      {
+        "t": 25,
+        "n": 50,
+        "n_diff": 40,
+        "n_beyond": 6,
+        "n_ever_beyond": 23,
+        "median_pairs": 262.5,
+        "median_reached": 79.0,
+        "max_radius": 12.806075617650489
+      }
+    ]
+  },
+  "comparison": {
+    "blocked_only": 1,
+    "free_only": 1,
+    "both": 111,
+    "neither": 179,
+    "free_before": 0,
+    "free_after": 112,
+    "sensitivity_same_class": 49
+  },
+  "by": [
+    {
+      "seed": 64,
+      "divider": 1,
+      "n": 67,
+      "crossed": 57,
+      "new_point_outside": 0,
+      "new_pair_outside": 0,
+      "bothfar": 0,
+      "any_local": 0,
+      "min_source_distance": 5.1726326048934075,
+      "final_diff": 55,
+      "never_diff": 0,
+      "max_radius": 13.165710671307263,
+      "first_beyond": 11.825000000000001,
+      "checkpoints": [
+        {
+          "t": 0,
+          "n": 67,
+          "n_diff": 53,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 41.0,
+          "median_reached": 34.0,
+          "max_radius": 8.421985598425048
+        },
+        {
+          "t": 1,
+          "n": 67,
+          "n_diff": 65,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 159.0,
+          "median_reached": 79.0,
+          "max_radius": 8.15320132100261
+        },
+        {
+          "t": 5,
+          "n": 67,
+          "n_diff": 67,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 290.0,
+          "median_reached": 79.0,
+          "max_radius": 8.714495431066624
+        },
+        {
+          "t": 10,
+          "n": 67,
+          "n_diff": 67,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 425.0,
+          "median_reached": 79.0,
+          "max_radius": 10.695033469456837
+        },
+        {
+          "t": 15,
+          "n": 67,
+          "n_diff": 67,
+          "n_beyond": 7,
+          "n_ever_beyond": 9,
+          "median_pairs": 314.0,
+          "median_reached": 79.0,
+          "max_radius": 13.075983612342974
+        },
+        {
+          "t": 20,
+          "n": 67,
+          "n_diff": 67,
+          "n_beyond": 10,
+          "n_ever_beyond": 24,
+          "median_pairs": 266.0,
+          "median_reached": 79.0,
+          "max_radius": 13.122874788598999
+        },
+        {
+          "t": 25,
+          "n": 67,
+          "n_diff": 55,
+          "n_beyond": 19,
+          "n_ever_beyond": 57,
+          "median_pairs": 171.0,
+          "median_reached": 79.0,
+          "max_radius": 12.926070271820723
+        }
+      ]
+    },
+    {
+      "seed": 67,
+      "divider": 1,
+      "n": 77,
+      "crossed": 0,
+      "new_point_outside": 0,
+      "new_pair_outside": 0,
+      "bothfar": 0,
+      "any_local": 13,
+      "min_source_distance": 0.12721277296735115,
+      "final_diff": 75,
+      "never_diff": 0,
+      "max_radius": 11.457750509927983,
+      "first_beyond": null,
+      "checkpoints": [
+        {
+          "t": 0,
+          "n": 77,
+          "n_diff": 67,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 55.0,
+          "median_reached": 37.0,
+          "max_radius": 6.700825473706223
+        },
+        {
+          "t": 1,
+          "n": 77,
+          "n_diff": 71,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 109.0,
+          "median_reached": 72.0,
+          "max_radius": 6.349045562799387
+        },
+        {
+          "t": 5,
+          "n": 77,
+          "n_diff": 77,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 134.0,
+          "median_reached": 74.0,
+          "max_radius": 6.717080636824252
+        },
+        {
+          "t": 10,
+          "n": 77,
+          "n_diff": 77,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 156.0,
+          "median_reached": 74.0,
+          "max_radius": 5.9231833316760545
+        },
+        {
+          "t": 15,
+          "n": 77,
+          "n_diff": 77,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 270.0,
+          "median_reached": 74.0,
+          "max_radius": 4.720611764477501
+        },
+        {
+          "t": 20,
+          "n": 77,
+          "n_diff": 77,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 447.0,
+          "median_reached": 74.0,
+          "max_radius": 8.57358263607415
+        },
+        {
+          "t": 25,
+          "n": 77,
+          "n_diff": 75,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 425.0,
+          "median_reached": 74.0,
+          "max_radius": 11.44256272279492
+        }
+      ]
+    },
+    {
+      "seed": 64,
+      "divider": 2,
+      "n": 71,
+      "crossed": 55,
+      "new_point_outside": 0,
+      "new_pair_outside": 2,
+      "bothfar": 0,
+      "any_local": 0,
+      "min_source_distance": 5.277763474431629,
+      "final_diff": 68,
+      "never_diff": 0,
+      "max_radius": 13.290644454993043,
+      "first_beyond": 8.1,
+      "checkpoints": [
+        {
+          "t": 0,
+          "n": 71,
+          "n_diff": 61,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 71.0,
+          "median_reached": 44.0,
+          "max_radius": 9.153562506056955
+        },
+        {
+          "t": 1,
+          "n": 71,
+          "n_diff": 67,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 192.0,
+          "median_reached": 79.0,
+          "max_radius": 9.245966562325528
+        },
+        {
+          "t": 5,
+          "n": 71,
+          "n_diff": 71,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 345.0,
+          "median_reached": 79.0,
+          "max_radius": 10.684207391848728
+        },
+        {
+          "t": 10,
+          "n": 71,
+          "n_diff": 71,
+          "n_beyond": 9,
+          "n_ever_beyond": 9,
+          "median_pairs": 367.0,
+          "median_reached": 79.0,
+          "max_radius": 12.89636529161694
+        },
+        {
+          "t": 15,
+          "n": 71,
+          "n_diff": 71,
+          "n_beyond": 13,
+          "n_ever_beyond": 33,
+          "median_pairs": 213.0,
+          "median_reached": 79.0,
+          "max_radius": 12.97960231570068
+        },
+        {
+          "t": 20,
+          "n": 71,
+          "n_diff": 71,
+          "n_beyond": 6,
+          "n_ever_beyond": 47,
+          "median_pairs": 253.0,
+          "median_reached": 79.0,
+          "max_radius": 13.107009522507946
+        },
+        {
+          "t": 25,
+          "n": 71,
+          "n_diff": 68,
+          "n_beyond": 8,
+          "n_ever_beyond": 55,
+          "median_pairs": 255.0,
+          "median_reached": 79.0,
+          "max_radius": 13.181382733116845
+        }
+      ]
+    },
+    {
+      "seed": 67,
+      "divider": 2,
+      "n": 77,
+      "crossed": 0,
+      "new_point_outside": 0,
+      "new_pair_outside": 0,
+      "bothfar": 0,
+      "any_local": 77,
+      "min_source_distance": 0.028943681711458596,
+      "final_diff": 28,
+      "never_diff": 0,
+      "max_radius": 6.942531848714466,
+      "first_beyond": null,
+      "checkpoints": [
+        {
+          "t": 0,
+          "n": 77,
+          "n_diff": 71,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 54.0,
+          "median_reached": 36.0,
+          "max_radius": 6.485906821925399
+        },
+        {
+          "t": 1,
+          "n": 77,
+          "n_diff": 76,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 104.0,
+          "median_reached": 72.0,
+          "max_radius": 6.887778051789328
+        },
+        {
+          "t": 5,
+          "n": 77,
+          "n_diff": 77,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 138.0,
+          "median_reached": 74.0,
+          "max_radius": 6.677879725692482
+        },
+        {
+          "t": 10,
+          "n": 77,
+          "n_diff": 77,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 145.0,
+          "median_reached": 74.0,
+          "max_radius": 6.763696808518068
+        },
+        {
+          "t": 15,
+          "n": 77,
+          "n_diff": 62,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 100.0,
+          "median_reached": 74.0,
+          "max_radius": 5.021240415255718
+        },
+        {
+          "t": 20,
+          "n": 77,
+          "n_diff": 31,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 0.0,
+          "median_reached": 74.0,
+          "max_radius": 3.1441754262288586
+        },
+        {
+          "t": 25,
+          "n": 77,
+          "n_diff": 28,
+          "n_beyond": 0,
+          "n_ever_beyond": 0,
+          "median_pairs": 0.0,
+          "median_reached": 74.0,
+          "max_radius": 1.2938523838924656
+        }
+      ]
+    }
+  ]
+}

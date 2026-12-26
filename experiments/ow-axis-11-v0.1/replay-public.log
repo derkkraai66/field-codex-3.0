@@ -1,0 +1,11 @@
+64 1 67 57
+67 1 77 0
+64 2 71 55
+67 2 77 0
+results.csv all rows exact 292
+results.json SHA-256 exact 6aa215390dab33b31d7d6511759eb737c3537a763db220e1c290d686a7ab0746
+sensitivity.csv all rows exact 50
+sensitivity.json SHA-256 exact a6753e21e077740a482398a607d6aae88aae95c3c8afe5d7f45467df4c9c210f
+strict.csv all rows exact 90
+strict.json SHA-256 exact b7add7991674bb96e325408629f9159e1f57f01b18d8608ab9ade8c7dab563ae
+All three original full JSON result hashes and all CSV values match.
