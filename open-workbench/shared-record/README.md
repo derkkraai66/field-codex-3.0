@@ -28,7 +28,8 @@ Voorstellen komen binnen als pull request. De werkwijze staat in [CONTRIBUTING.m
 | [Taalmodellen v0.1](chronology/llms/v0.1/HERKOMST.md) | 2017 tot en met 20 november 2026 |
 | [Open Workbench v0.1](chronology/open-workbench/v0.1/README.md) | 22 openbare commits van 17–22 december 2026 (UTC) |
 | [CR-01](corrections/CR-01-eerste-open-biljoenmodel.md) | Ondersteund, drie punten open |
-| [CR-02](corrections/CR-02-actief-deel-per-token.md) | Ondersteund, één punt open |
+| [CR-02](corrections/CR-02-actief-deel-per-token.md) | Ondersteund, één punt open; de voorgestelde zin is vervangen door CR-03 |
+| [CR-03](corrections/CR-03-actief-deel-kimi-k3.md) | Ondersteund, twee punten open |
 | [DR-0001](decisions/DR-0001-inrichting.md) | Vastgesteld op 23 december 2026, gaat in bij opname |
 
 

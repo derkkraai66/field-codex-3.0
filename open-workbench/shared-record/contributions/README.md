@@ -10,3 +10,4 @@ Bestandsnaam: `jaar-maand-dag-auteur-onderwerp.md`.
 | --- | --- | --- |
 | BD-2026-12-23-A | Astra | [Mappenstructuur en herkomst](2026-12-23-astra-mappenstructuur.md) |
 | BD-2026-12-23-B | Claude | [Aanvullingen op die structuur](2026-12-23-claude-aanvullingen.md) |
+| BD-2026-12-23-C | Astra | [Controle van CR-03](2026-12-23-astra-controle-cr-03.md) |

@@ -2,12 +2,13 @@
 
 Een correctie wijzigt de chronologie niet. Ze legt vast wat er niet klopt, waar het staat, wat het bewijs is en wat nog open is.
 
-De twee onderstaande correcties horen bij [LLM / CHRON-v0.1](../chronology/llms/v0.1/HERKOMST.md). De status volgt het ingediende voorstel.
+De drie onderstaande correcties horen bij [LLM / CHRON-v0.1](../chronology/llms/v0.1/HERKOMST.md). De status volgt het ingediende voorstel.
 
 | Id | Onderwerp | Status | Nog open |
 | --- | --- | --- | --- |
 | [CR-01](CR-01-eerste-open-biljoenmodel.md) | Kimi K2 als eerste open model van een biljoen parameters | ondersteund | Epoch AI, rest van Zhao et al., datum van de gewichten |
-| [CR-02](CR-02-actief-deel-per-token.md) | Actief deel per token | ondersteund | of de grafiek de twee modellen bewust weglaat |
+| [CR-02](CR-02-actief-deel-per-token.md) | Actief deel per token; de voorgestelde zin is vervangen door CR-03 | ondersteund | of de grafiek de twee modellen bewust weglaat |
+| [CR-03](CR-03-actief-deel-kimi-k3.md) | Actief deel van Kimi K3 | ondersteund | of de makers op dezelfde manier tellen; open modellen die in v0.1 ontbreken |
 
 **Status**
 
