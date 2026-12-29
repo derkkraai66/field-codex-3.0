@@ -1,0 +1,3 @@
+#!/bin/bash
+d="$ALTROCQ/usr/lib/x86_64-linux-gnu"
+exec "$d/ld-linux-x86-64.so.2" --library-path "$d" "$ROCQRUNTIMELIB/rocqworker.debian" "$@"

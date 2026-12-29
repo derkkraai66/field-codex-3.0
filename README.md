@@ -55,6 +55,7 @@ and inspectable evidence.
 
 | Publication | Research focus | Version | Date |
 | --- | --- | --- | --- |
+| [OW-BURES-01 — One unstable direction at the middle equilibrium](experiments/ow-bures-01/) | Local stability in a Bures gradient flow, with a derivation and numerical replay | English edition | 24 December 2026 |
 | [The Unopened Envelope](papers/the-unopened-envelope/) | Decision feasibility, disclosure timing and hidden loss of alternatives | 1.1 | 17 December 2026 |
 | [Mission 022 — Did the intervention work?](experiments/mission-022/) | Runtime intervention, authorization and delivery effectiveness | 1.0 | 17 December 2026 |
 

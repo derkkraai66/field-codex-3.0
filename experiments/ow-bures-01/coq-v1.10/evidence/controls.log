@@ -1,0 +1,13 @@
+Dimension_Threshold_Proof_v1.10_CANDIDATE_r3c.zip SHA-256 OK
+Dimension_Threshold_Proof_v1.10_CHECK_LOGS.zip SHA-256 OK
+Check-log manifest OK
+1764 listed files present with matching SHA-256, no other files, the eleven fingerprint lists read in full and equal to the pinned r3c lists, no links
+INVENTORY_STRICT_OK
+ALL_16_RECEIPT_CHECKS_PASSED_AND_2_MISMATCHES_REFUSED
+Positive control using the original machine2 log
+TRANSCRIPT_OK (178 source modules, 109 non-recursive rechecks, all 12 new modules)
+REFUSED as expected: reused run identifier
+REFUSED as expected: SHA-256 mismatch
+REFUSED as expected: kernel recheck coverage
+REFUSED as expected: build transcript differs
+OW_CONTROLS_PASSED

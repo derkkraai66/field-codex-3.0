@@ -1,0 +1,351 @@
+fingerprints ok: 180 files
+The Coq Proof Assistant, version 8.20.1
+exact inventory OK: 180 files plus SHA256SUMS.txt
+source (read-only): /workspace/scratch/fa69a9fd258c/tmpcoq/tmp/check_v110_20261224T152817Z_svI7Cc/private/coq_v110
+work folder: /workspace/scratch/fa69a9fd258c/tmpcoq/tmp/check_v110_20261224T152817Z_svI7Cc/coq_v110_run_20261224T154517Z_iK9d5f/work
+new statement and proof files carry no forbidden words in their code
+COQDEP_STATEMENT_FILES_STRICT_OK (23 files)
+ok F3_C3_FULL
+ok F3L_REPAIRED
+ok F4_C2_C4_CANDIDATE
+ok F5_C1_REPAIRED
+ok F6_C5_REPAIRED
+ok F7_TAYLOR_ABSTRACT
+ok F7_TAYLOR_CANDIDATE
+ok F8_TARGET
+ok F9_TARGET
+ok F8_ASSEMBLY
+ok F8_GLUE_CANDIDATE
+ok F8_G11_CONSTRUCTION
+ok F9_COROLLARIES
+ok DIMENSION_THRESHOLD_CAPSTONE
+ok COR_TARGET
+ok COR_PROOF
+ok COR_CAPSTONE
+ok LEM2_TARGET
+ok LEM2_PROOF
+ok LEM2_CAPSTONE
+ok LEM1_TARGET
+ok L1_SUB_CONCAVE
+ok L1_SUB_HK
+ok L1_SUB_SUMS
+ok LEM1_STMT_CHECK
+ok LEM1_PIECES
+ok LEM1_ASSEMBLY
+ok LEM1_CAPSTONE
+ok JOIN_TARGET
+ok JOIN_PROOF
+ok FULL_CHAIN_CAPSTONE
+ok SPEC_TARGET
+ok S_ALG
+ok S_SECULAR
+ok S_SPECTRAL
+ok S_FUNCALC
+ok SPEC_S1_CAPSTONE
+ok S_BRIDGE
+ok MATRIX_CHAIN_CAPSTONE
+ok MCOUNT_TARGET
+ok MCOUNT_PROOF
+ok MCOUNT_CAPSTONE
+ok R2_TARGET
+ok R2_PROOF
+ok R2_CAPSTONE
+ok R2C_TARGET
+ok R2C_PROOF
+ok R2C_CAPSTONE
+ok R2B_TARGET
+ok R2B_PROOF
+ok R2B_CAPSTONE
+ok R2J_TARGET
+ok R2J_PROOF
+ok R2J_CAPSTONE
+ok R2G_TARGET
+ok R2G_PROOF
+ok R2G_CAPSTONE
+ok R2T2_TARGET
+ok R2T2_PROOF
+ok R2T2_CAPSTONE
+ok T1A_TARGET
+ok T1A_PROOF
+ok T1B_TARGET
+ok T1B_PROOF
+ok T1C_TARGET
+ok T1C_PROOF
+ok T1A_CAPSTONE
+ok T1B_CAPSTONE
+ok T1C_CAPSTONE
+ok T2a_TARGET
+ok T2a_PROOF
+ok T2a_CAPSTONE
+ok T2a2_TARGET
+ok T2a2_PROOF
+ok T2a2_CAPSTONE
+ok T2b_TARGET
+ok T2b_PROOF
+ok T2b_CAPSTONE
+ok TC1_TARGET
+ok TC1_PROOF
+ok TC1_CAPSTONE
+ok T2a3_TARGET
+ok T2a3_PROOF
+ok T2a3_CAPSTONE
+ok T2a3_SANITY
+ok T2c_TARGET
+ok T2c_PROOF
+ok T2c_CAPSTONE
+ok T2d_TARGET
+ok T2d_S1_STEP_INHERIT
+ok T2d_S1_STEP_O2
+ok T2d_S1_STEP_O5O8
+ok T2d_S1_STEP_PHI
+ok T2d_S1_STEP_VARCONT
+ok T2d_S1_CAPSTONE
+ok GATE_T2d_S1
+ok T2e_TARGET
+ok T2e_S1_INTERFACES
+ok T2e_S1_STEP_CONT
+ok T2e_S1_STEP_CONVERGE
+ok T2e_S1_STEP_E4E5
+ok T2e_S1_STEP_EXTRACT
+ok T2e_S1_STEP_FINITE
+ok T2e_S1_CAPSTONE
+ok GATE_T2e_S1
+ok TC2_TARGET
+ok TC2_PRINT
+ok TC2_S1_STEP_BRIDGE
+ok TC2_S1_STEP_GENERAL
+ok TC2_S1_STEP_SMALL_D
+ok TC2_S1_CAPSTONE
+ok GATE_TC2_S1
+ok GATE_TC2_S1_GENERAL
+ok T2fE_TARGET
+ok T2fE_PRINT
+ok T2fE_S1_STEP_SCALAR
+ok T2fE_S1_STEP_BARRIER
+ok T2fE_S1_STEP_ANALYSIS
+ok T2fE_S1_STEP_WELLS
+ok T2fE_S1_STEP_GLUE
+ok T2fE_S1_CAPSTONE
+ok GATE_T2fE_S1
+ok GATE_T2fE_S1_BARRIER
+ok T2fB_TARGET
+ok T2fB_PRINT
+ok T2fB_S1_STEP_STABLE
+ok T2fB_S1_STEP_GLUE
+ok T2fB_S1_CAPSTONE
+ok GATE_T2fB_S1
+ok T2fC_TARGET
+ok T2fC_PRINT
+ok T2fC_S1_STEP_GLUE
+ok T2fC_S1_CAPSTONE
+ok GATE_T2fC_S1
+ok BURES1a_TARGET
+ok BURES1a_PRINT
+ok BURES1a_S1_STEP_SLD
+ok BURES1a_S1_STEP_LENGTH
+ok BURES1a_S1_CAPSTONE
+ok GATE_BURES1a_S1
+ok T2fCW_TARGET
+ok T2fCW_PRINT
+ok T2fCW_S1_STEP_WITNESS
+ok T2fCW_S1_CAPSTONE
+ok GATE_T2fCW_S1
+ok T2fD_TARGET
+ok T2fD_PRINT
+ok T2fD_S1_STEP_GLUE
+ok T2fD_S1_CAPSTONE
+ok GATE_T2fD_S1
+ok T2fM_TARGET
+ok T2fM_PRINT
+ok T2fM_S1_STEP_PATH
+ok T2fM_S1_STEP_OPEN
+ok T2fM_S1_STEP_SUP
+ok T2fM_S1_CAPSTONE
+ok GATE_T2fM_S1
+ok BURES1b_TARGET
+ok BURES1b_CROSS_TARGET
+ok BURES1b_PRINT
+ok BURES1b_S1_STEP_CS
+ok BURES1b_S1_STEP_INT
+ok BURES1b_S1_CAPSTONE
+ok BURES1b_CROSS_S1_CAPSTONE
+ok GATE_BURES1b_S1
+ok GATE_BURES1b_CROSS_S1
+ok X2T_TARGET
+ok X2T_PRINT
+ok X2T_S1_STEP_SIGN
+ok X2T_S1_STEP_GLUE
+ok X2T_S1_CAPSTONE
+ok GATE_X2T_S1
+ok BURES2a_TARGET
+ok BURES2a_PRINT
+ok BURES2a_S1_STEP_FAMILY
+ok BURES2a_S1_STEP_LIMIT
+ok BURES2a_S1_CAPSTONE
+ok GATE_BURES2a_S1
+gate: T2d_all : T2d_TARGET.T2d_statement
+gate: T2e_all : T2e_TARGET.T2e_statement
+TC2_PRINT: printed statements match the pinned ones (sha256 e474fb95e869fb2a...)
+T2fE_PRINT: printed statements match the pinned ones (sha256 ba1d30578aa7a1da...)
+T2fB_PRINT: printed statements match the pinned ones (sha256 08f261853acf30b0...)
+T2fC_PRINT: printed statements match the pinned ones (sha256 6e36e64030443d76...)
+BURES1a_PRINT: printed statements match the pinned ones (sha256 7cf6ab2c224af805...)
+T2fCW_PRINT: printed statements match the pinned ones (sha256 e3946a44337d198a...)
+T2fD_PRINT: printed statements match the pinned ones (sha256 52fb7b86553aa6dd...)
+T2fM_PRINT: printed statements match the pinned ones (sha256 143f9b5bfcbdcfcf...)
+BURES1b_PRINT: printed statements match the pinned ones (sha256 1468ba9035a200e5...)
+X2T_PRINT: printed statements match the pinned ones (sha256 61490aa527af1310...)
+BURES2a_PRINT: printed statements match the pinned ones (sha256 99a148db291144b6...)
+gate: TC2_all : TC2_TARGET.TC2_statement
+gate: TC2_eventual_decay : TC2_TARGET.TC2_eventual_decay_statement
+gate: T2fE_all : T2fE_TARGET.T2fE_statement
+gate: T2fB_all : T2fB_TARGET.T2fB_statement
+gate: T2fC_all : T2fC_TARGET.T2fC_statement
+gate: BURES1a_all : BURES1a_TARGET.BURES1a_statement
+gate: T2fCW_all : T2fCW_TARGET.T2fCW_statement
+gate: T2fD_all : T2fD_TARGET.T2fD_statement
+gate: T2fM_all : T2fM_TARGET.T2fM_statement
+gate: BURES1b_all : BURES1b_TARGET.BURES1b_statement
+gate: BURES1b_cross_all : BURES1b_CROSS_TARGET.BURES1b_cross_statement
+gate: X2T_all : X2T_TARGET.X2T_statement
+gate: BURES2a_all : BURES2a_TARGET.BURES2a_statement
+T1A_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T1B_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T1C_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T2a_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T2a2_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T2b_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+TC1_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T2a3_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T2c_CAPSTONE: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+GATE_T2d_S1: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+T2a3_SANITY: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_T2e_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_TC2_S1_GENERAL: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+GATE_T2fE_S1_BARRIER: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+GATE_TC2_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_T2fE_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_T2fB_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_BURES1a_S1: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+GATE_T2fC_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_T2fCW_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_T2fD_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_T2fM_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_BURES1b_S1: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+GATE_BURES1b_CROSS_S1: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+GATE_X2T_S1: 55 assumption names, 0 outside the 55; list sha256 e29aa6b397ce76ec...
+GATE_BURES2a_S1: 4 assumption names, 0 outside the 55; list sha256 7e68761f8a994132...
+The 4 names: ClassicalDedekindReals.sig_forall_dec ClassicalDedekindReals.sig_not_dec Classical_Prop.classic FunctionalExtensionality.functional_extensionality_dep 
+New in 1.9: T2fD and T2fM use the 55; BURES1b and its companion BURES1b-CROSS use the 4 names.
+New in 1.10: X2T uses the 55; BURES2a uses the 4 names.
+coqchk -norec T2a_TARGET EXIT 0
+coqchk -norec T2a_PROOF EXIT 0
+coqchk -norec T2a_CAPSTONE EXIT 0
+coqchk -norec T2a2_TARGET EXIT 0
+coqchk -norec T2a2_PROOF EXIT 0
+coqchk -norec T2a2_CAPSTONE EXIT 0
+coqchk -norec T2b_TARGET EXIT 0
+coqchk -norec T2b_PROOF EXIT 0
+coqchk -norec T2b_CAPSTONE EXIT 0
+coqchk -norec TC1_TARGET EXIT 0
+coqchk -norec TC1_PROOF EXIT 0
+coqchk -norec TC1_CAPSTONE EXIT 0
+coqchk -norec T2a3_TARGET EXIT 0
+coqchk -norec T2a3_PROOF EXIT 0
+coqchk -norec T2a3_CAPSTONE EXIT 0
+coqchk -norec T2a3_SANITY EXIT 0
+coqchk -norec T2c_TARGET EXIT 0
+coqchk -norec T2c_PROOF EXIT 0
+coqchk -norec T2c_CAPSTONE EXIT 0
+coqchk -norec T2d_TARGET EXIT 0
+coqchk -norec T2d_S1_STEP_INHERIT EXIT 0
+coqchk -norec T2d_S1_STEP_O2 EXIT 0
+coqchk -norec T2d_S1_STEP_O5O8 EXIT 0
+coqchk -norec T2d_S1_STEP_PHI EXIT 0
+coqchk -norec T2d_S1_STEP_VARCONT EXIT 0
+coqchk -norec T2d_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2d_S1 EXIT 0
+coqchk -norec T2e_TARGET EXIT 0
+coqchk -norec T2e_S1_INTERFACES EXIT 0
+coqchk -norec T2e_S1_STEP_CONT EXIT 0
+coqchk -norec T2e_S1_STEP_CONVERGE EXIT 0
+coqchk -norec T2e_S1_STEP_E4E5 EXIT 0
+coqchk -norec T2e_S1_STEP_EXTRACT EXIT 0
+coqchk -norec T2e_S1_STEP_FINITE EXIT 0
+coqchk -norec T2e_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2e_S1 EXIT 0
+coqchk -norec TC2_TARGET EXIT 0
+coqchk -norec TC2_PRINT EXIT 0
+coqchk -norec TC2_S1_STEP_BRIDGE EXIT 0
+coqchk -norec TC2_S1_STEP_GENERAL EXIT 0
+coqchk -norec TC2_S1_STEP_SMALL_D EXIT 0
+coqchk -norec TC2_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_TC2_S1 EXIT 0
+coqchk -norec GATE_TC2_S1_GENERAL EXIT 0
+coqchk -norec T2fE_TARGET EXIT 0
+coqchk -norec T2fE_PRINT EXIT 0
+coqchk -norec T2fE_S1_STEP_SCALAR EXIT 0
+coqchk -norec T2fE_S1_STEP_BARRIER EXIT 0
+coqchk -norec T2fE_S1_STEP_ANALYSIS EXIT 0
+coqchk -norec T2fE_S1_STEP_WELLS EXIT 0
+coqchk -norec T2fE_S1_STEP_GLUE EXIT 0
+coqchk -norec T2fE_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2fE_S1 EXIT 0
+coqchk -norec GATE_T2fE_S1_BARRIER EXIT 0
+coqchk -norec T2fB_TARGET EXIT 0
+coqchk -norec T2fB_PRINT EXIT 0
+coqchk -norec T2fB_S1_STEP_STABLE EXIT 0
+coqchk -norec T2fB_S1_STEP_GLUE EXIT 0
+coqchk -norec T2fB_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2fB_S1 EXIT 0
+coqchk -norec T2fC_TARGET EXIT 0
+coqchk -norec T2fC_PRINT EXIT 0
+coqchk -norec T2fC_S1_STEP_GLUE EXIT 0
+coqchk -norec T2fC_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2fC_S1 EXIT 0
+coqchk -norec BURES1a_TARGET EXIT 0
+coqchk -norec BURES1a_PRINT EXIT 0
+coqchk -norec BURES1a_S1_STEP_SLD EXIT 0
+coqchk -norec BURES1a_S1_STEP_LENGTH EXIT 0
+coqchk -norec BURES1a_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_BURES1a_S1 EXIT 0
+coqchk -norec T2fCW_TARGET EXIT 0
+coqchk -norec T2fCW_PRINT EXIT 0
+coqchk -norec T2fCW_S1_STEP_WITNESS EXIT 0
+coqchk -norec T2fCW_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2fCW_S1 EXIT 0
+coqchk -norec T2fD_TARGET EXIT 0
+coqchk -norec T2fD_PRINT EXIT 0
+coqchk -norec T2fD_S1_STEP_GLUE EXIT 0
+coqchk -norec T2fD_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2fD_S1 EXIT 0
+coqchk -norec T2fM_TARGET EXIT 0
+coqchk -norec T2fM_PRINT EXIT 0
+coqchk -norec T2fM_S1_STEP_PATH EXIT 0
+coqchk -norec T2fM_S1_STEP_OPEN EXIT 0
+coqchk -norec T2fM_S1_STEP_SUP EXIT 0
+coqchk -norec T2fM_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_T2fM_S1 EXIT 0
+coqchk -norec BURES1b_TARGET EXIT 0
+coqchk -norec BURES1b_CROSS_TARGET EXIT 0
+coqchk -norec BURES1b_PRINT EXIT 0
+coqchk -norec BURES1b_S1_STEP_CS EXIT 0
+coqchk -norec BURES1b_S1_STEP_INT EXIT 0
+coqchk -norec BURES1b_S1_CAPSTONE EXIT 0
+coqchk -norec BURES1b_CROSS_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_BURES1b_S1 EXIT 0
+coqchk -norec GATE_BURES1b_CROSS_S1 EXIT 0
+coqchk -norec X2T_TARGET EXIT 0
+coqchk -norec X2T_PRINT EXIT 0
+coqchk -norec X2T_S1_STEP_SIGN EXIT 0
+coqchk -norec X2T_S1_STEP_GLUE EXIT 0
+coqchk -norec X2T_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_X2T_S1 EXIT 0
+coqchk -norec BURES2a_TARGET EXIT 0
+coqchk -norec BURES2a_PRINT EXIT 0
+coqchk -norec BURES2a_S1_STEP_FAMILY EXIT 0
+coqchk -norec BURES2a_S1_STEP_LIMIT EXIT 0
+coqchk -norec BURES2a_S1_CAPSTONE EXIT 0
+coqchk -norec GATE_BURES2a_S1 EXIT 0
+COQCHK_ALL_109_EXIT_ZERO
+V110_CANDIDATE_CHAIN_PASSED (pins=127, coqdep=23, builds=178, print_gates=11, type_gates=15, axiom_gates=26, coqchk_norec=109)

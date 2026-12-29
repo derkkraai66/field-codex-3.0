@@ -1,0 +1,11 @@
+Unmodified evidence passed.
+Rejected missing PRINT target (object count)
+Rejected missing external library (object count)
+Rejected equal-size library substitution (loaded and checked differ ['WrongTarget', 'X2T_TARGET'])
+Rejected duplicate library (checked duplicates)
+Rejected missing sign proof trace (missing constant X2T_S1_STEP_SIGN.X2T_sign)
+Rejected missing success marker (success marker)
+Rejected changed context flag (context Inductives whose positivity is assumed: <none>)
+Rejected extra X2T assumption (assumption names X2T)
+Rejected extra BURES2a assumption (assumption names BURES2a)
+ALL_9_NEGATIVE_CONTROLS_PASSED

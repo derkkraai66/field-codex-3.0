@@ -1,0 +1,8 @@
+All 84 source hashes match the v1.10 release.
+external names | v1.9 full 489 | v1.10 twelve roots 489
+Added []
+Absent []
+context names | v1.9 full 127 | v1.10 twelve roots 127
+Added []
+Absent []
+The comparison covers names only. Package versions and the selected project roots differ.

@@ -1,0 +1,21 @@
+Dimension_Threshold_Proof_v1.10_CANDIDATE_r3c.zip SHA-256 OK
+Dimension_Threshold_Proof_v1.10_CHECK_LOGS.zip SHA-256 OK
+Check-log manifest OK
+1764 listed files present with matching SHA-256, no other files, the eleven fingerprint lists read in full and equal to the pinned r3c lists, no links
+INVENTORY_STRICT_OK
+ALL_16_RECEIPT_CHECKS_PASSED_AND_2_MISMATCHES_REFUSED
+SOURCE_COPIES_OK (12 files)
+TRANSCRIPT_OK (178 source modules, 109 non-recursive rechecks, all 12 new modules)
+SUPPLEMENT_OK (69 distinct additional modules and 26 assumption list hashes)
+X2T self-check passed 138babcdfe0b00e5af6093a9465e5945f04cfcd9aa840948f0b7da23653861b2
+X2T vs machine1 (Coq 8.18.0), local first: RECEIPT_OK_PASSED
+X2T vs machine1 (Coq 8.18.0), reference first: RECEIPT_OK_PASSED
+X2T vs machine2 (Coq 8.20.1), local first: RECEIPT_OK_PASSED
+X2T vs machine2 (Coq 8.20.1), reference first: RECEIPT_OK_PASSED
+BURES2a self-check passed 6d578f9b53db2f04d2b41a1e7c636d97ea8187f16065c13ba0c1fcf53538de0c
+BURES2a vs machine1 (Coq 8.18.0), local first: RECEIPT_OK_PASSED
+BURES2a vs machine1 (Coq 8.18.0), reference first: RECEIPT_OK_PASSED
+BURES2a vs machine2 (Coq 8.20.1), local first: RECEIPT_OK_PASSED
+BURES2a vs machine2 (Coq 8.20.1), reference first: RECEIPT_OK_PASSED
+LOCAL_RECEIPTS_OK (2 standalone checks, 8 ordered comparisons)
+ARCHIVED_EVIDENCE_PASSED (no compilation in this mode)

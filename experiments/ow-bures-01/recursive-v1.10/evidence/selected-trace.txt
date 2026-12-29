@@ -1,0 +1,24 @@
+Lines from the uncompressed recursive.log, numbered from 1
+  89486  Checking library: Interval.Tactic
+  99671    checking cst:Interval.Tactic.IntervalTactic.Private.PT2.get_threshold
+ 112707  Checking library: X2T_TARGET
+ 113090  Checking library: X2T_S1_STEP_SIGN
+ 113092    checking cst:X2T_S1_STEP_SIGN.X2T_sign
+ 113916  Checking library: X2T_S1_STEP_GLUE
+ 113918    checking cst:X2T_S1_STEP_GLUE.X2T_linear
+ 113919    checking cst:X2T_S1_STEP_GLUE.X2T_unstable
+ 113920  Checking library: X2T_S1_CAPSTONE
+ 113922    checking cst:X2T_S1_CAPSTONE.X2T_all
+ 113923  Checking library: X2T_PRINT
+ 113925  Checking library: GATE_X2T_S1
+ 113927  Checking library: BURES2a_TARGET
+ 113935  Checking library: BURES2a_S1_STEP_LIMIT
+ 113949    checking cst:BURES2a_S1_STEP_LIMIT.BURES2a_limit
+ 113950  Checking library: BURES2a_S1_STEP_FAMILY
+ 113953    checking cst:BURES2a_S1_STEP_FAMILY.BURES2a_family
+ 113954  Checking library: BURES2a_S1_CAPSTONE
+ 113956    checking cst:BURES2a_S1_CAPSTONE.BURES2a_all
+ 113957  Checking library: GATE_BURES2a_S1
+ 113959  Checking library: BURES2a_PRINT
+ 113961  Modules were successfully checked
+ 113963  CONTEXT SUMMARY
