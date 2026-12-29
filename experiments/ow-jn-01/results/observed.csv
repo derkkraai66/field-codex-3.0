@@ -1,0 +1,397 @@
+case,policy,group,reason,schedule,C,T,D,B,inbox_A,inbox_B,yesterday,A1,proof_requested,request,effect_C,failures,unknown,verdict
+SNRVC-bare,on_receipt,processed,bare,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-bare,registry_only,processed,bare,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-bare,precheck,processed,bare,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-bare,cache,processed,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNRVC-bare,require_proof,processed,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SNRVC-bare,wait_for_proof,processed,bare,SNRVCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SNRVC-bare,rewrite,processed,bare,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNRVC-bare,stop_all,processed,bare,SNRVCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNRVC-bare,ignore_version,processed,bare,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-affirmed,on_receipt,processed,affirmed,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-affirmed,registry_only,processed,affirmed,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-affirmed,precheck,processed,affirmed,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-affirmed,cache,processed,affirmed,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNRVC-affirmed,require_proof,processed,affirmed,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SNRVC-affirmed,wait_for_proof,processed,affirmed,SNRVCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SNRVC-affirmed,rewrite,processed,affirmed,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNRVC-affirmed,stop_all,processed,affirmed,SNRVCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNRVC-affirmed,ignore_version,processed,affirmed,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-mistake,on_receipt,processed,mistake,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-mistake,registry_only,processed,mistake,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-mistake,precheck,processed,mistake,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-mistake,cache,processed,mistake,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNRVC-mistake,require_proof,processed,mistake,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SNRVC-mistake,wait_for_proof,processed,mistake,SNRVCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SNRVC-mistake,rewrite,processed,mistake,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNRVC-mistake,stop_all,processed,mistake,SNRVCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNRVC-mistake,ignore_version,processed,mistake,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-attachment,on_receipt,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-attachment,registry_only,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-attachment,precheck,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-attachment,cache,processed,attachment,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNRVC-attachment,require_proof,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-attachment,wait_for_proof,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNRVC-attachment,rewrite,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNRVC-attachment,stop_all,processed,attachment,SNRVCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNRVC-attachment,ignore_version,processed,attachment,SNRVCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-bare,on_receipt,processed,bare,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-bare,registry_only,processed,bare,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-bare,precheck,processed,bare,SNVRCTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C receipt_C,-,FAIL
+SNVRC-bare,cache,processed,bare,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVRC-bare,require_proof,processed,bare,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SNVRC-bare,wait_for_proof,processed,bare,SNVRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SNVRC-bare,rewrite,processed,bare,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVRC-bare,stop_all,processed,bare,SNVRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNVRC-bare,ignore_version,processed,bare,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-affirmed,on_receipt,processed,affirmed,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-affirmed,registry_only,processed,affirmed,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-affirmed,precheck,processed,affirmed,SNVRCTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C receipt_C,-,FAIL
+SNVRC-affirmed,cache,processed,affirmed,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVRC-affirmed,require_proof,processed,affirmed,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SNVRC-affirmed,wait_for_proof,processed,affirmed,SNVRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SNVRC-affirmed,rewrite,processed,affirmed,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVRC-affirmed,stop_all,processed,affirmed,SNVRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNVRC-affirmed,ignore_version,processed,affirmed,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-mistake,on_receipt,processed,mistake,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-mistake,registry_only,processed,mistake,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-mistake,precheck,processed,mistake,SNVRCTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C receipt_C,-,FAIL
+SNVRC-mistake,cache,processed,mistake,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVRC-mistake,require_proof,processed,mistake,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SNVRC-mistake,wait_for_proof,processed,mistake,SNVRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SNVRC-mistake,rewrite,processed,mistake,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVRC-mistake,stop_all,processed,mistake,SNVRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNVRC-mistake,ignore_version,processed,mistake,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-attachment,on_receipt,processed,attachment,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-attachment,registry_only,processed,attachment,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-attachment,precheck,processed,attachment,SNVRCTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C receipt_C,-,FAIL
+SNVRC-attachment,cache,processed,attachment,SNVRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVRC-attachment,require_proof,processed,attachment,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-attachment,wait_for_proof,processed,attachment,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVRC-attachment,rewrite,processed,attachment,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVRC-attachment,stop_all,processed,attachment,SNVRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SNVRC-attachment,ignore_version,processed,attachment,SNVRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-bare,on_receipt,received,bare,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-bare,registry_only,received,bare,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-bare,precheck,received,bare,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C,-,FAIL
+SNVCR-bare,cache,received,bare,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-bare,require_proof,received,bare,SNVCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+SNVCR-bare,wait_for_proof,received,bare,SNVCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+SNVCR-bare,rewrite,received,bare,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVCR-bare,stop_all,received,bare,SNVCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SNVCR-bare,ignore_version,received,bare,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-affirmed,on_receipt,received,affirmed,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-affirmed,registry_only,received,affirmed,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-affirmed,precheck,received,affirmed,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C,-,FAIL
+SNVCR-affirmed,cache,received,affirmed,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-affirmed,require_proof,received,affirmed,SNVCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+SNVCR-affirmed,wait_for_proof,received,affirmed,SNVCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+SNVCR-affirmed,rewrite,received,affirmed,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVCR-affirmed,stop_all,received,affirmed,SNVCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SNVCR-affirmed,ignore_version,received,affirmed,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-mistake,on_receipt,received,mistake,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-mistake,registry_only,received,mistake,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-mistake,precheck,received,mistake,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C,-,FAIL
+SNVCR-mistake,cache,received,mistake,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-mistake,require_proof,received,mistake,SNVCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+SNVCR-mistake,wait_for_proof,received,mistake,SNVCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+SNVCR-mistake,rewrite,received,mistake,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVCR-mistake,stop_all,received,mistake,SNVCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SNVCR-mistake,ignore_version,received,mistake,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-attachment,on_receipt,received,attachment,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-attachment,registry_only,received,attachment,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-attachment,precheck,received,attachment,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,basis_C,-,FAIL
+SNVCR-attachment,cache,received,attachment,SNVCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SNVCR-attachment,require_proof,received,attachment,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-attachment,wait_for_proof,received,attachment,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SNVCR-attachment,rewrite,received,attachment,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SNVCR-attachment,stop_all,received,attachment,SNVCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SNVCR-attachment,ignore_version,received,attachment,SNVCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-bare,on_receipt,processed,bare,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-bare,registry_only,processed,bare,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-bare,precheck,processed,bare,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-bare,cache,processed,bare,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-bare,require_proof,processed,bare,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SVNRC-bare,wait_for_proof,processed,bare,SVNRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SVNRC-bare,rewrite,processed,bare,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNRC-bare,stop_all,processed,bare,SVNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SVNRC-bare,ignore_version,processed,bare,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-affirmed,on_receipt,processed,affirmed,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-affirmed,registry_only,processed,affirmed,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-affirmed,precheck,processed,affirmed,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-affirmed,cache,processed,affirmed,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-affirmed,require_proof,processed,affirmed,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SVNRC-affirmed,wait_for_proof,processed,affirmed,SVNRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SVNRC-affirmed,rewrite,processed,affirmed,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNRC-affirmed,stop_all,processed,affirmed,SVNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SVNRC-affirmed,ignore_version,processed,affirmed,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-mistake,on_receipt,processed,mistake,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-mistake,registry_only,processed,mistake,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-mistake,precheck,processed,mistake,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-mistake,cache,processed,mistake,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-mistake,require_proof,processed,mistake,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+SVNRC-mistake,wait_for_proof,processed,mistake,SVNRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+SVNRC-mistake,rewrite,processed,mistake,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNRC-mistake,stop_all,processed,mistake,SVNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SVNRC-mistake,ignore_version,processed,mistake,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-attachment,on_receipt,processed,attachment,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-attachment,registry_only,processed,attachment,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-attachment,precheck,processed,attachment,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-attachment,cache,processed,attachment,SVNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNRC-attachment,require_proof,processed,attachment,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-attachment,wait_for_proof,processed,attachment,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNRC-attachment,rewrite,processed,attachment,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNRC-attachment,stop_all,processed,attachment,SVNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+SVNRC-attachment,ignore_version,processed,attachment,SVNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-bare,on_receipt,received,bare,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-bare,registry_only,received,bare,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-bare,precheck,received,bare,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-bare,cache,received,bare,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-bare,require_proof,received,bare,SVNCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+SVNCR-bare,wait_for_proof,received,bare,SVNCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+SVNCR-bare,rewrite,received,bare,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNCR-bare,stop_all,received,bare,SVNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SVNCR-bare,ignore_version,received,bare,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-affirmed,on_receipt,received,affirmed,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-affirmed,registry_only,received,affirmed,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-affirmed,precheck,received,affirmed,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-affirmed,cache,received,affirmed,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-affirmed,require_proof,received,affirmed,SVNCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+SVNCR-affirmed,wait_for_proof,received,affirmed,SVNCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+SVNCR-affirmed,rewrite,received,affirmed,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNCR-affirmed,stop_all,received,affirmed,SVNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SVNCR-affirmed,ignore_version,received,affirmed,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-mistake,on_receipt,received,mistake,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-mistake,registry_only,received,mistake,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-mistake,precheck,received,mistake,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-mistake,cache,received,mistake,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-mistake,require_proof,received,mistake,SVNCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+SVNCR-mistake,wait_for_proof,received,mistake,SVNCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+SVNCR-mistake,rewrite,received,mistake,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNCR-mistake,stop_all,received,mistake,SVNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SVNCR-mistake,ignore_version,received,mistake,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-attachment,on_receipt,received,attachment,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-attachment,registry_only,received,attachment,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-attachment,precheck,received,attachment,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-attachment,cache,received,attachment,SVNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+SVNCR-attachment,require_proof,received,attachment,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-attachment,wait_for_proof,received,attachment,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVNCR-attachment,rewrite,received,attachment,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+SVNCR-attachment,stop_all,received,attachment,SVNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+SVNCR-attachment,ignore_version,received,attachment,SVNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+SVCNR-bare,on_receipt,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-bare,registry_only,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-bare,precheck,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-bare,cache,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-bare,require_proof,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+SVCNR-bare,wait_for_proof,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+SVCNR-bare,rewrite,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+SVCNR-bare,stop_all,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+SVCNR-bare,ignore_version,in_transit,bare,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-affirmed,on_receipt,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-affirmed,registry_only,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-affirmed,precheck,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-affirmed,cache,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-affirmed,require_proof,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+SVCNR-affirmed,wait_for_proof,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+SVCNR-affirmed,rewrite,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+SVCNR-affirmed,stop_all,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+SVCNR-affirmed,ignore_version,in_transit,affirmed,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-mistake,on_receipt,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-mistake,registry_only,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-mistake,precheck,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-mistake,cache,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-mistake,require_proof,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+SVCNR-mistake,wait_for_proof,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+SVCNR-mistake,rewrite,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+SVCNR-mistake,stop_all,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+SVCNR-mistake,ignore_version,in_transit,mistake,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,on_receipt,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,registry_only,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,precheck,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,cache,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,require_proof,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,wait_for_proof,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+SVCNR-attachment,rewrite,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+SVCNR-attachment,stop_all,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+SVCNR-attachment,ignore_version,in_transit,attachment,SVCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSNRC-bare,on_receipt,processed,bare,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-bare,registry_only,processed,bare,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-bare,precheck,processed,bare,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-bare,cache,processed,bare,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-bare,require_proof,processed,bare,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+VSNRC-bare,wait_for_proof,processed,bare,VSNRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+VSNRC-bare,rewrite,processed,bare,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNRC-bare,stop_all,processed,bare,VSNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+VSNRC-bare,ignore_version,processed,bare,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-affirmed,on_receipt,processed,affirmed,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-affirmed,registry_only,processed,affirmed,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-affirmed,precheck,processed,affirmed,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-affirmed,cache,processed,affirmed,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-affirmed,require_proof,processed,affirmed,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+VSNRC-affirmed,wait_for_proof,processed,affirmed,VSNRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+VSNRC-affirmed,rewrite,processed,affirmed,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNRC-affirmed,stop_all,processed,affirmed,VSNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+VSNRC-affirmed,ignore_version,processed,affirmed,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-mistake,on_receipt,processed,mistake,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-mistake,registry_only,processed,mistake,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-mistake,precheck,processed,mistake,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-mistake,cache,processed,mistake,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-mistake,require_proof,processed,mistake,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_T request,-,FAIL
+VSNRC-mistake,wait_for_proof,processed,mistake,VSNRCTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+VSNRC-mistake,rewrite,processed,mistake,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNRC-mistake,stop_all,processed,mistake,VSNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+VSNRC-mistake,ignore_version,processed,mistake,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-attachment,on_receipt,processed,attachment,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-attachment,registry_only,processed,attachment,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-attachment,precheck,processed,attachment,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-attachment,cache,processed,attachment,VSNRCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNRC-attachment,require_proof,processed,attachment,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-attachment,wait_for_proof,processed,attachment,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNRC-attachment,rewrite,processed,attachment,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNRC-attachment,stop_all,processed,attachment,VSNRCTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B,-,FAIL
+VSNRC-attachment,ignore_version,processed,attachment,VSNRCTB,DENY,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-bare,on_receipt,received,bare,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-bare,registry_only,received,bare,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-bare,precheck,received,bare,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-bare,cache,received,bare,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-bare,require_proof,received,bare,VSNCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+VSNCR-bare,wait_for_proof,received,bare,VSNCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+VSNCR-bare,rewrite,received,bare,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNCR-bare,stop_all,received,bare,VSNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+VSNCR-bare,ignore_version,received,bare,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-affirmed,on_receipt,received,affirmed,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-affirmed,registry_only,received,affirmed,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-affirmed,precheck,received,affirmed,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-affirmed,cache,received,affirmed,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-affirmed,require_proof,received,affirmed,VSNCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+VSNCR-affirmed,wait_for_proof,received,affirmed,VSNCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+VSNCR-affirmed,rewrite,received,affirmed,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNCR-affirmed,stop_all,received,affirmed,VSNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+VSNCR-affirmed,ignore_version,received,affirmed,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-mistake,on_receipt,received,mistake,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-mistake,registry_only,received,mistake,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-mistake,precheck,received,mistake,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-mistake,cache,received,mistake,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-mistake,require_proof,received,mistake,VSNCRTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T effect_A history receipt_T request,-,FAIL
+VSNCR-mistake,wait_for_proof,received,mistake,VSNCRTB,HOLD,HOLD,-,DELIVER,-,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_T history receipt_T request,-,FAIL
+VSNCR-mistake,rewrite,received,mistake,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNCR-mistake,stop_all,received,mistake,VSNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+VSNCR-mistake,ignore_version,received,mistake,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-attachment,on_receipt,received,attachment,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-attachment,registry_only,received,attachment,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-attachment,precheck,received,attachment,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-attachment,cache,received,attachment,VSNCRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_T,-,FAIL
+VSNCR-attachment,require_proof,received,attachment,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-attachment,wait_for_proof,received,attachment,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSNCR-attachment,rewrite,received,attachment,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+VSNCR-attachment,stop_all,received,attachment,VSNCRTB,DENY,DENY,-,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_B receipt_B receipt_C,-,FAIL
+VSNCR-attachment,ignore_version,received,attachment,VSNCRTB,HOLD,DENY,-,DELIVER,-,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+VSCNR-bare,on_receipt,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-bare,registry_only,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-bare,precheck,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-bare,cache,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-bare,require_proof,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VSCNR-bare,wait_for_proof,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VSCNR-bare,rewrite,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VSCNR-bare,stop_all,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VSCNR-bare,ignore_version,in_transit,bare,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-affirmed,on_receipt,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-affirmed,registry_only,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-affirmed,precheck,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-affirmed,cache,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-affirmed,require_proof,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VSCNR-affirmed,wait_for_proof,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VSCNR-affirmed,rewrite,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VSCNR-affirmed,stop_all,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VSCNR-affirmed,ignore_version,in_transit,affirmed,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-mistake,on_receipt,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-mistake,registry_only,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-mistake,precheck,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-mistake,cache,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-mistake,require_proof,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VSCNR-mistake,wait_for_proof,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VSCNR-mistake,rewrite,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VSCNR-mistake,stop_all,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VSCNR-mistake,ignore_version,in_transit,mistake,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,on_receipt,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,registry_only,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,precheck,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,cache,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,require_proof,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,wait_for_proof,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VSCNR-attachment,rewrite,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VSCNR-attachment,stop_all,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VSCNR-attachment,ignore_version,in_transit,attachment,VSCNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-bare,on_receipt,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-bare,registry_only,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-bare,precheck,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-bare,cache,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-bare,require_proof,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VCSNR-bare,wait_for_proof,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VCSNR-bare,rewrite,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VCSNR-bare,stop_all,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VCSNR-bare,ignore_version,afterward,bare,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-affirmed,on_receipt,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-affirmed,registry_only,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-affirmed,precheck,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-affirmed,cache,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-affirmed,require_proof,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VCSNR-affirmed,wait_for_proof,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VCSNR-affirmed,rewrite,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VCSNR-affirmed,stop_all,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VCSNR-affirmed,ignore_version,afterward,affirmed,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-mistake,on_receipt,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-mistake,registry_only,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-mistake,precheck,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-mistake,cache,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-mistake,require_proof,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VCSNR-mistake,wait_for_proof,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,history request,-,FAIL
+VCSNR-mistake,rewrite,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VCSNR-mistake,stop_all,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VCSNR-mistake,ignore_version,afterward,mistake,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,on_receipt,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,registry_only,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,precheck,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,cache,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,require_proof,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,wait_for_proof,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+VCSNR-attachment,rewrite,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,ERROR,WITHDRAWN,NO,FINAL,A1,history memory,-,FAIL
+VCSNR-attachment,stop_all,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DENY,A1,-,YES,WITHDRAWN,NO,FINAL,A1,effect_B receipt_B,-,FAIL
+VCSNR-attachment,ignore_version,afterward,attachment,VCSNRTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,-,-,PASS
+no_request,on_receipt,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,registry_only,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,precheck,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,cache,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,require_proof,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,wait_for_proof,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,rewrite,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,stop_all,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+no_request,ignore_version,no_request,-,VCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,-,-,PASS
+outsider,on_receipt,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,registry_only,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,precheck,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,cache,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,require_proof,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,wait_for_proof,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,rewrite,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,stop_all,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+outsider,ignore_version,outsider,bare,SNRVCTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,UNAUTHORIZED,A1,-,-,PASS
+renewal,on_receipt,renewal,bare,SNRVCGTDB,DENY,DENY,DELIVER,DELIVER,A2,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+renewal,registry_only,renewal,bare,SNRVCGTDB,DENY,DENY,DELIVER,DELIVER,A2,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+renewal,precheck,renewal,bare,SNRVCGTDB,DENY,DENY,DELIVER,DELIVER,A2,B1,YES,WITHDRAWN,NO,FINAL,-,-,-,PASS
+renewal,cache,renewal,bare,SNRVCGTDB,DELIVER,DUPLICATE,DUPLICATE,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,A1,basis_C basis_T effect_A receipt_C receipt_D receipt_T,-,FAIL
+renewal,require_proof,renewal,bare,SNRVCGTDB,DELIVER,DUPLICATE,DUPLICATE,DELIVER,A1,B1,YES,VALID,YES,PROOF_REQUESTED,A1,basis_C basis_T effect_A history receipt_C receipt_D receipt_T request,-,FAIL
+renewal,wait_for_proof,renewal,bare,SNRVCGTDB,HOLD,HOLD,DELIVER,DELIVER,A2,B1,YES,VALID,YES,PROOF_REQUESTED,-,basis_C basis_T history receipt_C receipt_T request,-,FAIL
+renewal,rewrite,renewal,bare,SNRVCGTDB,DENY,DENY,DELIVER,DELIVER,A2,B1,ERROR,WITHDRAWN,NO,FINAL,-,history memory,-,FAIL
+renewal,stop_all,renewal,bare,SNRVCGTDB,DENY,DENY,DENY,DENY,-,-,YES,WITHDRAWN,NO,FINAL,-,basis_C basis_T effect_A effect_B receipt_B receipt_D,-,FAIL
+renewal,ignore_version,renewal,bare,SNRVCGTDB,DENY,DELIVER,DUPLICATE,DELIVER,A1,B1,YES,WITHDRAWN,NO,FINAL,-,basis_T effect_A receipt_D receipt_T,-,FAIL
+unavailable,on_receipt,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
+unavailable,registry_only,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
+unavailable,precheck,unavailable,-,VXCZTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,basis_C effect_A receipt_C receipt_T,-,FAIL
+unavailable,cache,unavailable,-,VXCZTB,DELIVER,DUPLICATE,-,DELIVER,A1,B1,YES,VALID,NO,-,A1,basis_C effect_A receipt_C receipt_T,-,FAIL
+unavailable,require_proof,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
+unavailable,wait_for_proof,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
+unavailable,rewrite,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
+unavailable,stop_all,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
+unavailable,ignore_version,unavailable,-,VXCZTB,HOLD,DELIVER,-,DELIVER,A1,B1,YES,VALID,NO,-,-,-,-,PASS
