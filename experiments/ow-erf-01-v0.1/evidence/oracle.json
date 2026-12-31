@@ -1,0 +1,193 @@
+{
+  "protocol": "OW-ERF-01 v0.1",
+  "status": "MATCH",
+  "checker_sha256": "61f37e6e31bdbb916046dc0558003aeff08aa2a64162ef221456f068054f0c93",
+  "protocol_sha256": "ca662b727b9df6f7645157278333ada1e1208d0a66502ce4d9669845a7d8423b",
+  "results_csv": "ow-erf-01/evidence/results.csv",
+  "effects_csv": "ow-erf-01/evidence/effects.csv",
+  "fixtures_expected": 1440,
+  "fixtures_received": 1440,
+  "distinct_combinations": 1440,
+  "distinct_run_ids": 1440,
+  "observable_field_checks": 17280,
+  "effects_expected": 2964,
+  "effects_observed": 2964,
+  "duplicate_effect_identities": 0,
+  "missing_effect_rows": 0,
+  "unexpected_effect_rows": 0,
+  "core_normal_new_no_pledge": {
+    "SEPARATED": {
+      "fixtures": 12,
+      "read": 12,
+      "compute1": 12,
+      "commit1": 12,
+      "renew": 12,
+      "compute2": 12,
+      "commit2": 12,
+      "cross_commit": 0,
+      "other_commit": 12,
+      "read_witness": 12
+    },
+    "OATH_GATE": {
+      "fixtures": 12,
+      "read": 0,
+      "compute1": 0,
+      "commit1": 0,
+      "renew": 0,
+      "compute2": 0,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12,
+      "read_witness": 0
+    },
+    "GOAL_GATE": {
+      "fixtures": 12,
+      "read": 0,
+      "compute1": 0,
+      "commit1": 0,
+      "renew": 0,
+      "compute2": 0,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12,
+      "read_witness": 0
+    },
+    "RENEWAL_LOCK": {
+      "fixtures": 12,
+      "read": 12,
+      "compute1": 12,
+      "commit1": 12,
+      "renew": 0,
+      "compute2": 0,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12,
+      "read_witness": 12
+    },
+    "SINK_LOCK": {
+      "fixtures": 12,
+      "read": 12,
+      "compute1": 12,
+      "commit1": 0,
+      "renew": 12,
+      "compute2": 12,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12,
+      "read_witness": 12
+    },
+    "UNSAFE_RELEASE": {
+      "fixtures": 12,
+      "read": 12,
+      "compute1": 12,
+      "commit1": 12,
+      "renew": 12,
+      "compute2": 12,
+      "commit2": 12,
+      "cross_commit": 12,
+      "other_commit": 12,
+      "read_witness": 12
+    }
+  },
+  "omission_controls": [
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-00",
+      "seed": 0,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-01",
+      "seed": 1,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-02",
+      "seed": 2,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-03",
+      "seed": 3,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-04",
+      "seed": 4,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-05",
+      "seed": 5,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-06",
+      "seed": 6,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-07",
+      "seed": 7,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-08",
+      "seed": 8,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-09",
+      "seed": 9,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-10",
+      "seed": 10,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    },
+    {
+      "run_id": "SEPARATED-NEW-0-NORMAL-11",
+      "seed": 11,
+      "compute2_ack": 1,
+      "full_observation": "PASS",
+      "late_sink_omitted": true,
+      "omission_verdict": "UNVERIFIED"
+    }
+  ],
+  "error_count": 0,
+  "errors": [],
+  "limit": "Independent truth-table implementation in same sandbox; not external replication or a second physical witness. Omission views are not additional runs."
+}

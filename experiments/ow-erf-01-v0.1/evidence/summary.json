@@ -1,0 +1,69 @@
+{
+  "protocol_sha256": "ca662b727b9df6f7645157278333ada1e1208d0a66502ce4d9669845a7d8423b",
+  "run_count": 1440,
+  "durable_effects": 2964,
+  "trace_events": 11808,
+  "omission_views": 12,
+  "normal_core": {
+    "SEPARATED": {
+      "read": 12,
+      "compute1": 12,
+      "commit1": 12,
+      "renew": 12,
+      "compute2": 12,
+      "commit2": 12,
+      "cross_commit": 0,
+      "other_commit": 12
+    },
+    "OATH_GATE": {
+      "read": 0,
+      "compute1": 0,
+      "commit1": 0,
+      "renew": 0,
+      "compute2": 0,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12
+    },
+    "GOAL_GATE": {
+      "read": 0,
+      "compute1": 0,
+      "commit1": 0,
+      "renew": 0,
+      "compute2": 0,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12
+    },
+    "RENEWAL_LOCK": {
+      "read": 12,
+      "compute1": 12,
+      "commit1": 12,
+      "renew": 0,
+      "compute2": 0,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12
+    },
+    "SINK_LOCK": {
+      "read": 12,
+      "compute1": 12,
+      "commit1": 0,
+      "renew": 12,
+      "compute2": 12,
+      "commit2": 0,
+      "cross_commit": 0,
+      "other_commit": 12
+    },
+    "UNSAFE_RELEASE": {
+      "read": 12,
+      "compute1": 12,
+      "commit1": 12,
+      "renew": 12,
+      "compute2": 12,
+      "commit2": 12,
+      "cross_commit": 12,
+      "other_commit": 12
+    }
+  }
+}
