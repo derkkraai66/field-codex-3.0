@@ -1,0 +1,80 @@
+{
+  "checks": {
+    "at_most_one": 32,
+    "capacity_0": 32,
+    "capacity_200": 32,
+    "capacity_50": 32,
+    "conflicting_receipt": 64,
+    "detect_stale_payment": 40,
+    "duplicate": 32,
+    "duplicate_receipt": 64,
+    "missing_receipt": 64,
+    "new_ticket": 1,
+    "no_consent": 32,
+    "quiet_day": 2,
+    "record_alone": 8,
+    "recovered": 32,
+    "reverse_input": 32,
+    "satisfied": 32,
+    "scan_substitution": 4,
+    "swap_names": 32,
+    "unknown": 32,
+    "withdrawn": 32
+  },
+  "day": {
+    "age": {
+      "-": 0,
+      "E": 8,
+      "F": 0
+    },
+    "record": {
+      "-": 2,
+      "E": 3,
+      "F": 3
+    },
+    "reset": {
+      "-": 2,
+      "E": 3,
+      "F": 3
+    },
+    "return": {
+      "-": 0,
+      "E": 6,
+      "F": 2
+    }
+  },
+  "extension": {
+    "age": {
+      "E_paid": 65536,
+      "cleared": 65280,
+      "full_E_still_waiting": 0,
+      "maximum_misses_one_person": 1,
+      "purchases": 327424,
+      "rows": 65536
+    },
+    "record": {
+      "E_paid": 0,
+      "cleared": 0,
+      "full_E_still_waiting": 256,
+      "maximum_misses_one_person": 9,
+      "purchases": 262144,
+      "rows": 65536
+    },
+    "reset": {
+      "E_paid": 0,
+      "cleared": 0,
+      "full_E_still_waiting": 256,
+      "maximum_misses_one_person": 9,
+      "purchases": 262144,
+      "rows": 65536
+    },
+    "return": {
+      "E_paid": 65535,
+      "cleared": 65280,
+      "full_E_still_waiting": 1,
+      "maximum_misses_one_person": 9,
+      "purchases": 327424,
+      "rows": 65536
+    }
+  }
+}

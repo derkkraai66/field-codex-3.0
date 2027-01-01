@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who is still waiting? · World 901</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#153439;--paper:#fffef9;--line:#c4cfc8;--green:#006756;--light:#daf1e7;--amber:#ffdf91;--sub:#435f61}
+body{margin:0;color:var(--ink);background:#f4f1e8;font:16px/1.53 system-ui,sans-serif}
+main{width:min(94%,900px);margin:auto}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header{margin:0 0 24px;padding:18px 0;border-bottom:1px solid var(--line)}footer{font-size:.84rem;margin:18px 0 28px;color:var(--sub)}
+.tag,.brand{font:700 .77rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.08em}.brand{font-size:.9rem}
+h1,h2{font:normal clamp(2.4rem,6.6vw,4.4rem)/1.04 Georgia,serif;letter-spacing:-.034em;margin:0}h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:4px 0}
+p{margin:10px 0 16px;max-width:760px}.lead{font-size:1.04rem}.sub{color:var(--sub);font-size:.9rem}
+section{margin:18px 0;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(13px,3vw,25px)}
+button{cursor:pointer;font:630 .9rem/1.25 system-ui,sans-serif;padding:9px 10px;min-height:44px;background:white;color:var(--ink);border:1px solid var(--line);border-radius:8px}
+button:hover{border-color:var(--green)}button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+:focus-visible{outline:3px solid #d27d38;outline-offset:3px}
+.check{display:flex;gap:10px;align-items:center;min-height:43px;cursor:pointer;font-weight:580}
+input[type=checkbox]{width:21px;height:21px;margin:0;accent-color:var(--green);flex-shrink:0}
+.dark{color:var(--paper);background:var(--ink);border-radius:13px;padding:16px;margin:14px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center}
+.two>div{padding:4px 7px}.two>div+div{border-left:1px solid #6c8885}
+.two b{display:block;color:var(--amber);font:500 clamp(1.6rem,4.5vw,2.6rem) Georgia,serif}
+.two small{display:block;color:#d9ebe5;line-height:1.4;margin-top:5px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:14px 0}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 5px}th:first-child,td:first-child{text-align:left}
+th{font-size:.83rem;color:var(--sub)}td:nth-child(2){font-weight:690}
+.note{padding:15px 16px;background:#ffefcc;border-radius:10px;margin:14px 0 5px}.grid,.trace{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:8px 0 13px}
+.grid button{padding:7px 1px}.grid small{display:block;font-weight:470;font-size:.78rem}
+.trace span{text-align:center;background:var(--light);color:var(--green);padding:9px 0;border-radius:6px;font:700 1rem ui-monospace,monospace}
+.trace .empty{color:var(--sub);background:#edece8}.trace .old{background:var(--amber);color:#674012}
+.track{border-top:1px solid var(--line);padding:12px 0 0}.track b{font-size:.96rem}
+details{margin-top:12px;border-top:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;font-weight:650}
+@media(max-width:600px){
+ body{font-size:15px}.tag,.brand{font-size:.69rem}header{margin-bottom:18px}.lead{font-size:1rem}
+ td,th{padding:8px 2px;font-size:.79rem}button{font-size:.82rem;padding:8px 7px}
+ .grid,.trace{gap:3px}.dark{padding:12px 6px}.two small{font-size:.79rem}.grid small{font-size:.7rem}.track .sub{font-size:.81rem}
+}
+</style></head>
+<body><main>
+<header><span class="brand">Open Workbench · World 901</span><span class="tag">OW-RESERVE-02 · v0.1</span></header>
+<h1>Who is still waiting?</h1>
+<p class="lead">On Monday, B and E each needed a basket of groceries. The last 100 units paid for B’s basket. E went without. Neither person filed a complaint.</p>
+<section><div class="tag">01 · Tuesday at the checkout</div>
+<h2>The reserve is full again</h2>
+<p>There is enough for one basket. E still qualifies and agrees to use the reserve if asked. A new customer, F, may need it too. Change one condition and watch all four rules face the same choice.</p>
+<label class="check"><input type="checkbox" id="arrival">F arrives with a new claim</label>
+<label class="check"><input type="checkbox" id="scan">A fresh scan independently finds E</label>
+<label class="check"><input type="checkbox" id="newWins" checked>In a tie, the ticket goes to F</label>
+<div aria-live="polite">
+<div class="dark two" id="headlines"></div>
+<table><thead><tr><th>Rule</th><th>Paid for</th><th>Still waiting</th><th>Unused</th></tr></thead><tbody id="dayrows"></tbody></table>
+<div class="note" id="why"></div></div>
+<details><summary>What changes between rules?</summary>
+<p><b>Reset</b> drops the claim from the operational queue. <b>Record</b> keeps a visible entry but never brings it back for action. Either needs a new scan to find E. <b>Return</b> automatically rechecks E alongside any new applicant. Both have the same rank. <b>Oldest first</b> also preserves the original claim date.</p>
+<p>The bank checks current eligibility and permission before buying anything. A previous need is never treated as authority to spend. Paying Tuesday does not undo Monday’s missed purchase.</p></details>
+</section>
+<section>
+<div class="tag">02 · Eight refills after Monday</div><h2>One more person each evening?</h2>
+<p>Here the bank runs no fresh scans. A claim stays open until one basket is paid for. E is already waiting. Each newcomer is identified by the number of the day they arrive. No one needs to appeal.</p>
+<div class="row"><button id="full">Daily arrivals</button><button id="pause">Day 4 is quiet</button><button id="none">No arrivals</button></div>
+<p class="sub">Tap a day to add or remove a newcomer.</p><div id="arrivals" class="grid"></div>
+<p class="sub">If two claims have equal rank, favour the older person (O) or the new person (N). Tap a ticket to change it.</p><div id="tickets" class="grid"></div>
+<p class="sub">Each row shows whose basket was paid for. A dash means unused capacity. The wait counts missed evenings from Monday, including an outstanding claim on the last day.</p>
+<div aria-live="polite" id="tracks"></div><div class="note" id="take"></div>
+<details><summary>Scope and counterexample</summary>
+<p>One new basket becomes available each day. There is at most one new claim per day. With daily arrivals, the bank buys eight baskets under every rule. One person is still waiting on the eighth evening. Oldest first moves that burden from E to the latest arrival.</p>
+<p>Allow two new people on day one and another on day two. The first basket goes to E. Only one of the two first-day arrivals can take the second basket. The other has now missed twice. The short wait in the main example depends on the arrival limit.</p></details>
+</section>
+<footer><span>Derk Kraai &amp; Astra · 1 January 2027</span><span>Synthetic experiment · works offline</span></footer>
+</main>
+<script id="model">
+const rules=['reset','record','return','age'];
+const labels=['Reset','Record only','Return','Oldest first'];
+function pay(rule,old,fresh,scan,ticket){
+ const prior=old&&(scan||rule==='return'||rule==='age')?old:'';
+ if(prior && (!fresh||ticket==='O'||rule==='age'))return prior;
+ return fresh||'-';
+}
+function week(rule,arrivals,tickets){
+ let open='E',who='',max=1,misses=1,streak=1;
+ for(let i=0;i<8;i++){
+  const fresh=arrivals[i]==='1'?String(i+1):'';
+  const paid=pay(rule,open,fresh,false,tickets[i]);
+  who+=paid;
+  const left=paid===open?fresh:open;
+  streak=left?(left===open?streak+1:1):0;
+  if(left)misses++;
+  max=Math.max(max,streak);open=left;
+ }
+ return [who,open||'-',max,misses];
+}
+</script>
+<script>
+const el=id=>document.getElementById(id);
+function day(){
+ const a=el('arrival').checked,s=el('scan').checked,t=el('newWins').checked?'N':'O';
+ const vals=rules.map(r=>pay(r,'E',a?'F':'',s,t));
+ el('dayrows').innerHTML=vals.map((v,i)=>'<tr><td>'+labels[i]+'</td><td>'+(v==='-'?'Nobody':v)+'</td><td>'+(v==='E'?(a?'F':'Nobody'):'E')+'</td><td>'+(v==='-'?'100':'0')+'</td></tr>').join('');
+ el('headlines').innerHTML=[0,3].map(i=>'<div><div class="tag">'+labels[i]+'</div><b>'+(vals[i]==='-'?'Unused':vals[i]+' pays')+'</b><small>'+(vals[i]==='E'?(a?'F waits':'No one waiting'):'E waits again')+'</small></div>').join('');
+ el('why').textContent=!a&&!s?'No newcomer. Without active follow-up all 100 units remain unused while E is still waiting.':!a?'The fresh scan finds E. All four rules buy the same basket.':vals[0]===vals[3]?'The new scan and the ticket already favour E. Keeping the original date changes no purchase here.':vals[2]==='F'?'Bringing E back gives E a chance. Preserving the original date changes the winner. F now waits.':'The same amount is spent under every rule. Following up on E changes whose basket is funded.';
+}
+for(const id of ['arrival','scan','newWins'])el(id).onchange=day;
+let arrivals='11111111',tickets='NNNNNNNN';
+const make=(id)=>Array.from({length:8},(_,i)=>{const b=document.createElement('button');b.onclick=()=>{
+ const flip=s=>s.slice(0,i)+({'0':'1','1':'0',N:'O',O:'N'})[s[i]]+s.slice(i+1);
+ if(id==='arrivals')arrivals=flip(arrivals);else tickets=flip(tickets);draw()
+};el(id).append(b);return b});
+const days=make('arrivals'),lots=make('tickets');
+function draw(){
+ for(let i=0;i<8;i++){
+  let on=arrivals[i]==='1';
+  days[i].setAttribute('aria-pressed',String(on));days[i].innerHTML=(i+1)+'<small>'+(on?'new':'off')+'</small>';
+  days[i].setAttribute('aria-label','New arrival on day '+(i+1));
+  lots[i].textContent=tickets[i];lots[i].setAttribute('aria-label','Day '+(i+1)+' tie ticket '+tickets[i]);
+ }
+ const all=rules.map(r=>week(r,arrivals,tickets));
+ el('tracks').innerHTML=all.map(([v,p,m,total],i)=>'<div class="track"><div class="row"><b>'+labels[i]+'</b><span class="sub">Waiting at end · '+(p==='-'?'nobody':p)+'</span></div><div class="trace">'+[...v].map(x=>'<span class="'+(x==='E'?'old':x==='-'?'empty':'')+'">'+x+'</span>').join('')+'</div><p class="sub">Paid '+v.replaceAll('-','').length+' of 8 · Longest wait '+m+' · Missed person-days '+total+'</p></div>').join('');
+ const gap=arrivals.indexOf('0');el('take').textContent=gap<0?'All four rules buy eight baskets. Reset leaves E waiting on all nine evenings. Oldest first spreads nine missed evenings across nine people.':'Day '+(gap+1)+' gives the bank room to catch up. Both active rules clear the backlog. A passive record leaves E behind.';
+}
+for(const [id,value] of [['full','11111111'],['pause','11101111'],['none','00000000']])el(id).onclick=()=>{arrivals=value;draw()};
+day();draw();
+</script></body></html>

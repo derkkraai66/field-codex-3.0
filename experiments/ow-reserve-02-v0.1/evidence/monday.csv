@@ -1,0 +1,7 @@
+schema,regel,stap,persoon,actie,positief,vrij,vast,betaald
+BEBBEE,vast,1,B,lezen,1,100,0,0
+BEBBEE,vast,2,E,lezen,1,100,0,0
+BEBBEE,vast,3,B,toezeggen,1,0,100,0
+BEBBEE,vast,4,B,afrekenen,1,0,0,100
+BEBBEE,vast,5,E,toezeggen,0,0,0,100
+BEBBEE,vast,6,E,afrekenen,0,0,0,100
