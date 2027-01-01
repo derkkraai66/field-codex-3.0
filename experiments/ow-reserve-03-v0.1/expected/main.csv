@@ -1,0 +1,13 @@
+office,first,colleague,scan,tie,state,extra,routine_return,reviewed,paid,spent,still_open_E
+Routine,1,1,0,-,live,-,1,1,E,100,0
+Routine,1,0,0,-,live,-,1,1,E,100,0
+Routine,0,1,0,-,live,-,1,1,E,100,0
+Routine,0,0,0,-,live,-,1,1,E,100,0
+Solo,1,1,0,-,live,employee,0,1,E,100,0
+Solo,1,0,0,-,live,employee,0,1,E,100,0
+Solo,0,1,0,-,live,-,0,0,-,0,1
+Solo,0,0,0,-,live,-,0,0,-,0,1
+Cover,1,1,0,-,live,employee,0,1,E,100,0
+Cover,1,0,0,-,live,employee,0,1,E,100,0
+Cover,0,1,0,-,live,colleague,0,1,E,100,0
+Cover,0,0,0,-,live,-,0,0,-,0,1
