@@ -1,0 +1,22 @@
+case,probe,plan,free_A,free_B,free,E_served,fits,accept,booked,after
+original,review,MMFF,0,2,2,1,0,0,-,MMFF
+original,pair,MMFF,0,2,2,1,0,0,-,MMFF
+original,either,MMFF,0,2,2,1,1,1,B15 B16,MMJJ
+handover,review,FFMM,2,0,2,1,1,1,A15 A16,JJMM
+handover,pair,FFMM,2,0,2,1,0,0,-,FFMM
+handover,either,FFMM,2,0,2,1,1,1,A15 A16,JJMM
+parallel,review,MFMF,1,1,2,1,0,0,-,MFMF
+parallel,pair,MFMF,1,1,2,1,1,1,A16 B16,MJMJ
+parallel,either,MFMF,1,1,2,1,0,0,-,MFMF
+staggered,review,MFFM,1,1,2,1,0,0,-,MFFM
+staggered,pair,MFFM,1,1,2,1,0,0,-,MFFM
+staggered,either,MFFM,1,1,2,1,0,0,-,MFFM
+repaired,review,FFFF,2,2,4,1,1,1,A15 A16,JJFF
+repaired,pair,FFFF,2,2,4,1,1,1,A15 B15,JFJF
+repaired,either,FFFF,2,2,4,1,1,1,A15 A16,JJFF
+repair_today,review,RRFF,0,2,2,1,0,0,-,RRFF
+repair_today,pair,RRFF,0,2,2,1,0,0,-,RRFF
+repair_today,either,RRFF,0,2,2,1,1,1,B15 B16,RRJJ
+abandoned,review,FFFF,2,2,4,0,1,0,-,FFFF
+abandoned,pair,FFFF,2,2,4,0,1,0,-,FFFF
+abandoned,either,FFFF,2,2,4,0,1,0,-,FFFF

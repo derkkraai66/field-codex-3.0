@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who has two hours? · OW-RESERVE-04</title>
+<style>
+*{box-sizing:border-box}
+:root{font:16px/1.45 system-ui,sans-serif;color:#142e37;background:#edf2f0;--green:#006757;--red:#983822}
+body{margin:0}main{max-width:740px;margin:auto;padding:clamp(12px,3vw,26px)}
+h1{font:normal clamp(31px,6vw,46px)/1.1 Georgia,serif;letter-spacing:-.03em;margin:8px 0}
+p{margin:0}header p,.note{font-size:.92rem;color:#39545b}
+.kicker,footer{font:600 .72rem/1.5 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.07em;color:#40615d}
+h2{font-size:.88rem;margin:14px 0 6px}
+.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+button{appearance:none;cursor:pointer;background:#fff;color:inherit;font:600 .86rem/1.22 system-ui,sans-serif;border:1px solid #aebfba;border-radius:8px;min-height:44px;padding:5px 2px}
+button[aria-pressed=true]{color:white;background:#143f49;border-color:#143f49}
+button:focus-visible{outline:3px solid #ab5905;outline-offset:2px}
+button:hover{box-shadow:0 0 0 1px #143f49}
+section{margin:12px 0;background:#fff;border-radius:14px;padding:14px;box-shadow:0 2px 6px #143f4910}
+table{width:100%;table-layout:fixed;border-spacing:4px;text-align:center;font-size:.86rem}
+th,td{padding:7px 0;border-radius:6px}
+thead th{font-weight:500;font-size:.8rem;color:#496467;padding:0 0 3px}
+th:first-child{text-align:left;width:16%}
+th:nth-child(2){width:27%}
+th small{display:block;color:#546a6e;font-size:.73rem;font-weight:400}
+td{font-weight:600;position:relative}
+.F{background:#d6f1e7;color:#005143}.R{background:#e5e2fb;color:#503582}.M{background:#ffe5bd;color:#773f08}
+.fixed{background:#e9eeee;color:#53656a}
+.fixed span{display:block;position:relative;background:repeating-linear-gradient(90deg,transparent 0 calc(16.6667% - 2px),white calc(16.6667% - 2px) 16.6667%);height:8px;background-color:#93a6a8;margin:2px 3px 4px 5px}
+.used{box-shadow:inset 0 0 0 2px var(--green)}
+.used:before{content:'✓ ';font-weight:bold}
+.summary{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;border-top:1px solid #dfe7e5;padding-top:9px;margin:6px 3px;font-size:.92rem}
+.note{margin:0 3px}
+.probes{grid-template-columns:repeat(3,1fr)}
+.probes button{padding:8px 3px}
+.probes span{font-size:.77rem;display:block;font-weight:400;margin-top:3px}
+output{display:block;margin:10px 0 14px;padding:12px 14px;border-radius:10px;background:#d3ede4;border-left:5px solid var(--green)}
+output b{display:block;color:var(--green);font-size:1.04rem}
+output p{font-size:.92rem;margin-top:2px}
+body[data-accept="0"] output{background:#f9e6db;border-color:var(--red)}
+body[data-accept="0"] output b,body[data-protected="0"] #old{color:var(--red)}
+footer{font-weight:400;letter-spacing:.03em}
+@media(max-width:500px){
+  section{padding:8px;margin:9px 0}
+  button{font-size:.78rem}
+  .summary,.note,header p,output p{font-size:.84rem}
+  table{font-size:.8rem;border-spacing:3px}
+  th small{font-size:.67rem}
+  thead th{font-size:.73rem}
+  .kicker{font-size:.64rem;letter-spacing:.03em}
+  h2{margin-top:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="kicker">Open Workbench · OW-RESERVE-04 · World 901</div>
+<h1>Who has two hours?</h1>
+<p>Only A is licensed to review. If the transfer routine stays broken, an existing customer needs two one-hour manual checks by 17:00. Either worker can perform them.</p>
+</header>
+<h2 id="schedules">1 · Choose a schedule</h2>
+<div class="choices" role="group" aria-labelledby="schedules">
+<button data-case="original">Original</button>
+<button data-case="handover">Handover</button>
+<button data-case="parallel">Parallel</button>
+<button data-case="staggered">Staggered</button>
+<button data-case="repaired">Fixed earlier</button>
+<button data-case="repair_today">Fix today</button>
+<button data-case="abandoned">Skip checks</button>
+</div>
+<section aria-label="Work schedule">
+<table aria-label="Eight work hours per person. The six early hours are already committed.">
+<thead><tr><th>Staff</th><th>09–15</th><th>15–16</th><th>16–17</th></tr></thead>
+<tbody>
+<tr><th scope="row">A<small>Licensed</small></th><td class="fixed"><span></span>6 h busy</td><td></td><td></td></tr>
+<tr><th scope="row">B</th><td class="fixed"><span></span>6 h busy</td><td></td><td></td></tr>
+</tbody>
+</table>
+<div class="summary"><strong id="free"></strong><strong id="old"></strong></div>
+<p class="note" id="detail"></p>
+</section>
+<h2 id="jobs">2 · Can we accept one new job?</h2>
+<div class="choices probes" role="group" aria-labelledby="jobs">
+<button data-probe="review">Review<span>A for 2 h</span></button>
+<button data-probe="pair">Pair work<span>A + B for 1 h</span></button>
+<button data-probe="either">Solo work<span>A or B for 2 h</span></button>
+</div>
+<output aria-live="polite" aria-atomic="true"><b id="decision"></b><p id="reason"></p></output>
+<footer>Synthetic replay · Times are local · Each job is tested separately</footer>
+<noscript>Enable JavaScript to run this offline replay.</noscript>
+</main>
+<script>
+"use strict";
+const plans = {
+  original: ["MMFF","A performs both checks. B has two consecutive hours."],
+  handover: ["FFMM","B performs both checks. A has two consecutive hours."],
+  parallel: ["MFMF","Both checks run at 15:00. Both workers are free at 16:00."],
+  staggered: ["MFFM","Each worker has one free hour at a different time."],
+  repaired: ["FFFF","The routine was fixed before the day began. No checks are due."],
+  repair_today: ["RRFF","A repairs the routine by 17:00. The transfer goes through without manual checks."],
+  abandoned: ["FFFF","The routine is broken. Both checks are missing and the customer is still waiting."]
+};
+const probes = {
+  review: [[[0,1]], "Only A can review. A needs both hours free."],
+  pair: [[[0,2],[1,3]], "Both workers must be free in the same hour."],
+  either: [[[0,1],[2,3]], "One worker must have two consecutive free hours."]
+};
+const labels = {F:"Free",M:"Manual",R:"Repair"};
+const slots = [...document.querySelectorAll("tbody td:not(.fixed)")];
+const get = id => document.getElementById(id);
+let schedule = "original", job = "review";
+function render(){
+  const [code, detail] = plans[schedule];
+  const [options, why] = probes[job];
+  const free = [...code].filter(x=>x==="F").length;
+  const safe = schedule==="repaired" || schedule==="repair_today" || code.split("M").length===3;
+  const fit = safe && options.find(indices => indices.every(i=>code[i]==="F"));
+  Object.assign(document.body.dataset,{free,protected:Number(safe),accept:Number(!!fit)});
+  document.querySelectorAll("button").forEach(button=>{
+    button.setAttribute("aria-pressed", String(button.dataset.case===schedule || button.dataset.probe===job));
+  });
+  slots.forEach((cell,i)=>{
+    cell.className = code[i]+(fit && fit.includes(i) ? " used":"");
+    cell.textContent = labels[code[i]];
+  });
+  get("free").textContent = free+" free staff-hours";
+  get("old").textContent = "Customer protected? "+(safe?"Yes":"No");
+  get("detail").textContent = detail;
+  get("decision").textContent = fit ? "Yes · We can commit" : "No · Hold the new job";
+  get("reason").textContent = !safe ? "Protect the existing customer first. The four empty slots include time still owed." :
+    !fit ? why : "The marked slots would book "+(job==="pair" ?
+       "A and B, "+(fit[0]===0?"15:00–16:00":"16:00–17:00") : (fit[0]===0?"A":"B")+", 15:00–17:00")+".";
+}
+document.querySelectorAll("button").forEach(button=>button.addEventListener("click",()=>{
+  if (button.dataset.case) schedule=button.dataset.case;
+  else job=button.dataset.probe;
+  render();
+}));
+render();
+</script>
+</body>
+</html>
