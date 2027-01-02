@@ -1,0 +1,18 @@
+{
+  "?": {
+    "gelijk": 36,
+    "gemist": 33,
+    "geweigerd_met_saldo": 786,
+    "nee": 0,
+    "onbekend": 393,
+    "verschillend": 1179
+  },
+  "N": {
+    "gelijk": 36,
+    "gemist": 33,
+    "geweigerd_met_saldo": 786,
+    "nee": 393,
+    "onbekend": 0,
+    "verschillend": 1179
+  }
+}

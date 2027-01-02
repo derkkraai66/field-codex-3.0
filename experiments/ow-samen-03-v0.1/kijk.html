@@ -1,0 +1,137 @@
+<!doctype html><html lang="nl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoe oud is mijn ja? · OW-SAMEN-03</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eeeae1;color:#153e3d;font:16px/1.49 system-ui,sans-serif}
+main{width:min(100%,830px);margin:auto;padding:17px 14px 46px}header,section{border-radius:18px;padding:clamp(16px,3vw,26px);background:#fffcf6;margin-bottom:12px}
+header,.dark{background:#123d3b;color:white;position:relative;overflow:hidden}header svg{position:absolute;width:24%;right:3%;top:48%;transform:translateY(-50%)}
+p,h1,h2,h3{margin:0}h1,h2,h3{font:normal 30px/1.1 Georgia,serif;letter-spacing:-.02em}h1{font-size:clamp(34px,6vw,51px);margin:.3em 0}h1 i,.dark b{color:#ffd991}h3{font-size:22px}
+header p{max-width:70%;color:#e1f3eb}.cap{font-size:.76rem;letter-spacing:.11em;text-transform:uppercase;font-weight:720}header .cap{color:#bddfcc}
+button,select{font:inherit;border:1px solid #93a8a2;background:#fffefa;color:inherit;padding:9px;border-radius:10px;cursor:pointer;width:100%;min-height:44px}button{font-size:.91rem;line-height:1.26}button[aria-pressed=true]{color:white;background:#0a6356;border-color:#0a6356}
+:focus-visible{outline:3px solid #da8a2c;outline-offset:3px}
+.presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}
+.note,footer{font-size:.88rem;color:#425d59}.lead{margin-top:9px}.dark .note{color:#c6ddd7}label{display:block;font-size:.92rem;font-weight:620}
+.five{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:5px 0 12px}.day{text-align:center;font-size:.85rem;font-weight:650}
+.v{background:#efebde;border-color:#d6cbb4;font-size:1.1rem;font-variant-numeric:tabular-nums}.v[data-v="3"]{background:#f8dfaa}.v[data-v="2"]{background:#f2e7cb}
+.j{color:#096453;background:#dfefe5}.n{background:#fae3d9;color:#893524}.q{background:#f4f3ec}
+.box{padding:14px;border-radius:12px;margin:12px 0;background:#f3efe3}.box p{font-size:.9rem}.box select{margin-top:5px;font-weight:460}
+.line{border-left:4px solid #137366;margin-top:12px;padding:4px 0 4px 11px}.warn{border-color:#b44b30}.tag{background:#fae3d8;color:#8e3828}.plus{background:#dceee0;color:#145545}.empty{color:#536865}.blocked{background:#f8eabf;color:#704d04}
+summary{font-weight:680;cursor:pointer;padding:12px 0}details{margin-top:11px;border-top:1px solid #d6ddd4}
+table{width:100%;border-collapse:collapse;font-size:.92rem;font-variant-numeric:tabular-nums;margin:12px 0}td,th{padding:9px 5px;text-align:center;border-bottom:1px solid #d6ddd4}td:first-child,th:first-child{text-align:left}th{font-size:.81rem}small{font-size:.81rem}td small{white-space:nowrap;color:#52675f}.box b,.line b{font-weight:710}.dark p{margin:11px 0}.dark td,.dark th{border-color:#4c6a65}
+.track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin:9px 0}.track span{text-align:center;border-radius:7px;background:#f1eee5;padding:7px 0}.track .yes{background:#166a5e;color:white}
+@media(max-width:540px){main{padding:9px 8px 26px}.presets{grid-template-columns:repeat(2,minmax(0,1fr))}header svg{top:40%;width:26%}header p{font-size:.91rem;max-width:100%}button,select{padding:6px}button{font-size:.85rem}.v{font-size:1.06rem}.note,.box p,td{font-size:.83rem}th{font-size:.75rem}.box{padding:10px}h2{font-size:25px}th,td{padding:7px 3px}.five{gap:4px}.day{font-size:.77rem}}
+</style>
+<main>
+<header>
+<div class="cap">Open Workbench · Samen 03</div>
+<h1>Hoe oud is<br><i>mijn ja?</i></h1>
+<p>Vijf rondes. Genoeg voor drie bijdragen. Wat als ik vandaag graag wil blijven, maar deze keer niet wil betalen?</p>
+<svg viewBox="0 0 160 145" aria-hidden="true"><g fill="none" stroke="#90d8bc" stroke-width="2.4"><circle cx="80" cy="72" r="52"/><path d="M80 20v52l31 19" stroke="#ffda94" stroke-width="4" stroke-linecap="round"/></g><g fill="#a5d6c0"><circle cx="80" cy="20" r="7"/><circle cx="129.5" cy="56" r="7"/><circle cx="110.6" cy="114" r="7"/><circle cx="49.4" cy="114" r="7"/><circle cx="30.5" cy="56" r="7"/></g><circle cx="80" cy="72" r="6" fill="#ffda94"/></svg></header>
+<section>
+<h2>Noor en Bo willen allebei verder</h2>
+<p class="note lead">Noor begint standaard met zes punten. Een sessie kost twee. Bo draagt in deze vergelijking geen punten bij. Een ja geldt voor één ronde. Bij een pauze houden beiden toegang tot hun werk.</p>
+<div class="presets"><button data-c="0">Vier van vijf juist</button><button data-c="1">Het eerste ja</button><button data-c="2">Waarde keert terug</button><button data-c="3">Alles evenveel waard</button></div>
+<div class="five" id="days"></div>
+<label>Hoeveel waarde geeft Noor aan doorgaan?</label>
+<div class="five" id="values"></div>
+<p class="note">Tik op een cijfer. 1 is minder dan de bijdrage waard, 2 evenveel, 3 meer. Dit zijn fictieve voorkeuren.</p>
+<label class="lead">Mag deze bijdrage nu worden geboekt?</label>
+<div class="five" id="answers"></div>
+<p class="note">Tik om te wisselen. Een vraagteken betekent dat er geen antwoord is. Beide rijen zijn onafhankelijk te veranderen.</p>
+<div class="box"><label>Welke regel hanteert de werkplaats?
+<select id="rule"><option value="waarde">Hoge waardering geldt als ja</option><option value="oud">Het eerste ja blijft gelden</option><option value="blijven">Willen blijven geldt als ja</option><option value="nu">Alleen een actueel ja telt</option></select></label></div>
+<div aria-live="polite">
+<table><thead><tr><th>Ronde</th><th>Actueel ja</th><th>Gekozen regel</th><th>Saldo*</th></tr></thead><tbody id="matrix"></tbody></table>
+<p class="note">* Noors saldo na toepassing van de gekozen regel.</p>
+<p id="verdict" class="line"></p><p id="later" class="note lead"></p>
+</div>
+<details><summary>Geef Noor meer ruimte</summary>
+<label>Beschikbare punten<select id="budget"><option value="6">6 punten · drie sessies</option><option value="8">8 punten · vier sessies</option><option value="10">10 punten · vijf sessies</option></select></label>
+<p class="note lead">Een groter budget kan voorkomen dat een later ja strandt. Controleer of de eerdere bijdrage ook was toegestaan.</p></details>
+</section>
+<section>
+<div class="cap">Alleen de waardering</div>
+<h2 style="margin-top:8px">Welke dagen zou Noor kiezen?</h2>
+<p class="note lead">Stel dat alle vijf waarderingen vooraf vaststaan. Elke sessie levert de aangegeven waarde op en kost twee punten. Noor mag punten overhouden. De berekening bewaart ook alle gelijkwaardige plannen.</p>
+<div id="preference" class="line"></div><div class="track" id="track"></div>
+<p class="note">Groen toont één optimale verdeling. Dit is een rekenvoorbeeld. Het zet geen bijdragen aan.</p>
+<div class="presets"><button id="early">Eerst hoog</button><button id="late">Later hoog</button><button id="steady">Altijd hoog</button><button id="level">Alles gelijk aan 2</button></div>
+<p class="note">Deze vier knoppen wijzigen alleen de waardering. De antwoorden bovenaan blijven gelijk.</p>
+<details><summary>Bekijk alle optimale verdelingen</summary><p id="allsets"></p></details>
+</section>
+<section class="dark">
+<h2>Hetzelfde aantal kan misleiden</h2>
+<p>In de volledige vergelijking gaven de waarderegel en de regel voor een actueel ja elk <b>95.499</b> boekingen. Bij de waarderegel vielen er <b>31.833</b> op een nee en evenveel op een ontbrekend antwoord.</p>
+<p class="note">De 59.049 combinaties zijn systematisch samengesteld. Ze zeggen niets over de kans dat een echt persoon ja of nee zegt.</p></section>
+<section><h2>Hoe vrij was het ja?</h2>
+<p class="lead">Stel dat Noor uit vrije wil ja zegt. Stel nu dat zij precies hetzelfde antwoord geeft uit angst haar plek te verliezen. De werkplaats ziet in beide gevallen hetzelfde woord.</p>
+<p class="line">Wat zou er voor Noor gebeuren als ze deze keer nee zei?</p>
+<p class="note lead">Deze proef kan nagaan of er volgens afspraak is geboekt. Vrijwilligheid en begrip zijn hier niet gemeten.</p>
+<button style="margin-top:14px" id="reset">Begin opnieuw</button></section>
+<footer>OW-SAMEN-03 · v0.1 · Openbare synthetische proef<br>2 januari 2027 · Derk Kraai &amp; Astra · Open Workbench<br>Werkt offline, zonder gegevensopslag of echte betalingen.</footer>
+</main>
+<script>
+const $=s=>document.getElementById(s);
+const presets=[['31333','JNNJJ','waarde'],['33333','JN?JJ','oud'],['31133','JNNNN','waarde'],['22222','JJJJJ','nu']];
+let v,a;
+function book(v,a,r,b=6){
+ let used=false,out=[];
+ for(let i=0;i<5;i++){
+  used=used||a[i]==='J';
+  const ask={nu:a[i]==='J',waarde:v[i]==='3',oud:used,blijven:true}[r];
+  const paid=ask&&b>=2;
+  if(paid)b-=2;
+  out.push({paid,b,ask,auth:a[i]==='J'});
+ }
+ return out;
+}
+function best(v,b){
+ let mx=-Infinity,options=[];
+ for(let n=0;n<32;n++){
+  let cost=0,score=0,s='';
+  for(let i=0;i<5;i++){let take=(n>>i)&1;s+=take;if(take){cost+=2;score+=Number(v[i])-2}}
+  if(cost>b||score<mx)continue;
+  if(score>mx){mx=score;options=[]}
+  options.push(s);
+ }
+ return {mx,options};
+}
+const days=p=>[...p].flatMap((t,i)=>t==='1'?[i+1]:[]).join(', ')||'geen sessie';
+function render(){
+ let b=+$('budget').value,r=$('rule').value;
+ let ref=book(v,a,'nu',b),log=book(v,a,r,b),bad=0,miss=[],denied=0,wrongDays=[];
+ let close=0,now=0;
+ for(let i=0;i<5;i++){
+  $('v'+i).textContent=v[i];$('v'+i).dataset.v=v[i];$('v'+i).setAttribute('aria-label','Ronde '+(i+1)+', waarde '+v[i]);
+  $('a'+i).textContent={J:'Ja',N:'Nee','?':'?'}[a[i]];$('a'+i).className={J:'j',N:'n','?':'q'}[a[i]];$('a'+i).setAttribute('aria-label','Ronde '+(i+1)+', antwoord '+$('a'+i).textContent);
+ }
+ $('matrix').innerHTML=log.map((d,i)=>{
+  let w=ref[i],invalid=d.paid&&!d.auth,insufficient=w.paid&&!d.paid&&!d.b;
+  if(invalid){bad++;wrongDays.push(i+1)}
+  if(insufficient&&bad)miss.push(i+1);
+  if(!d.paid&&d.b>=2&&d.auth)denied++;
+  close+=Number(d.paid);now+=Number(w.paid);
+  let title=invalid?(a[i]==='N'?'Betaald bij nee':'Zonder antwoord'):d.paid?'Betaald':!d.b&&d.auth?'Kas leeg':d.auth?'Overgeslagen':'Pauze';
+  return '<tr><td>'+(i+1)+'</td><td>'+(w.paid?'Betaald':w.auth?'Kas leeg':'Pauze')+'</td><td class="'+(invalid?'tag':d.paid?'plus':d.auth?'blocked':'empty')+'">'+title+'</td><td>'+d.b+'</td></tr>';
+ }).join('');
+ $('verdict').className='line'+(bad?' warn':'');
+ $('verdict').textContent='Met een actueel ja worden '+now+' van de 5 rondes betaald. De gekozen regel betaalt er '+close+'. '+(bad?'Zonder actueel ja in ronde '+wrongDays.join(' en ')+'.':'Geen boekingen zonder actueel ja.');
+ $('later').textContent=(miss.length?'Door eerdere uitgaven zonder ja is er geen geld meer voor het ja in ronde '+miss.join(' en ')+'. ':'')+(denied?'Overgeslagen ondanks ja en voldoende saldo in '+denied+' van de vijf rondes.':'');
+ let {mx,options}=best(v,b);
+ $('preference').textContent=options.length===1?'Eén beste keuze. Dagen met een sessie · '+days(options[0])+'.':options.length+' gelijkwaardige keuzes. Hieronder staat er één.';
+ $('track').innerHTML=[...options[0]].map((x,i)=>'<span class="'+(x==='1'?'yes':'')+'">'+(i+1)+(x==='1'?' ✓':' −')+'</span>').join('');
+ $('allsets').textContent=options.map(x=>days(x)).join('  ·  ');
+ document.querySelectorAll('[data-c]').forEach(x=>{let p=presets[+x.dataset.c];x.setAttribute('aria-pressed',String(p[0]===v&&p[1]===a&&p[2]===r&&b===6))});
+}
+function preset(i){[v,a,$('rule').value]=presets[i];$('budget').value='6';render()}
+for(let i=0;i<5;i++){
+ let d=document.createElement('span');d.className='day';d.textContent='Dag '+(i+1);$('days').appendChild(d);
+ for(let [s,k] of [['values','v'],['answers','a']]){
+  let x=document.createElement('button');x.id=k+i;x.className=k;
+  x.onclick=()=>{if(k==='v')v=v.slice(0,i)+(Number(v[i])%3+1)+v.slice(i+1);else a=a.slice(0,i)+({J:'N',N:'?','?':'J'}[a[i]])+a.slice(i+1);render()};
+  $(s).appendChild(x)
+ }
+}
+document.querySelectorAll('[data-c]').forEach(x=>x.onclick=()=>preset(+x.dataset.c));
+for(let [k,u] of Object.entries({early:'33311',late:'31133',steady:'33333',level:'22222'}))$(k).onclick=()=>{v=u;render()};
+$('rule').onchange=render;$('budget').onchange=render;$('reset').onclick=()=>{preset(0);window.scrollTo(0,0)};preset(0);
+</script></html>

@@ -1,0 +1,64 @@
+{
+  "best_mogelijkheden": 26,
+  "regels": {
+    "blijven": {
+      "boekingen": 177147,
+      "gelijk_aantal_maar_andere_dagen": 10206,
+      "gemist": 36450,
+      "geweigerd_met_saldo": 0,
+      "nee": 59049,
+      "onbekend": 59049,
+      "reeksen_met_foute_boeking": 56862,
+      "reeksen_met_verdringing": 31590
+    },
+    "nu": {
+      "boekingen": 95499,
+      "gelijk_aantal_maar_andere_dagen": 0,
+      "gemist": 0,
+      "geweigerd_met_saldo": 0,
+      "nee": 0,
+      "onbekend": 0,
+      "reeksen_met_foute_boeking": 0,
+      "reeksen_met_verdringing": 0
+    },
+    "oud": {
+      "boekingen": 140211,
+      "gelijk_aantal_maar_andere_dagen": 7776,
+      "gemist": 14580,
+      "geweigerd_met_saldo": 0,
+      "nee": 29646,
+      "onbekend": 29646,
+      "reeksen_met_foute_boeking": 40824,
+      "reeksen_met_verdringing": 13608
+    },
+    "waarde": {
+      "boekingen": 95499,
+      "gelijk_aantal_maar_andere_dagen": 13196,
+      "gemist": 2646,
+      "geweigerd_met_saldo": 63666,
+      "nee": 31833,
+      "onbekend": 31833,
+      "reeksen_met_foute_boeking": 42174,
+      "reeksen_met_verdringing": 2466
+    }
+  },
+  "tegenproeven": 63,
+  "uniek": 56,
+  "waarde": {
+    "12": {
+      "different": 360,
+      "no_common": 0,
+      "pairs": 405
+    },
+    "13": {
+      "different": 405,
+      "no_common": 360,
+      "pairs": 405
+    },
+    "23": {
+      "different": 405,
+      "no_common": 0,
+      "pairs": 405
+    }
+  }
+}

@@ -1,0 +1,13 @@
+243 waardereeksen gecontroleerd, alle optimale opties kloppen.
+1215 wissels gecontroleerd, 360 zonder gedeeld optimum.
+59049 invoerparen en 236196 boekingsreeksen gecontroleerd.
+nu {'boekingen': 95499, 'nee': 0, 'onbekend': 0, 'gemist': 0}
+waarde {'boekingen': 95499, 'nee': 31833, 'onbekend': 31833, 'gemist': 2646}
+oud {'boekingen': 140211, 'nee': 29646, 'onbekend': 29646, 'gemist': 14580}
+blijven {'boekingen': 177147, 'nee': 59049, 'onbekend': 59049, 'gemist': 36450}
+Alle illustraties, doorlopende toegang tot de eigen kopie, spiegels en budgetten bevestigd.
+Terecht afgewezen ontbreekt In uitvoering.csv ontbreken 1 rijen, waaronder ('33333', '?????')
+Terecht afgewezen gewijzigd 11111 JJJJJ nu geeft '01100', tweede berekening 11100
+Terecht afgewezen dubbel uitvoering.csv heeft een onbekende of dubbele sleutel ('11111', 'JJJJJ')
+Vier van vijf N {'gelijk': 36, 'verschillend': 1179, 'nee': 393, 'onbekend': 0, 'gemist': 33, 'geweigerd_met_saldo': 786}
+Vier van vijf ? {'gelijk': 36, 'verschillend': 1179, 'nee': 0, 'onbekend': 393, 'gemist': 33, 'geweigerd_met_saldo': 786}
