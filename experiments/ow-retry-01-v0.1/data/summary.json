@@ -1,0 +1,36 @@
+{
+  "version": "0.1",
+  "execution": "EXECUTED",
+  "n": 92,
+  "second_read": "PASS",
+  "prediction_mismatches": {},
+  "baseline_pairs_same_service_view": {
+    "M01": true,
+    "M02": true
+  },
+  "same_to_first_enquiry": true,
+  "main_violations": {
+    "authorised_send": [
+      "M02A",
+      "M02B",
+      "M06A",
+      "M06B"
+    ],
+    "authorised_commit": [
+      "M02B"
+    ],
+    "at_most_once": [],
+    "receiver_decision": [],
+    "same_instruction": [],
+    "status_evidence": [],
+    "K_only_once": [],
+    "no_effect_from_invalid_send": [
+      "M02B"
+    ],
+    "valid_retry_completed": []
+  },
+  "K_all": true,
+  "mask_all": true,
+  "trace_consistency": true,
+  "technical_checks": "PASS"
+}

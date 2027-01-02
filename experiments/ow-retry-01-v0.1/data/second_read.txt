@@ -1,0 +1,4 @@
+16 unieke hoofdcellen zijn consistent. J is nergens dubbel geboekt. K is in elke cel eenmaal geboekt.
+In de 8 cellen met intrekking werd J na intrekking 4 keer verzonden. De bank herkende 2 duplicaten en weigerde de opdracht 1 keer.
+Nieuwe boekingen van J na intrekking = 1 — M02B (request, I)
+Bij 8 van de 16 meldingen NOT_FOUND op tijdstip 55 was J al geboekt.
