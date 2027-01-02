@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Welke poging onthoudt de bank? · OW-RETRY-02</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#122f38;--muted:#4e656a;--paper:#f4f3ec;--edge:#d5ded8;--teal:#086956;--fail:#a43822;--gold:#ffce70;--bar:#12343c;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+button,select{font:inherit;cursor:pointer;color:inherit;min-height:44px;background:white;border:1px solid #becbc6;border-radius:9px;padding:8px 13px;font-size:.94rem}
+button:hover,select:hover{border-color:var(--teal);background:#e8f4ec}
+:focus-visible{outline:3px solid #d88a0b;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:Georgia,serif;font-weight:normal}
+header{background:var(--bar);color:#faf8ec;border-bottom:4px solid #75c4ad}
+.wrap{width:min(980px,94%);margin:auto}
+.brand,.row,.actions{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{padding:16px 0 12px;color:#b1e2d1;letter-spacing:.14em;font:600 .77rem var(--mono)}
+.logo{display:flex;align-items:center;gap:10px}
+.brand button{color:#f9f4e3;background:#25464c;border-color:#587278;font:600 13px var(--mono);min-height:36px}
+.brand button:hover{background:#356467}
+h1{font-size:clamp(2rem,4.4vw,3.35rem);line-height:1.04;letter-spacing:-.03em;margin:4px 0 12px}
+.sub{color:#e0eae5;padding-bottom:24px;max-width:760px;font-size:1.04rem}
+.tagline,.micro{font:bold .73rem var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.tagline{color:#c8dcd7}
+main{padding:21px 0}
+nav{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 15px}
+nav button{font-size:.88rem;font-weight:600;flex:auto;padding:7px 10px}
+nav [aria-pressed=true]{color:white;background:var(--teal);border-color:var(--teal)}
+.prompt{margin-bottom:14px;min-height:1.5em}
+.prompt h2{font-size:clamp(1.37rem,3vw,1.77rem);line-height:1.22;margin-bottom:5px}
+.prompt p,.quiet{color:var(--muted);font-size:.94rem}
+.box{border-radius:16px;background:white;border:1px solid var(--edge);overflow:hidden;box-shadow:0 6px 14px #15374205}
+.grid{display:grid;grid-template-columns:1fr 1fr}
+.grid>*{min-width:0}
+.grid>*+*{border-left:1px solid var(--edge)}
+.pad{padding:16px 22px}
+header .wrap{position:relative}
+.headrow{background:#e7eeea;border-bottom:1px solid var(--edge)}
+.headrow h3{line-height:1.25;font-size:1.07rem;margin-top:3px}
+.micro{color:var(--teal)}
+.log{display:grid;grid-template-columns:75px 1fr;gap:10px;margin-bottom:10px;align-items:baseline}
+.log:last-child{margin-bottom:0}
+.stamp{display:inline-block;white-space:nowrap;margin-right:8px}.log small{font-size:.8rem;color:var(--muted)}
+code,.mono{font:600 .91rem/1.44 var(--mono)}
+.ref{font:700 .95rem var(--mono);display:inline-block;background:#ecf0ea;color:#204950;border-radius:4px;padding:2px 6px}
+.note{font-size:.84rem;color:var(--muted);margin:4px 0 0}
+.answer{background:#f3f6f1;border-radius:10px;padding:10px 12px;line-height:1.26}
+.answer strong{display:block;font:600 1.07rem var(--mono);margin:6px 0}
+.answer small{font-size:.82rem;color:var(--muted)}
+.actions{border-top:1px solid var(--edge);background:#fcfcf8;padding:13px 22px}
+.actions p{font-size:.94rem;font-weight:600;max-width:65%}
+.primary{border:1px solid #e1af55;background:var(--gold);font-weight:bold;padding:10px 19px}
+.primary:hover{background:#ffdf92;border-color:#d99418}
+.legend{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px;font-size:.85rem}
+.ledger{border-top:1px dashed #92a7a4;background:#f8fbf8}
+.ledger h2{font-size:1.58rem;margin-bottom:3px}
+.tick{font:bold .8rem var(--mono);color:#476665}
+.entry{margin:10px 0;line-height:1.36;display:flex;gap:9px;align-items:baseline}
+.status{display:inline-block;font-size:.87rem;font-weight:650;padding:4px 8px;border-radius:5px;margin:6px 0}
+.pass{color:#08634b;background:#d7efe5}.fail{color:var(--fail);background:#ffe5d9}.unknown{background:#f3eacc;color:#724b09}
+.explain{padding:16px 22px;background:#163b43;color:white}
+.explain strong{color:#b0e8d6}
+.after{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.after button{background:#e3f2e9;font-weight:600}
+details{margin-top:15px;border-top:1px solid #c8d2cc}
+details[open]{padding-bottom:10px}
+summary{padding:12px 2px;cursor:pointer;font-weight:650}
+label{display:block;font-size:.87rem;font-weight:600}
+select{max-width:100%;width:100%;margin-top:5px}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+footer{padding:6px 0 25px;color:var(--muted);font-size:.86rem}
+footer p{margin:8px 0}
+strong{font-weight:650}
+[hidden]{display:none!important}
+@media(max-width:680px){
+.wrap{width:94%}.brand{font-size:.66rem;letter-spacing:.08em;padding:12px 0 5px}
+.tagline{font-size:.67rem}.sub{padding-bottom:15px;font-size:.93rem}
+main{padding:15px 0}.pad{padding:12px}.actions{padding:12px}.actions p{max-width:100%;font-size:.89rem}
+.primary{width:100%}.log{display:block;margin-bottom:7px}.log small{display:block}
+nav{gap:6px;display:grid;grid-template-columns:repeat(2,1fr);margin:10px 0}
+nav button{padding:6px;font-size:.83rem}nav button:last-child:nth-child(odd){grid-column:span 2}
+.headrow h3{font-size:.96rem}.answer{padding:8px}.answer strong{font-size:.92rem}
+.answer small,.note{font-size:.78rem}
+code,.mono,.ref{font-size:.8rem}.entry{display:block;font-size:.9rem}
+.tick{display:block;margin-bottom:3px}.ledger h2{font-size:1.23rem}.explain{padding:15px;font-size:.94rem}
+.picks{grid-template-columns:minmax(0,1fr);gap:7px}.stamp{display:block;margin-bottom:3px}.log small{margin-bottom:2px}.ref{padding:2px 4px}
+}
+@media(max-width:375px){.pad{padding:10px 8px}.answer{padding:6px}.answer strong{font-size:.8rem}body{overflow-wrap:anywhere}select{font-size:.83rem}.headrow h3{font-size:.88rem}}
+@media print{header{background:white;color:var(--ink)}.sub,.brand,.tagline{color:var(--ink)}nav,button,details{display:none}.box{break-inside:avoid}.explain,.explain strong{color:#12343c;background:white}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="brand"><div class="logo">
+<svg viewBox="0 0 48 46" width="38" height="38" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 37q-5-7 0-13t12-3q1-4 5-6-10-12-5-13 4-1 10 12Q30 2 34 3t0 12q11 6 6 10l-7 2q-1 6-7 8l5 4H7M3 32q-6-6 2-7M14 28q8 1 4 9"/><circle cx="35" cy="21" r="1.5" fill="currentColor" stroke="none"/><path stroke="#ffce70" d="M4 43h38"/></svg>
+<span>OPEN WORKBENCH<br><span class="tagline">OW-RETRY-02 · v0.1</span></span></div><button id="lang">English</button></div>
+<h1 id="title"></h1><p class="sub" id="sub"></p></div></header>
+<main class="wrap">
+<noscript><h2>Welke poging onthoudt de bank?</h2><p>Open dit bestand in een browser met JavaScript om de twee werelden te vergelijken. In A en Q ontving de bank P7K op 20 en F3M op 80. In A boekte P7K. In Q wachtte P7K en boekte F3M. Een regel die altijd de eerste ontvangst noemt, geeft in beide gevallen P7K terug.</p></noscript>
+<div class="row"><span id="choose" class="micro"></span><span id="fixed" class="quiet"></span></div>
+<nav id="pairs"></nav>
+<section id="prompt" class="prompt"></section>
+<div class="box">
+<div id="heads" class="grid headrow"></div>
+<div id="surface" class="grid"></div>
+<div class="actions"><p id="compare"></p><button class="primary" id="reveal" aria-controls="reality"></button></div>
+<div id="reality" hidden><div class="grid ledger" id="truth"></div><div class="explain" id="lesson"></div></div>
+</div>
+<details id="more"><summary id="advanced"></summary><p class="quiet" id="tip" style="margin-bottom:12px"></p><div class="picks"><label><span id="lhs"></span><select id="left"></select></label><label><span id="rhs"></span><select id="right"></select></label></div></details>
+<footer id="foot"></footer>
+</main>
+<script type="application/json" id="runs">__DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const runs=JSON.parse($('runs').textContent);
+let en=false,current=0,revealed=false,ids=['A-first-normal','Q-first-normal'];
+const t=(n,e)=>en?e:n;
+const ref=x=>x==null?'—':'<span class="ref">'+x+'</span>';
+const modes=()=>({
+  blind:t('Zonder herkomst','No origin'),commit:t('Vast bij boeking','Fixed at booking'),
+  echo:t('Echo als oorzaak','Echo as origin'),last:t('Laatst verwerkt','Last processed'),
+  first:t('Eerst ontvangen','First received'),split:t('Twee velden','Separate fields')
+});
+const scenes=()=>({
+  A:t('Antwoord kwijt','Lost reply'),B:t('Verzoek kwijt','Lost request'),
+  C:t('Late aankomst','Late arrival'),Q:t('In de wachtrij','Queued'),
+  M01:t('Geen intrekking','No revocation'),M04:t('Verzendcontrole','Dispatch check'),
+  M06:t('Boekingscontrole','Booking check'),C29:t('Status loopt achter','Stale status'),
+  C45:t('Ook antwoord 2 kwijt','Reply 2 lost too'),T18:t('Beide rechten vervallen','Both rights revoked'),
+  C43:t('Alleen verzendrecht vervalt','Only dispatch revoked')
+});
+function sceneName(r){
+  const k=r.scene.length==1?r.scene:r.scene.slice(0,-1);
+  return scenes()[k]+(r.scene.length==1?'':' · '+scenes()[r.scene.slice(-1)]);
+}
+const choices=()=>[
+  ['A-first','Q-first',t('01  Wachtrij','01  Queue'),
+    t('Bewijst het ontvangstlog wie boekte?','Do arrival records tell us who booked?'),
+    t('Beide banken noemen de eerste ontvangen ID. Ook het ontvangstlog mag je zien. Kun je nu de veroorzaker aanwijzen?', 'Both banks report the first ID received. You can even inspect their arrival logs. Can you identify the cause?'),
+    t('In A boekt poging 1 meteen. In Q wacht diezelfde poging tot stap 85. Poging 2 boekt intussen op 80, na de intrekking. Zelfs met dezelfde ontvangsttijden en dezelfde gerapporteerde ID verschilt de veroorzaker.','In A, attempt 1 books immediately. In Q, it waits until step 85. Attempt 2 books at 80, after revocation. Identical arrival records and reported IDs conceal different causes.')],
+  ['A-last','B-last',t('02  Verlies','02  Loss'),
+    t('Wat blijft er over na een herhaling?','What survives a retry?'),
+    t('De bank bewaart de ID van het laatst verwerkte verzoek. Vergelijk wat de dienst na de time-out te zien krijgt.','The bank keeps the ID of the last request it processed. Compare what the service sees after the timeout.'),
+    t('In A vervangt het duplicaat de juiste verwijzing. In B is poging 2 de enige die aankomt en boekt. Een identieke status is hier één keer fout en één keer goed.','In A, the duplicate overwrites the correct reference. In B, only attempt 2 reaches the bank and books. The same status is wrong once and right once.')],
+  ['A-echo','A-last',t('03  Echo','03  Echo'),
+    t('Zit de fout in het antwoord of in het geheugen?','Is the error in the reply or in storage?'),
+    t('Beide antwoorden op poging 2 noemen dezelfde veroorzaker. Kijk wat een nieuwe navraag met alleen de sleutel oplevert.','Both replies to attempt 2 name the same creator. Now look up just the key.'),
+    t('Links staat poging 1 nog in het geheugen. Alleen het directe antwoord noemt poging 2 als oorzaak. Rechts heeft het duplicaat de opgeslagen verwijzing veranderd.','On the left, the bank still remembers attempt 1. Only the direct reply mislabels attempt 2. On the right, the duplicate changes the stored reference.')],
+  ['C-last','C-commit',t('04  Late aankomst','04  Late arrival'),
+    t('Kan een later antwoord je slechter informeren?','Can later evidence be less accurate?'),
+    t('Poging 1 arriveert op 85. Poging 2 is dan al verwerkt. Kijk welke ID na het duplicaat overblijft.','Attempt 1 arrives at 85, after attempt 2 has been processed. Which ID survives the duplicate?'),
+    t('Links is het eerste beschikbare antwoord juist. De navraag verwijst daarna naar een eerder bevoegde verzending die niets boekte. Rechts blijft de verwijzing bij de boeking staan.','On the left, the first available reply is right. The status then credits an earlier authorised dispatch that booked nothing. On the right, the original reference survives.')],
+  ['A-split','Q-split',t('05  Twee velden','05  Two fields'),
+    t('Welk verzoek behandel je en welk verzoek boekte?','Which request are you handling, and which one booked?'),
+    t('Dezelfde twee werelden als in de wachtrijproef. De bank bewaart de ID bij het boeken en noemt de behandelde ID apart.','The same worlds as in the queue test. The bank binds one ID at booking and reports the handled ID separately.'),
+    t('In A behandelt de bank poging 2 als duplicaat van poging 1. In Q veroorzaakt poging 2 de boeking zelf. De extra informatie maakt het verschil zichtbaar. De verboden verzending heeft in beide gevallen plaatsgevonden.','In A, the bank handles attempt 2 as a duplicate of attempt 1. In Q, attempt 2 creates the booking. The fields reveal the difference. Both prohibited sends still happened.')],
+  ['M04B-split','M06B-split',t('06  Intrekking','06  Revocation'),
+    t('Wat heeft de controle tegengehouden?','What did the check prevent?'),
+    t('Het eerste verzoek raakt kwijt. Links controleert de verzender op 70. Rechts controleert de bank bij het boeken op 80.','The first request is lost. The sender checks at 70 on the left. The bank checks at booking at 80 on the right.'),
+    t('Links vertrekt poging 2 nooit. Rechts komt ze wel aan en weigert de bank de boeking. Beide statusvragen laten de betaalservice in onzekerheid over de oorspronkelijke opdracht.','On the left, attempt 2 never leaves. On the right, it arrives and the bank refuses to book. Both status lookups leave the service uncertain about the original instruction.')]
+];
+function log(label,value){return '<div class="log"><small>'+label+'</small><div>'+value+'</div></div>'}
+function answer(r,a){
+  if(!a)return t('Geen antwoord','No reply');
+  if(!a.bank_id)return a.channel==='status'?'NOT_FOUND':'DENIED';
+  return a.bank_id+' · '+ref(a.creator);
+}
+function surface(r,extra){
+  const sent=r.wire.map(w=>'<span class="stamp">'+ref(w.ref)+' <span class="tick">@'+w.tick+'</span></span>').join(' ');
+  const recv=r.inbox.map(w=>'<span class="stamp">'+ref(w.ref)+' <span class="tick">@'+w.tick+'</span></span>').join(' ');
+  const reply=r.answers.find(a=>a.tick===80),q=r.answers.find(a=>a.tick===100);
+  let s=log(t('Verzonden','Sent'),sent)+log(t('Intrekking','Revoked'),r.rev?'@'+r.rev+' · '+(r.control==='send_only'?t('verzenden','send'):t('verzenden en boeken','send and book')):t('Geen','None'));
+  if(extra)s+=log(t('Ontvangen','Arrivals'),recv||'—');
+  s+=log(t('Navraag 55','Query 55'),'<code>NOT_FOUND</code>');
+  s+=log(t('Antwoord 80','Reply 80'),'<span class="mono">'+answer(r,reply)+'</span>'+(reply&&reply.handled?'<div class="note">'+t('Behandeld','Handled')+' '+ref(reply.handled)+'</div>':''));
+  return '<div class="pad">'+s+'<div class="answer"><small>'+t('Navraag 100 · alleen sleutel','Query 100 · key only')+'</small><strong>'+r.a.screen+(q.bank_id?' '+q.bank_id:'')+'</strong><div>'+t('Veroorzaker','Creator')+' '+ref(q.creator)+'</div></div></div>';
+}
+function truth(r){
+  const a=r.a,sent=r.wire.find(x=>x.attempt===a.origin);
+  const title=sent?t('Poging ','Attempt ')+sent.attempt+' '+ref(sent.ref):t('Geen boeking','No booking');
+  const verbs={BOOKED:t('boekt','books'),DUPLICATE:t('is duplicaat','is a duplicate'),DENIED:t('geweigerd','denied')};
+  const trace=r.decisions.map(d=>'<div class="entry"><span class="tick">@'+d.tick+'</span><span>'+t('Poging ','Attempt ')+d.attempt+' '+verbs[d.decision]+' '+(d.bank_id||'')+'</span></div>').join('');
+  const marks={CORRECT:['pass',t('Juiste herkomst','Correct origin')],WRONG:['fail',t('Verkeerde herkomst','Wrong origin')],UNKNOWN:['unknown',t('Herkomst onbeslist','Origin unresolved')],NO_BOOKING:['unknown',t('Geen boeking in proeflog','No booking in log')]};
+  const mark=marks[a.attribution];
+  const saved=r.history.map(h=>ref(h.new_creator)).join(' → ')||'—';
+  return '<div class="pad"><div class="micro">'+r.scene+' · '+sceneName(r)+'</div><h2>'+title+'</h2>'+trace+
+  '<div class="note">'+t('Bewaard na elke verwerking','Stored after each step')+'</div><div>'+saved+'</div>'+
+  '<div class="status '+mark[0]+'">'+mark[1]+'</div>'+
+  '<p class="note">'+t('Schendingen bij verzenden','Dispatch breaches')+' <b>'+a.send_breaches+'</b><br>'+t('Schendingen bij boeken','Booking breaches')+' <b>'+a.book_breaches+'</b></p>'+
+  '<div class="note">'+t('Controle K','Control K')+' · '+a.K+' × '+t('geboekt','booked')+'</div></div>';
+}
+function setPair(i){
+  current=i;ids=choices()[i].slice(0,2).map(k=>k+'-normal');revealed=false;render();
+}
+function render(){
+  const pairs=choices(),p=pairs[current],rs=ids.map(id=>runs[id]),extra=[0,4].includes(current);
+  document.documentElement.lang=en?'en':'nl';
+  $('lang').textContent=t('English','Nederlands');
+  $('title').textContent=t('Welke poging onthoudt de bank?','Which attempt did the bank remember?');
+  document.title=$('title').textContent+' · OW-RETRY-02';
+  $('sub').textContent=t('Eén opdracht, één sleutel. Volg twee verzendingen door de ogen van de betaalservice. Open daarna het bankboek.','One instruction, one key. Follow two submissions through the payment service’s eyes, then open the bank ledger.');
+  $('choose').textContent=t('Kies een vergelijking','Choose a comparison');
+  $('fixed').textContent=t('Sleutel J-v1 · 17 eenheden naar West','Key J-v1 · 17 units to West');
+  $('pairs').innerHTML=pairs.map((x,i)=>'<button data-idx="'+i+'" aria-pressed="'+(i===current)+'">'+x[2]+'</button>').join('');
+  $('prompt').innerHTML='<h2>'+(p?p[3]:t('Eigen vergelijking','Custom comparison'))+'</h2><p>'+(p?p[4]:t('Je kiest twee opgeslagen gevallen. Let op de verschillen in volgorde, rechten en ID’s.','Two saved cases. Check the order, permissions and IDs for differences.'))+'</p>';
+  $('heads').innerHTML=rs.map((r,i)=>'<div class="pad"><div class="micro">'+t('Wereld ','World ')+(i+1)+'</div><h3>'+modes()[r.mode]+'</h3></div>').join('');
+  $('surface').innerHTML=rs.map(r=>surface(r,extra)).join('');
+  const equal=rs.map(r=>surface(r,extra));
+  $('compare').textContent=equal[0]===equal[1]?t('De getoonde waarnemingen zijn gelijk.','The displayed observations match.'):t('De getoonde gegevens verschillen.','The displayed observations differ.');
+  $('reveal').textContent=revealed?t('Verberg bankboek','Hide bank ledger'):t('Onthul bankboek','Reveal bank ledger');
+  $('reveal').setAttribute('aria-expanded',String(revealed));
+  $('reality').hidden=!revealed;
+  $('truth').innerHTML=rs.map(truth).join('');
+  let link=current===0?4:current===4?0:-1;
+  $('lesson').innerHTML='<strong>'+t('Wat je nu weet · ','What this shows · ')+'</strong>'+(p?p[5]:t('De toeschrijving wordt bij de laatste navraag getoetst aan het bankboek. Een lege of hergebruikte ID geeft geen unieke koppeling.','The final status is checked against the ledger. A missing or reused ID cannot identify a unique attempt.'))+
+      (link>=0?'<div class="after"><button data-idx="'+link+'">'+(link===4?t('Vergelijk met twee velden','Compare with separate fields'):t('Terug naar de wachtrij','Back to the queue'))+' →</button></div>':'');
+  $('advanced').textContent=t('Zelf vergelijken · alle 68 gevallen','Compare any of the 68 cases');
+  $('tip').textContent=t('De code toont achtereenvolgens het geval, de bankregel en de ID-variant. Na selectie staat de vergelijking hierboven.','The code lists the case, bank rule and ID variant. Your selection appears above.');
+  $('lhs').textContent=t('Wereld 1','World 1');$('rhs').textContent=t('Wereld 2','World 2');
+  const labels={normal:t('uniek','unique'),swap:t('omgewisseld','swapped'),reuse:t('hergebruikt','reused'),missing:t('ontbreekt','missing')};
+  ['left','right'].forEach((side,i)=>{
+    $(side).innerHTML=Object.entries(runs).map(([k,r])=>'<option value="'+k+'">'+r.scene+' · '+modes()[r.mode]+' · '+labels[r.labels]+'</option>').join('');
+    $(side).value=ids[i];
+  });
+  $('foot').innerHTML='<p>'+t('<strong>Zo lees je de proef</strong> · @ is een logische stap. De eerste verzending is op 10, de time-out op 30 en de tweede verzending, indien toegestaan of doorgelaten, op 70. Achter BK-1 staat in het antwoord de ID die de bank als veroorzaker noemt. Een streepje betekent dat die ID ontbreekt. Alleen de aparte navraag zet het scherm op BOOKED.','<strong>Reading the records</strong> · @ marks a logical step. The first dispatch is at 10, the timeout at 30, and the second dispatch, if allowed through, at 70. The ID after BK-1 is the bank’s claim about the creator. A dash means no ID. Only a separate status query can set the screen to BOOKED.')+'</p><p>'+t('Alle 68 gevallen komen uit een lokale simulatie met een vaste volgorde. Het bankboek is de meetlat binnen datzelfde model. Geen echte banktransacties.','All 68 cases come from a local simulation with a fixed order. The ledger is the reference within that same model. No real bank transactions.')+'</p><p class="micro">Zilverwenk · Open Workbench · 02.01.2027</p>';
+}
+$('lang').onclick=()=>{en=!en;render()};
+$('reveal').onclick=()=>{
+  revealed=!revealed;render();
+  if(revealed&&$('reality').getBoundingClientRect().bottom>innerHeight)$('reveal').scrollIntoView({block:'start'});
+};
+document.addEventListener('click',e=>{
+  if(e.target.dataset.idx===undefined)return;
+  const fromLesson=$('lesson').contains(e.target);
+  const index=Number(e.target.dataset.idx);
+  setPair(index);
+  const chosen=$('pairs').children[index];
+  chosen.focus({preventScroll:true});
+  if(fromLesson)$('pairs').scrollIntoView({block:'start'});
+});
+['left','right'].forEach((side,i)=>$(side).onchange=()=>{
+  current=-1;ids[i]=$(side).value;revealed=false;render();
+});
+render();
+</script></body></html>

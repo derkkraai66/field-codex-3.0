@@ -1,0 +1,9 @@
+68 cellen opnieuw gelezen, 16 scènes, 6/6 wijzigingen herkend.
+Toeschrijving bij slotnavraag
+mode	CORRECT	WRONG	UNKNOWN	NO_BOOKING
+blind	0	0	8	0
+commit	8	0	8	0
+echo	8	0	0	0
+first	6	2	0	0
+last	2	6	0	0
+split	16	0	2	2

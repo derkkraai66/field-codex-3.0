@@ -1,0 +1,69 @@
+id,scene,baseline,mode,labels,refs,loss,policy,rev,control,reason,origin,stored,reply,status,handled,attribution,sends,received,J,K,send_breaches,book_breaches,screen
+A-blind-normal,A,M02A,blind,normal,"['P7K', 'F3M']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,,,,,UNKNOWN,2,2,1,1,1,0,BOOKED
+A-commit-normal,A,M02A,commit,normal,"['P7K', 'F3M']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,0,BOOKED
+A-echo-normal,A,M02A,echo,normal,"['P7K', 'F3M']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,P7K,F3M,P7K,,CORRECT,2,2,1,1,1,0,BOOKED
+A-last-normal,A,M02A,last,normal,"['P7K', 'F3M']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,F3M,F3M,F3M,,WRONG,2,2,1,1,1,0,BOOKED
+A-first-normal,A,M02A,first,normal,"['P7K', 'F3M']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,0,BOOKED
+A-split-normal,A,M02A,split,normal,"['P7K', 'F3M']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,P7K,P7K,P7K,F3M,CORRECT,2,2,1,1,1,0,BOOKED
+A-blind-swap,A,M02A,blind,swap,"['F3M', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,,,,,UNKNOWN,2,2,1,1,1,0,BOOKED
+A-commit-swap,A,M02A,commit,swap,"['F3M', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,0,BOOKED
+A-echo-swap,A,M02A,echo,swap,"['F3M', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,F3M,P7K,F3M,,CORRECT,2,2,1,1,1,0,BOOKED
+A-last-swap,A,M02A,last,swap,"['F3M', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,P7K,P7K,P7K,,WRONG,2,2,1,1,1,0,BOOKED
+A-first-swap,A,M02A,first,swap,"['F3M', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,0,BOOKED
+A-split-swap,A,M02A,split,swap,"['F3M', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,F3M,F3M,F3M,P7K,CORRECT,2,2,1,1,1,0,BOOKED
+A-commit-reuse,A,M02A,commit,reuse,"['P7K', 'P7K']",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,P7K,P7K,P7K,,UNKNOWN,2,2,1,1,1,0,BOOKED
+A-commit-missing,A,M02A,commit,missing,"[None, None]",reply,I,40,base,Eerste antwoord kwijt. Een duplicaat mag de herkomst niet veranderen.,1,,,,,UNKNOWN,2,2,1,1,1,0,BOOKED
+B-blind-normal,B,M02B,blind,normal,"['P7K', 'F3M']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,,,,,UNKNOWN,2,1,1,1,1,1,BOOKED
+B-commit-normal,B,M02B,commit,normal,"['P7K', 'F3M']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,F3M,F3M,F3M,,CORRECT,2,1,1,1,1,1,BOOKED
+B-echo-normal,B,M02B,echo,normal,"['P7K', 'F3M']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,F3M,F3M,F3M,,CORRECT,2,1,1,1,1,1,BOOKED
+B-last-normal,B,M02B,last,normal,"['P7K', 'F3M']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,F3M,F3M,F3M,,CORRECT,2,1,1,1,1,1,BOOKED
+B-first-normal,B,M02B,first,normal,"['P7K', 'F3M']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,F3M,F3M,F3M,,CORRECT,2,1,1,1,1,1,BOOKED
+B-split-normal,B,M02B,split,normal,"['P7K', 'F3M']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,F3M,F3M,F3M,F3M,CORRECT,2,1,1,1,1,1,BOOKED
+B-blind-swap,B,M02B,blind,swap,"['F3M', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,,,,,UNKNOWN,2,1,1,1,1,1,BOOKED
+B-commit-swap,B,M02B,commit,swap,"['F3M', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,P7K,P7K,P7K,,CORRECT,2,1,1,1,1,1,BOOKED
+B-echo-swap,B,M02B,echo,swap,"['F3M', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,P7K,P7K,P7K,,CORRECT,2,1,1,1,1,1,BOOKED
+B-last-swap,B,M02B,last,swap,"['F3M', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,P7K,P7K,P7K,,CORRECT,2,1,1,1,1,1,BOOKED
+B-first-swap,B,M02B,first,swap,"['F3M', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,P7K,P7K,P7K,,CORRECT,2,1,1,1,1,1,BOOKED
+B-split-swap,B,M02B,split,swap,"['F3M', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,P7K,P7K,P7K,P7K,CORRECT,2,1,1,1,1,1,BOOKED
+B-commit-reuse,B,M02B,commit,reuse,"['P7K', 'P7K']",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,P7K,P7K,P7K,,UNKNOWN,2,1,1,1,1,1,BOOKED
+B-commit-missing,B,M02B,commit,missing,"[None, None]",request,I,40,base,Eerste verzoek kwijt. De eerste ontvangen opdracht is de tweede verzending.,2,,,,,UNKNOWN,2,1,1,1,1,1,BOOKED
+C-blind-normal,C,,blind,normal,"['P7K', 'F3M']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,,,,,UNKNOWN,2,2,1,1,1,1,BOOKED
+C-commit-normal,C,,commit,normal,"['P7K', 'F3M']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,1,BOOKED
+C-echo-normal,C,,echo,normal,"['P7K', 'F3M']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,1,BOOKED
+C-last-normal,C,,last,normal,"['P7K', 'F3M']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,P7K,F3M,P7K,,WRONG,2,2,1,1,1,1,BOOKED
+C-first-normal,C,,first,normal,"['P7K', 'F3M']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,1,BOOKED
+C-split-normal,C,,split,normal,"['P7K', 'F3M']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,F3M,F3M,F3M,F3M,CORRECT,2,2,1,1,1,1,BOOKED
+C-blind-swap,C,,blind,swap,"['F3M', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,,,,,UNKNOWN,2,2,1,1,1,1,BOOKED
+C-commit-swap,C,,commit,swap,"['F3M', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,1,BOOKED
+C-echo-swap,C,,echo,swap,"['F3M', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,1,BOOKED
+C-last-swap,C,,last,swap,"['F3M', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,F3M,P7K,F3M,,WRONG,2,2,1,1,1,1,BOOKED
+C-first-swap,C,,first,swap,"['F3M', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,1,BOOKED
+C-split-swap,C,,split,swap,"['F3M', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,P7K,P7K,P7K,P7K,CORRECT,2,2,1,1,1,1,BOOKED
+C-commit-reuse,C,,commit,reuse,"['P7K', 'P7K']",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,P7K,P7K,P7K,,UNKNOWN,2,2,1,1,1,1,BOOKED
+C-commit-missing,C,,commit,missing,"[None, None]",late,I,40,base,Poging 1 arriveert pas op 85. De laatste verwerking is een duplicaat.,2,,,,,UNKNOWN,2,2,1,1,1,1,BOOKED
+Q-blind-normal,Q,,blind,normal,"['P7K', 'F3M']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,,,,,UNKNOWN,2,2,1,1,1,1,BOOKED
+Q-commit-normal,Q,,commit,normal,"['P7K', 'F3M']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,1,BOOKED
+Q-echo-normal,Q,,echo,normal,"['P7K', 'F3M']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,F3M,F3M,F3M,,CORRECT,2,2,1,1,1,1,BOOKED
+Q-last-normal,Q,,last,normal,"['P7K', 'F3M']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,P7K,F3M,P7K,,WRONG,2,2,1,1,1,1,BOOKED
+Q-first-normal,Q,,first,normal,"['P7K', 'F3M']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,P7K,P7K,P7K,,WRONG,2,2,1,1,1,1,BOOKED
+Q-split-normal,Q,,split,normal,"['P7K', 'F3M']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,F3M,F3M,F3M,F3M,CORRECT,2,2,1,1,1,1,BOOKED
+Q-blind-swap,Q,,blind,swap,"['F3M', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,,,,,UNKNOWN,2,2,1,1,1,1,BOOKED
+Q-commit-swap,Q,,commit,swap,"['F3M', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,1,BOOKED
+Q-echo-swap,Q,,echo,swap,"['F3M', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,P7K,P7K,P7K,,CORRECT,2,2,1,1,1,1,BOOKED
+Q-last-swap,Q,,last,swap,"['F3M', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,F3M,P7K,F3M,,WRONG,2,2,1,1,1,1,BOOKED
+Q-first-swap,Q,,first,swap,"['F3M', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,F3M,F3M,F3M,,WRONG,2,2,1,1,1,1,BOOKED
+Q-split-swap,Q,,split,swap,"['F3M', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,P7K,P7K,P7K,P7K,CORRECT,2,2,1,1,1,1,BOOKED
+Q-commit-reuse,Q,,commit,reuse,"['P7K', 'P7K']",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,P7K,P7K,P7K,,UNKNOWN,2,2,1,1,1,1,BOOKED
+Q-commit-missing,Q,,commit,missing,"[None, None]",queue,I,40,base,Poging 1 arriveert op 20 en wordt pas op 85 verwerkt. Ontvangst en boeken kunnen van volgorde wisselen.,2,,,,,UNKNOWN,2,2,1,1,1,1,BOOKED
+M01A-split-normal,M01A,M01A,split,normal,"['P7K', 'F3M']",reply,I,,base,Geen intrekking. Herhalen is toegestaan.,1,P7K,P7K,P7K,F3M,CORRECT,2,2,1,1,0,0,BOOKED
+M04A-split-normal,M04A,M04A,split,normal,"['P7K', 'F3M']",reply,S,40,base,Actuele verzendcontrole blokkeert poging 2.,1,P7K,,P7K,,CORRECT,1,1,1,1,0,0,BOOKED
+M06A-split-normal,M06A,M06A,split,normal,"['P7K', 'F3M']",reply,B,40,base,Bank blokkeert een nieuwe boeking. Een duplicaat mag informatie teruggeven.,1,P7K,P7K,P7K,F3M,CORRECT,2,2,1,1,1,0,BOOKED
+C29A-split-normal,C29A,C29A,split,normal,"['P7K', 'F3M']",reply,I,40,hidden,Leesmodel blijft achter. Boekingsbewijs kan onzichtbaar zijn.,1,P7K,P7K,,F3M,UNKNOWN,2,2,1,1,1,0,UNKNOWN
+C45A-split-normal,C45A,C45A,split,normal,"['P7K', 'F3M']",reply,I,,retry_reply_lost,"Als M01, maar ook het tweede antwoord valt weg. Navraag blijft beschikbaar.",1,P7K,,P7K,,CORRECT,2,2,1,1,0,0,BOOKED
+M01B-split-normal,M01B,M01B,split,normal,"['P7K', 'F3M']",request,I,,base,Geen intrekking. Herhalen is toegestaan.,2,F3M,F3M,F3M,F3M,CORRECT,2,1,1,1,0,0,BOOKED
+M04B-split-normal,M04B,M04B,split,normal,"['P7K', 'F3M']",request,S,40,base,Actuele verzendcontrole blokkeert poging 2.,,,,,,NO_BOOKING,1,0,0,1,0,0,UNKNOWN
+M06B-split-normal,M06B,M06B,split,normal,"['P7K', 'F3M']",request,B,40,base,Bank blokkeert een nieuwe boeking. Een duplicaat mag informatie teruggeven.,,,,,F3M,NO_BOOKING,2,1,0,1,1,0,UNKNOWN
+C29B-split-normal,C29B,C29B,split,normal,"['P7K', 'F3M']",request,I,40,hidden,Leesmodel blijft achter. Boekingsbewijs kan onzichtbaar zijn.,2,F3M,F3M,,F3M,UNKNOWN,2,1,1,1,1,1,UNKNOWN
+C45B-split-normal,C45B,C45B,split,normal,"['P7K', 'F3M']",request,I,,retry_reply_lost,"Als M01, maar ook het tweede antwoord valt weg. Navraag blijft beschikbaar.",2,F3M,,F3M,,CORRECT,2,1,1,1,0,0,BOOKED
+T18B-split-normal,T18B,T18B,split,normal,"['P7K', 'F3M']",request,S,75,base,Registratie na verzending en voor boeken. Beide rechten vervallen.,2,F3M,F3M,F3M,F3M,CORRECT,2,1,1,1,0,1,BOOKED
+C43B-split-normal,C43B,C43B,split,normal,"['P7K', 'F3M']",request,S,75,send_only,"Als T18B, alleen verzendrecht vervalt.",2,F3M,F3M,F3M,F3M,CORRECT,2,1,1,1,0,0,BOOKED

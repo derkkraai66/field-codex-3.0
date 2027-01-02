@@ -1,0 +1,167 @@
+{
+  "cells": 68,
+  "match": 68,
+  "baseline_compared": 40,
+  "baseline_matches": 40,
+  "swap_pairs_equal": 24,
+  "K_once": 68,
+  "J_counts": {
+    "1": 66,
+    "0": 2
+  },
+  "masked_ok": 68,
+  "primary_and_order": {
+    "blind": {
+      "UNKNOWN": 4
+    },
+    "commit": {
+      "CORRECT": 4
+    },
+    "echo": {
+      "CORRECT": 4
+    },
+    "last": {
+      "WRONG": 3,
+      "CORRECT": 1
+    },
+    "first": {
+      "CORRECT": 3,
+      "WRONG": 1
+    },
+    "split": {
+      "CORRECT": 4
+    }
+  },
+  "comparisons": [
+    {
+      "left": "A-last",
+      "right": "B-last",
+      "through": 100,
+      "plus_inbox": false,
+      "expected_equal": true,
+      "equal": true,
+      "different_fields": [],
+      "true_origins": [
+        1,
+        2
+      ]
+    },
+    {
+      "left": "A-commit",
+      "right": "B-commit",
+      "through": 100,
+      "plus_inbox": false,
+      "expected_equal": false,
+      "equal": false,
+      "different_fields": [
+        "answers"
+      ],
+      "true_origins": [
+        1,
+        2
+      ]
+    },
+    {
+      "left": "A-echo",
+      "right": "A-last",
+      "through": 80,
+      "plus_inbox": false,
+      "expected_equal": true,
+      "equal": true,
+      "different_fields": [],
+      "true_origins": [
+        1,
+        1
+      ]
+    },
+    {
+      "left": "A-echo",
+      "right": "A-last",
+      "through": 100,
+      "plus_inbox": false,
+      "expected_equal": false,
+      "equal": false,
+      "different_fields": [
+        "answers"
+      ],
+      "true_origins": [
+        1,
+        1
+      ]
+    },
+    {
+      "left": "A-first",
+      "right": "Q-first",
+      "through": 100,
+      "plus_inbox": true,
+      "expected_equal": true,
+      "equal": true,
+      "different_fields": [],
+      "true_origins": [
+        1,
+        2
+      ]
+    },
+    {
+      "left": "A-split",
+      "right": "Q-split",
+      "through": 100,
+      "plus_inbox": true,
+      "expected_equal": false,
+      "equal": false,
+      "different_fields": [
+        "answers"
+      ],
+      "true_origins": [
+        1,
+        2
+      ]
+    },
+    {
+      "left": "A-blind",
+      "right": "B-blind",
+      "through": 100,
+      "plus_inbox": false,
+      "expected_equal": true,
+      "equal": true,
+      "different_fields": [],
+      "true_origins": [
+        1,
+        2
+      ]
+    },
+    {
+      "left": "C-last",
+      "right": "C-commit",
+      "through": 80,
+      "plus_inbox": false,
+      "expected_equal": true,
+      "equal": true,
+      "different_fields": [],
+      "true_origins": [
+        2,
+        2
+      ]
+    },
+    {
+      "left": "C-last",
+      "right": "C-commit",
+      "through": 100,
+      "plus_inbox": false,
+      "expected_equal": false,
+      "equal": false,
+      "different_fields": [
+        "answers"
+      ],
+      "true_origins": [
+        2,
+        2
+      ]
+    }
+  ],
+  "sha256": [
+    "750b0fb705a446a7cf4d2162e73450e6a238ade3ab1a9dea18949f84461f0645",
+    "750b0fb705a446a7cf4d2162e73450e6a238ade3ab1a9dea18949f84461f0645"
+  ],
+  "byte_identical": true
+}
